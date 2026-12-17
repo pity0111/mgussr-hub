@@ -1,20 +1,13 @@
-<script setup>
+﻿<script setup>
 /**
- * Everything that moves behind the page.
- *
- * Three layers, each doing a different job:
- *
- *   - embers: small motes rising from the bottom edge, the visible "fire";
- *   - dust: big, heavily blurred specks drifting slowly, purely for depth;
- *   - glow: a faint flame along the bottom of the viewport that flickers.
- *
- * Rendered as plain divs rather than a canvas: a hundred elements cost nothing,
- * each carries its own timing in CSS custom properties, and the whole layer is
- * pointer-events: none so it can never intercept a click.
- *
- * Positions come from a seeded walk instead of Math.random() so a hot reload
- * doesn't rearrange the entire background while you're looking at it.
+ * Ambient background layer. Theme-aware:
+ * - dota: embers + warm glow (fire)
+ * - minecraft: green spores/fireflies + soft green glow (nature)
+ * - hub: neutral dust + soft grey sheen
  */
+const props = defineProps({
+  theme: { type: String, default: 'hub' },
+});
 
 const frac = (i, k) => {
   const s = Math.sin(i * k) * 43758.5453;
@@ -25,64 +18,31 @@ const EMBERS = Array.from({ length: 70 }, (_, i) => {
   const a = frac(i + 1, 12.9898);
   const b = frac(i + 1, 78.233);
   const c = frac(i + 1, 39.425);
-  return {
-    id: i,
-    left: (i / 70) * 100 + a * 2.4,
-    size: 1.5 + b * 3.4,
-    dur: 13 + c * 16,
-    delay: -(a * 22),
-    sway: -90 + b * 180,
-    // Kept low: the brief asks for plenty of particles that stay dim.
-    op: 0.12 + c * 0.3,
-  };
+  return { id: i, left: (i / 70) * 100 + a * 2.4, size: 1.5 + b * 3.4, dur: 13 + c * 16, delay: -(a * 22), sway: -90 + b * 180, op: 0.12 + c * 0.3 };
 });
 
 const DUST = Array.from({ length: 30 }, (_, i) => {
   const a = frac(i + 1, 17.113);
   const b = frac(i + 1, 91.771);
   const c = frac(i + 1, 53.117);
-  return {
-    id: i,
-    left: (i / 30) * 100 + a * 4,
-    size: 14 + b * 34,
-    dur: 40 + c * 45,
-    delay: -(a * 60),
-    sway: -160 + c * 320,
-    op: 0.03 + b * 0.05,
-  };
+  return { id: i, left: (i / 30) * 100 + a * 4, size: 14 + b * 34, dur: 40 + c * 45, delay: -(a * 60), sway: -160 + c * 320, op: 0.03 + b * 0.05 };
 });
 </script>
 
 <template>
-  <div class="layers" aria-hidden="true">
+  <div class="layers" :class="'theme-' + theme" aria-hidden="true">
     <span
       v-for="e in DUST"
       :key="'d' + e.id"
       class="dust"
-      :style="{
-        left: e.left + '%',
-        width: e.size + 'px',
-        height: e.size + 'px',
-        '--dur': e.dur + 's',
-        '--delay': e.delay + 's',
-        '--sway': e.sway + 'px',
-        '--op': e.op,
-      }"
+      :style="{ left: e.left + '%', width: e.size + 'px', height: e.size + 'px', '--dur': e.dur + 's', '--delay': e.delay + 's', '--sway': e.sway + 'px', '--op': e.op }"
     />
 
     <span
       v-for="e in EMBERS"
       :key="'e' + e.id"
       class="ember"
-      :style="{
-        left: e.left + '%',
-        width: e.size + 'px',
-        height: e.size + 'px',
-        '--dur': e.dur + 's',
-        '--delay': e.delay + 's',
-        '--sway': e.sway + 'px',
-        '--op': e.op,
-      }"
+      :style="{ left: e.left + '%', width: e.size + 'px', height: e.size + 'px', '--dur': e.dur + 's', '--delay': e.delay + 's', '--sway': e.sway + 'px', '--op': e.op }"
     />
 
     <span class="floor-glow" />
@@ -97,19 +57,58 @@ const DUST = Array.from({ length: 30 }, (_, i) => {
   overflow: hidden;
   pointer-events: none;
   z-index: 0;
+  --particle-a: rgba(255, 154, 31, 0.5);
+  --particle-b: #ffd88a;
+  --particle-c: #ff6a1f;
+  --glow-color: rgba(255, 60, 0, 0.16);
+  --flame-color: rgba(255, 140, 30, 0.13);
+}
+
+.theme-hub {
+  --particle-a: rgba(200, 210, 225, 0.28);
+  --particle-b: #eef2f7;
+  --particle-c: #aeb8c7;
+  --glow-color: rgba(180, 190, 205, 0.08);
+  --flame-color: rgba(210, 220, 235, 0.06);
+}
+.theme-minecraft {
+  --particle-a: rgba(120, 220, 120, 0.45);
+  --particle-b: #d7ff9a;
+  --particle-c: #58c44a;
+  --glow-color: rgba(70, 160, 70, 0.16);
+  --flame-color: rgba(140, 220, 110, 0.10);
 }
 
 .dust {
   position: absolute;
   bottom: -10%;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(255, 154, 31, 0.5), transparent 70%);
+  background: radial-gradient(circle, var(--particle-a), transparent 70%);
   filter: blur(6px);
   opacity: 0;
   animation: driftUp var(--dur, 40s) linear var(--delay, 0s) infinite;
 }
 
-/* Low warm band along the bottom: the source the embers rise out of. */
+.ember {
+  position: absolute;
+  bottom: -12px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--particle-b) 0%, var(--particle-c) 55%, transparent 72%);
+  box-shadow: 0 0 8px color-mix(in srgb, var(--particle-c) 85%, transparent);
+  opacity: 0;
+  pointer-events: none;
+  animation: rise var(--dur, 14s) linear var(--delay, 0s) infinite;
+}
+
+@keyframes rise {
+  0% { opacity: 0; transform: translate3d(0, 0, 0) scale(0.7); }
+  12% { opacity: var(--op, 0.7); }
+  70% { opacity: calc(var(--op, 0.7) * 0.85); }
+  100% { opacity: 0; transform: translate3d(var(--sway, 40px), -108vh, 0) scale(1.25); }
+}
+
 .floor-glow,
 .floor-flame {
   position: absolute;
@@ -118,62 +117,27 @@ const DUST = Array.from({ length: 30 }, (_, i) => {
   bottom: 0;
   pointer-events: none;
 }
-
 .floor-glow {
   height: 34vh;
-  background: linear-gradient(0deg, rgba(255, 60, 0, 0.16), transparent 72%);
+  background: linear-gradient(0deg, var(--glow-color), transparent 72%);
   animation: breathe 7s ease-in-out infinite;
 }
-
 .floor-flame {
   height: 16vh;
-  background: linear-gradient(0deg, rgba(255, 140, 30, 0.13), transparent 75%);
+  background: linear-gradient(0deg, var(--flame-color), transparent 75%);
   animation: flicker 3.1s ease-in-out infinite;
 }
 
-@keyframes breathe {
-  0%,
-  100% {
-    opacity: 0.55;
-  }
-  50% {
-    opacity: 1;
-  }
-}
-
+@keyframes breathe { 0%,100% { opacity: 0.55; } 50% { opacity: 1; } }
 @keyframes flicker {
-  0%,
-  100% {
-    opacity: 0.5;
-    transform: scaleY(0.94);
-    transform-origin: bottom;
-  }
-  30% {
-    opacity: 0.95;
-    transform: scaleY(1.05);
-    transform-origin: bottom;
-  }
-  60% {
-    opacity: 0.65;
-    transform: scaleY(0.98);
-    transform-origin: bottom;
-  }
+  0%,100% { opacity: 0.5; transform: scaleY(0.94); transform-origin: bottom; }
+  30% { opacity: 0.95; transform: scaleY(1.05); transform-origin: bottom; }
+  60% { opacity: 0.65; transform: scaleY(0.98); transform-origin: bottom; }
 }
-
 @keyframes driftUp {
-  0% {
-    opacity: 0;
-    transform: translate3d(0, 0, 0);
-  }
-  14% {
-    opacity: var(--op, 0.05);
-  }
-  76% {
-    opacity: calc(var(--op, 0.05) * 0.8);
-  }
-  100% {
-    opacity: 0;
-    transform: translate3d(var(--sway, 60px), -120vh, 0);
-  }
+  0% { opacity: 0; transform: translate3d(0, 0, 0); }
+  14% { opacity: var(--op, 0.05); }
+  76% { opacity: calc(var(--op, 0.05) * 0.8); }
+  100% { opacity: 0; transform: translate3d(var(--sway, 60px), -120vh, 0); }
 }
 </style>
