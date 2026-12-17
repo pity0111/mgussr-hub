@@ -15,7 +15,7 @@ const suggestions = computed(() => {
   return game.suggest(input.value, 8);
 });
 
-watch(() => route.params.mode, (m) => { game.start(String(m || 'item')); input.value=''; picked.value=null; message=''; }, { immediate: true });
+watch(() => route.params.mode, (m) => { game.start(String(m || 'item')); input.value=''; picked.value=null; message.value=''; }, { immediate: true });
 watch(input, (v) => { if (picked.value && v !== picked.value.name) picked.value = null; });
 
 function choose(item) { picked.value = item; input.value = item.name || item.answer || ''; }

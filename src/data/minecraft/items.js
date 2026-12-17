@@ -956,6 +956,55 @@ export default {
       "hp": 300,
       "spawn": "Создаётся игроком (песок душ + 3 черепа визер-скелета)",
       "trait": "Стреляет черепами иссушения и разрушает блоки"
+    },
+    {
+      "id": "cave_spider",
+      "name": "Пещерный паук",
+      "aliases": [
+        "cave spider",
+        "пещерный паук",
+        "паук пещеры"
+      ],
+      "type": "Враждебный",
+      "hp": 12,
+      "spawn": "Подземелья в пещерах",
+      "trait": "Ядовитый паук, меньше обычного"
+    },
+    {
+      "id": "giant",
+      "name": "Великан",
+      "aliases": [
+        "giant",
+        "великан"
+      ],
+      "type": "Враждебный (редкий)",
+      "hp": 100,
+      "spawn": "Очень редко появлялся в старых версиях",
+      "trait": "Огромная версия зомби"
+    },
+    {
+      "id": "illusioner",
+      "name": "Иллюзионист",
+      "aliases": [
+        "illusioner",
+        "иллюзионист"
+      ],
+      "type": "Враждебный",
+      "hp": 24,
+      "spawn": "Лесной особняк (не спавнится обычно)",
+      "trait": "Создаёт иллюзии и накладывает слепоту"
+    },
+    {
+      "id": "zombie_horse",
+      "name": "Лошадь-зомби",
+      "aliases": [
+        "zombie horse",
+        "лошадь зомби"
+      ],
+      "type": "Мирный (нежить)",
+      "hp": 15,
+      "spawn": "Создаётся через команды/гром (старые версии)",
+      "trait": "Не горит на солнце"
     }
   ],
   "items": [
@@ -1077,7 +1126,7 @@ export default {
         "красная пыль"
       ],
       "category": "материал",
-      "icon": "https://minecraft.wiki/images/Invicon_Redstone_Dust.png",
+      "icon": "https://minecraft.wiki/images/Invicon_Redstone.png",
       "facts": [
         "Используется для механизмов и проводов",
         "Добывается из редстоуновой руды",
@@ -1202,7 +1251,7 @@ export default {
         "звезда незера"
       ],
       "category": "редкий материал",
-      "icon": "https://minecraft.wiki/images/Invicon_Nether_Star.png",
+      "icon": "https://minecraft.wiki/images/Invicon_Nether_Star.gif",
       "facts": [
         "Падает с Иссушителя",
         "Нужна для маяка",
@@ -1397,7 +1446,7 @@ export default {
         "компас"
       ],
       "category": "инструмент",
-      "icon": "https://minecraft.wiki/images/Invicon_Compass.png",
+      "icon": "https://minecraft.wiki/images/Invicon_Compass.gif",
       "facts": [
         "Указывает на точку спавна мира",
         "Крафтится из железа и редстоуна",
@@ -1412,7 +1461,7 @@ export default {
         "часы"
       ],
       "category": "инструмент",
-      "icon": "https://minecraft.wiki/images/Invicon_Clock.png",
+      "icon": "https://minecraft.wiki/images/Invicon_Clock.gif",
       "facts": [
         "Показывают время суток",
         "Крафтятся из золота и редстоуна",
@@ -1538,7 +1587,7 @@ export default {
         "жареная говядина"
       ],
       "category": "еда",
-      "icon": "https://minecraft.wiki/images/Invicon_Steak.png",
+      "icon": "https://minecraft.wiki/images/Invicon_Cooked_Beef.png",
       "facts": [
         "Получается при жарке говядины",
         "Хорошо насыщает",
@@ -1864,6 +1913,2098 @@ export default {
         "Даёт баффы игрокам рядом",
         "Крафтится из стекла, обсидиана и звезды Незера",
         "Ставится на пирамиду из минералов"
+      ]
+    },
+    {
+      "id": "raw_iron",
+      "name": "Сырое железо",
+      "aliases": [
+        "raw iron"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Raw_Iron.png",
+      "facts": [
+        "Добывается из железной руды",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "iron_nugget",
+      "name": "Железный самородок",
+      "aliases": [
+        "iron nugget"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Iron_Nugget.png",
+      "facts": [
+        "Девять самородков дают один слиток",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "iron_block",
+      "name": "Блок железа",
+      "aliases": [
+        "iron block"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Block_of_Iron.png",
+      "facts": [
+        "Спрессован из девяти железных слитков",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "raw_gold",
+      "name": "Сырое золото",
+      "aliases": [
+        "raw gold"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Raw_Gold.png",
+      "facts": [
+        "Добывается из золотой руды",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "gold_nugget",
+      "name": "Золотой самородок",
+      "aliases": [
+        "gold nugget"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Gold_Nugget.png",
+      "facts": [
+        "Девять самородков дают слиток золота",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "gold_block",
+      "name": "Блок золота",
+      "aliases": [
+        "gold block"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Block_of_Gold.png",
+      "facts": [
+        "Декоративный блок из девяти слитков",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "raw_copper",
+      "name": "Сырая медь",
+      "aliases": [
+        "raw copper"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Raw_Copper.png",
+      "facts": [
+        "Добывается из медной руды",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "copper_block",
+      "name": "Блок меди",
+      "aliases": [
+        "copper block"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Block_of_Copper.png",
+      "facts": [
+        "Со временем покрывается патиной и меняет цвет",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "coal_block",
+      "name": "Блок угля",
+      "aliases": [
+        "coal block"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Block_of_Coal.png",
+      "facts": [
+        "Топливо из девяти углей",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "charcoal",
+      "name": "Древесный уголь",
+      "aliases": [
+        "charcoal"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Charcoal.png",
+      "facts": [
+        "Получается при сжигании брёвен в печи",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "diamond_block",
+      "name": "Блок алмазов",
+      "aliases": [
+        "diamond block"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Block_of_Diamond.png",
+      "facts": [
+        "Девять алмазов, спрессованных в блок",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "emerald_block",
+      "name": "Блок изумрудов",
+      "aliases": [
+        "emerald block"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Block_of_Emerald.png",
+      "facts": [
+        "Девять изумрудов в одном блоке",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "lapis_block",
+      "name": "Блок лазурита",
+      "aliases": [
+        "lapis block"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Block_of_Lapis_Lazuli.png",
+      "facts": [
+        "Используется как синий краситель",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "redstone_block",
+      "name": "Блок редстоуна",
+      "aliases": [
+        "redstone block"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Block_of_Redstone.png",
+      "facts": [
+        "Девять пылинок редстоуна",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "quartz_block",
+      "name": "Блок кварца",
+      "aliases": [
+        "quartz block"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Block_of_Quartz.png",
+      "facts": [
+        "Белый блок из кварца Незера",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "netherite_scrap",
+      "name": "Незеритовый лом",
+      "aliases": [
+        "netherite scrap"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Netherite_Scrap.png",
+      "facts": [
+        "Плавится из древних обломков",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "netherite_block",
+      "name": "Блок незерита",
+      "aliases": [
+        "netherite block"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Block_of_Netherite.png",
+      "facts": [
+        "Самый прочный блок инструментов",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "string",
+      "name": "Нить",
+      "aliases": [
+        "string"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_String.png",
+      "facts": [
+        "Падает с пауков и вырастает на шёлке",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "leather",
+      "name": "Кожа",
+      "aliases": [
+        "leather"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Leather.png",
+      "facts": [
+        "Падает с коров, свиней и лам",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "feather",
+      "name": "Перо",
+      "aliases": [
+        "feather"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Feather.png",
+      "facts": [
+        "Падает с кур и попугаев, нужно для стрел",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "gunpowder",
+      "name": "Порох",
+      "aliases": [
+        "gunpowder"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Gunpowder.png",
+      "facts": [
+        "Падает с криперов, основа для TNT",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "bone",
+      "name": "Кость",
+      "aliases": [
+        "bone"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Bone.png",
+      "facts": [
+        "Падает со скелетов и визер-скелетов",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "bone_meal",
+      "name": "Костная мука",
+      "aliases": [
+        "bone meal"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Bone_Meal.png",
+      "facts": [
+        "Ускоряет рост растений, краситель",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "slime_ball",
+      "name": "Слизевый шар",
+      "aliases": [
+        "slime ball"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Slimeball.png",
+      "facts": [
+        "Падает со слизней, нужен для липких поршней",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "magma_cream",
+      "name": "Магмовые сливки",
+      "aliases": [
+        "magma cream"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Magma_Cream.png",
+      "facts": [
+        "Падают с магмовых кубов, зелье огнестойкости",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "blaze_powder",
+      "name": "Огненный порошок",
+      "aliases": [
+        "blaze powder"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Blaze_Powder.png",
+      "facts": [
+        "Из огненного стержня, нужен для зельеварения",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "phantom_membrane",
+      "name": "Мембрана фантома",
+      "aliases": [
+        "phantom membrane"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Phantom_Membrane.png",
+      "facts": [
+        "Падает с фантомов, нужна для элитр",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "rabbit_foot",
+      "name": "Кроличья лапка",
+      "aliases": [
+        "rabbit foot"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Rabbit's_Foot.png",
+      "facts": [
+        "Редкий дроп кроликов, зелье прыгучести",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "ghast_tear",
+      "name": "Слеза гаста",
+      "aliases": [
+        "ghast tear"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Ghast_Tear.png",
+      "facts": [
+        "Падает с гастов, зелье лечения",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "honeycomb",
+      "name": "Соты",
+      "aliases": [
+        "honeycomb"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Honeycomb.png",
+      "facts": [
+        "Дают пчёлы, основа для воска",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "honey_bottle",
+      "name": "Бутылка мёда",
+      "aliases": [
+        "honey bottle"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Honey_Bottle.png",
+      "facts": [
+        "Восстанавливает голод и снимает эффекты",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "beeswax",
+      "name": "Пчелиный воск",
+      "aliases": [
+        "beeswax"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Wax_Block.png",
+      "facts": [
+        "Крафтится из сот, защищает медь от окисления",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "sugar",
+      "name": "Сахар",
+      "aliases": [
+        "sugar"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Sugar.png",
+      "facts": [
+        "Крафтится из сахарного тростника",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "clay_ball",
+      "name": "Ком глины",
+      "aliases": [
+        "clay ball"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Clay_Ball.png",
+      "facts": [
+        "Добывается из глины, делает кирпичи",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "brick",
+      "name": "Кирпич",
+      "aliases": [
+        "brick"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Brick.png",
+      "facts": [
+        "Обжигается из кома глины",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "nether_brick",
+      "name": "Кирпич Незера",
+      "aliases": [
+        "nether brick"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Nether_Brick.png",
+      "facts": [
+        "Крафтится из незерака",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "nether_wart",
+      "name": "Нарост Незера",
+      "aliases": [
+        "nether wart"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Nether_Wart.png",
+      "facts": [
+        "Растёт в крепостях, основа зельев",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "glowstone_dust",
+      "name": "Светопыль",
+      "aliases": [
+        "glowstone dust"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Glowstone_Dust.png",
+      "facts": [
+        "Падает со светокамня, светящийся краситель",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "prismarine_shard",
+      "name": "Осколок призмарина",
+      "aliases": [
+        "prismarine shard"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Prismarine_Shard.png",
+      "facts": [
+        "Добывается в подводных крепостях",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "prismarine_crystals",
+      "name": "Кристаллы призмарина",
+      "aliases": [
+        "prismarine crystals"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Prismarine_Crystals.png",
+      "facts": [
+        "Редкий дроп стражей",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "bamboo",
+      "name": "Бамбук",
+      "aliases": [
+        "bamboo"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Bamboo.png",
+      "facts": [
+        "Быстро растёт, кормит панд",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "sugar_cane",
+      "name": "Сахарный тростник",
+      "aliases": [
+        "sugar cane"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Sugar_Cane.png",
+      "facts": [
+        "Растёт у воды, даёт сахар и бумагу",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "chorus_fruit",
+      "name": "Плод хоруса",
+      "aliases": [
+        "chorus fruit"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Chorus_Fruit.png",
+      "facts": [
+        "Телепортирует при употреблении",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "popped_chorus_fruit",
+      "name": "Лопнувший плод хоруса",
+      "aliases": [
+        "popped chorus fruit"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Popped_Chorus_Fruit.png",
+      "facts": [
+        "Крафтится в блоки пурпура",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "goat_horn",
+      "name": "Козий рог",
+      "aliases": [
+        "goat horn"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Goat_Horn.png",
+      "facts": [
+        "Падает с коз, издает звук при использовании",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "trial_key",
+      "name": "Ключ испытаний",
+      "aliases": [
+        "trial key"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/ItemSprite_trial-key.png",
+      "facts": [
+        "Находится в камерах испытаний",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "ominous_trial_key",
+      "name": "Зловещий ключ",
+      "aliases": [
+        "ominous trial key"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Ominous_Trial_Key.png",
+      "facts": [
+        "Открывает зловещие награды в 1.21",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "enchanted_book",
+      "name": "Зачарованная книга",
+      "aliases": [
+        "enchanted book"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Enchanted_Book.gif",
+      "facts": [
+        "Хранит чары, получается на столе зачарований",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "netherite_upgrade",
+      "name": "Чертёж улучшения незеритом",
+      "aliases": [
+        "netherite upgrade smithing template"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Netherite_Upgrade.png",
+      "facts": [
+        "Находится в древних городах и крепостях",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "item_frame",
+      "name": "Рамка для предметов",
+      "aliases": [
+        "item frame"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Item_Frame.png",
+      "facts": [
+        "Позволяет выставить предмет на стене",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "painting",
+      "name": "Картина",
+      "aliases": [
+        "painting"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Painting.png",
+      "facts": [
+        "Декоративный объект с изображением",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "banner",
+      "name": "Флаг",
+      "aliases": [
+        "banner"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_White_Banner.png",
+      "facts": [
+        "Красится красителями и ставится на стену",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "carpet_item",
+      "name": "Ковёр",
+      "aliases": [
+        "carpet"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_White_Carpet.png",
+      "facts": [
+        "Тонкий декоративный блок из шерсти",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "boat",
+      "name": "Лодка",
+      "aliases": [
+        "oak boat"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Oak_Boat.png",
+      "facts": [
+        "Плавает по воде, управляется игроком",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "minecart",
+      "name": "Вагонетка",
+      "aliases": [
+        "minecart"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Minecart.png",
+      "facts": [
+        "Ездит по рельсам",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "rail",
+      "name": "Рельсы",
+      "aliases": [
+        "rail"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Rail.png",
+      "facts": [
+        "Прокладываются для вагонеток",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "lever",
+      "name": "Рычаг",
+      "aliases": [
+        "lever"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Lever.png",
+      "facts": [
+        "Переключатель для редстоуна",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "stone_button",
+      "name": "Каменная кнопка",
+      "aliases": [
+        "stone button"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Stone_Button.png",
+      "facts": [
+        "Кратковременно подаёт сигнал",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "pressure_plate",
+      "name": "Нажимная плита",
+      "aliases": [
+        "stone pressure plate"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Stone_Pressure_Plate.png",
+      "facts": [
+        "Срабатывает при нажатии",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "redstone_lamp",
+      "name": "Редстоуновая лампа",
+      "aliases": [
+        "redstone lamp"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Redstone_Lamp.png",
+      "facts": [
+        "Светится при получении сигнала",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "note_block",
+      "name": "Нотный блок",
+      "aliases": [
+        "note block"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Note_Block.png",
+      "facts": [
+        "Издаёт звук при нажатии",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "jukebox",
+      "name": "Проигрыватель",
+      "aliases": [
+        "jukebox"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Jukebox.png",
+      "facts": [
+        "Воспроизводит музыкальные пластинки",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "firework_star",
+      "name": "Звезда фейерверка",
+      "aliases": [
+        "firework star"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Firework_Star.png",
+      "facts": [
+        "Добавляется в ракету для узора",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "music_disc_cat",
+      "name": "Пластинка «cat»",
+      "aliases": [
+        "music disc cat"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Music_Disc_cat.png",
+      "facts": [
+        "Редкая музыкальная пластинка из подземелий",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "music_disc_blocks",
+      "name": "Пластинка «blocks»",
+      "aliases": [
+        "music disc blocks"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Music_Disc_blocks.png",
+      "facts": [
+        "Музыкальная пластинка, находится в сундуках",
+        "Категория: «материал»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "apple",
+      "name": "Яблоко",
+      "aliases": [
+        "apple"
+      ],
+      "category": "еда",
+      "icon": "https://minecraft.wiki/images/Invicon_Apple.png",
+      "facts": [
+        "Обычная еда, основа золотого яблока",
+        "Категория: «еда»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "carrot",
+      "name": "Морковь",
+      "aliases": [
+        "carrot"
+      ],
+      "category": "еда",
+      "icon": "https://minecraft.wiki/images/Invicon_Carrot.png",
+      "facts": [
+        "Выращивается на грядках, привлекает кроликов",
+        "Категория: «еда»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "potato",
+      "name": "Картофель",
+      "aliases": [
+        "potato"
+      ],
+      "category": "еда",
+      "icon": "https://minecraft.wiki/images/Invicon_Potato.png",
+      "facts": [
+        "Выращивается, можно испечь",
+        "Категория: «еда»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "baked_potato",
+      "name": "Печёный картофель",
+      "aliases": [
+        "baked potato"
+      ],
+      "category": "еда",
+      "icon": "https://minecraft.wiki/images/Invicon_Baked_Potato.png",
+      "facts": [
+        "Картофель, приготовленный в печи",
+        "Категория: «еда»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "beetroot",
+      "name": "Свёкла",
+      "aliases": [
+        "beetroot"
+      ],
+      "category": "еда",
+      "icon": "https://minecraft.wiki/images/Invicon_Beetroot.png",
+      "facts": [
+        "Выращивается на полях жителей",
+        "Категория: «еда»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "pumpkin_pie",
+      "name": "Тыквенный пирог",
+      "aliases": [
+        "pumpkin pie"
+      ],
+      "category": "еда",
+      "icon": "https://minecraft.wiki/images/Invicon_Pumpkin_Pie.png",
+      "facts": [
+        "Крафтится из тыквы, яйца и сахара",
+        "Категория: «еда»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "cooked_porkchop",
+      "name": "Жареная свинина",
+      "aliases": [
+        "cooked porkchop"
+      ],
+      "category": "еда",
+      "icon": "https://minecraft.wiki/images/Invicon_Cooked_Porkchop.png",
+      "facts": [
+        "Получается из сырой свинины в печи",
+        "Категория: «еда»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "cooked_chicken",
+      "name": "Жареный цыплёнок",
+      "aliases": [
+        "cooked chicken"
+      ],
+      "category": "еда",
+      "icon": "https://minecraft.wiki/images/Invicon_Cooked_Chicken.png",
+      "facts": [
+        "Куриное мясо, приготовленное в печи",
+        "Категория: «еда»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "cooked_mutton",
+      "name": "Жареная баранина",
+      "aliases": [
+        "cooked mutton"
+      ],
+      "category": "еда",
+      "icon": "https://minecraft.wiki/images/Invicon_Cooked_Mutton.png",
+      "facts": [
+        "Мясо овцы, приготовленное в печи",
+        "Категория: «еда»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "cooked_rabbit",
+      "name": "Жареный кролик",
+      "aliases": [
+        "cooked rabbit"
+      ],
+      "category": "еда",
+      "icon": "https://minecraft.wiki/images/Invicon_Cooked_Rabbit.png",
+      "facts": [
+        "Кроличье мясо из печи",
+        "Категория: «еда»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "cooked_cod",
+      "name": "Жареная треска",
+      "aliases": [
+        "cooked cod"
+      ],
+      "category": "еда",
+      "icon": "https://minecraft.wiki/images/Invicon_Cooked_Cod.png",
+      "facts": [
+        "Рыба, приготовленная в печи",
+        "Категория: «еда»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "cooked_salmon",
+      "name": "Жареный лосось",
+      "aliases": [
+        "cooked salmon"
+      ],
+      "category": "еда",
+      "icon": "https://minecraft.wiki/images/Invicon_Cooked_Salmon.png",
+      "facts": [
+        "Рыба, приготовленная в печи",
+        "Категория: «еда»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "tropical_fish",
+      "name": "Тропическая рыба",
+      "aliases": [
+        "tropical fish"
+      ],
+      "category": "еда",
+      "icon": "https://minecraft.wiki/images/Invicon_Tropical_Fish.png",
+      "facts": [
+        "Яркая рыба тёплых океанов",
+        "Категория: «еда»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "pufferfish",
+      "name": "Иглобрюх",
+      "aliases": [
+        "pufferfish"
+      ],
+      "category": "еда",
+      "icon": "https://minecraft.wiki/images/Invicon_Pufferfish.png",
+      "facts": [
+        "Ядовитая рыба, отравляет при еде",
+        "Категория: «еда»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "dried_kelp",
+      "name": "Сушённый ламинария",
+      "aliases": [
+        "dried kelp"
+      ],
+      "category": "еда",
+      "icon": "https://minecraft.wiki/images/Invicon_Dried_Kelp.png",
+      "facts": [
+        "Высушенные водоросли, еда и топливо",
+        "Категория: «еда»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "glow_berries",
+      "name": "Светящиеся ягоды",
+      "aliases": [
+        "glow berries"
+      ],
+      "category": "еда",
+      "icon": "https://minecraft.wiki/images/Invicon_Glow_Berries.png",
+      "facts": [
+        "Растут в пещерах, слегка светятся",
+        "Категория: «еда»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "sweet_berries",
+      "name": "Сладкие ягоды",
+      "aliases": [
+        "sweet berries"
+      ],
+      "category": "еда",
+      "icon": "https://minecraft.wiki/images/Invicon_Sweet_Berries.png",
+      "facts": [
+        "Растут в кустах, можно посадить",
+        "Категория: «еда»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "melon_slice",
+      "name": "Ломтик арбуза",
+      "aliases": [
+        "melon slice"
+      ],
+      "category": "еда",
+      "icon": "https://minecraft.wiki/images/Invicon_Melon_Slice.png",
+      "facts": [
+        "Еда из арбузного блока",
+        "Категория: «еда»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "mushroom_stew",
+      "name": "Грибной суп",
+      "aliases": [
+        "mushroom stew"
+      ],
+      "category": "еда",
+      "icon": "https://minecraft.wiki/images/Invicon_Mushroom_Stew.png",
+      "facts": [
+        "Миска с грибами, восстанавливает голод",
+        "Категория: «еда»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "rabbit_stew",
+      "name": "Кроличий суп",
+      "aliases": [
+        "rabbit stew"
+      ],
+      "category": "еда",
+      "icon": "https://minecraft.wiki/images/Invicon_Rabbit_Stew.png",
+      "facts": [
+        "Крафтится из жареного кролика",
+        "Категория: «еда»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "suspicious_stew",
+      "name": "Подозрительный суп",
+      "aliases": [
+        "suspicious stew"
+      ],
+      "category": "еда",
+      "icon": "https://minecraft.wiki/images/Invicon_Suspicious_Stew.png",
+      "facts": [
+        "Даёт случайный эффект",
+        "Категория: «еда»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "egg",
+      "name": "Яйцо",
+      "aliases": [
+        "egg"
+      ],
+      "category": "еда",
+      "icon": "https://minecraft.wiki/images/Invicon_Egg.png",
+      "facts": [
+        "Несёт курица, можно метать",
+        "Категория: «еда»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "milk_bucket",
+      "name": "Ведро молока",
+      "aliases": [
+        "milk bucket"
+      ],
+      "category": "еда",
+      "icon": "https://minecraft.wiki/images/Invicon_Milk_Bucket.png",
+      "facts": [
+        "Снимает все эффекты",
+        "Категория: «еда»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "water_bucket",
+      "name": "Ведро воды",
+      "aliases": [
+        "water bucket"
+      ],
+      "category": "еда",
+      "icon": "https://minecraft.wiki/images/Invicon_Water_Bucket.png",
+      "facts": [
+        "Переносит воду",
+        "Категория: «еда»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "lava_bucket",
+      "name": "Ведро лавы",
+      "aliases": [
+        "lava bucket"
+      ],
+      "category": "еда",
+      "icon": "https://minecraft.wiki/images/Invicon_Lava_Bucket.png",
+      "facts": [
+        "Переносит лаву, топливо",
+        "Категория: «еда»",
+        "Стандартный предмет Minecraft"
+      ]
+    },
+    {
+      "id": "wooden_sword",
+      "name": "Меч из дерева",
+      "aliases": [
+        "wooden sword",
+        "меч из дерева",
+        "wooden sword"
+      ],
+      "category": "оружие",
+      "icon": "https://minecraft.wiki/images/Invicon_Wooden_Sword.png",
+      "facts": [
+        "Оружие ближнего боя",
+        "Материал: дерево",
+        "Категория: «оружие»"
+      ]
+    },
+    {
+      "id": "wooden_pickaxe",
+      "name": "Кирка из дерева",
+      "aliases": [
+        "wooden pickaxe",
+        "кирка из дерева",
+        "wooden pickaxe"
+      ],
+      "category": "инструмент",
+      "icon": "https://minecraft.wiki/images/Invicon_Wooden_Pickaxe.png",
+      "facts": [
+        "Добывает руды и камень",
+        "Материал: дерево",
+        "Категория: «инструмент»"
+      ]
+    },
+    {
+      "id": "wooden_axe",
+      "name": "Топор из дерева",
+      "aliases": [
+        "wooden axe",
+        "топор из дерева",
+        "wooden axe"
+      ],
+      "category": "инструмент",
+      "icon": "https://minecraft.wiki/images/Invicon_Wooden_Axe.png",
+      "facts": [
+        "Быстро рубит деревья",
+        "Материал: дерево",
+        "Категория: «инструмент»"
+      ]
+    },
+    {
+      "id": "wooden_shovel",
+      "name": "Лопата из дерева",
+      "aliases": [
+        "wooden shovel",
+        "лопата из дерева",
+        "wooden shovel"
+      ],
+      "category": "инструмент",
+      "icon": "https://minecraft.wiki/images/Invicon_Wooden_Shovel.png",
+      "facts": [
+        "Копает землю, песок и гравий",
+        "Материал: дерево",
+        "Категория: «инструмент»"
+      ]
+    },
+    {
+      "id": "wooden_hoe",
+      "name": "Мотыга из дерева",
+      "aliases": [
+        "wooden hoe",
+        "мотыга из дерева",
+        "wooden hoe"
+      ],
+      "category": "инструмент",
+      "icon": "https://minecraft.wiki/images/Invicon_Wooden_Hoe.png",
+      "facts": [
+        "Вспахивает землю под посевы",
+        "Материал: дерево",
+        "Категория: «инструмент»"
+      ]
+    },
+    {
+      "id": "stone_sword",
+      "name": "Меч из камня",
+      "aliases": [
+        "stone sword",
+        "меч из камня",
+        "stone sword"
+      ],
+      "category": "оружие",
+      "icon": "https://minecraft.wiki/images/Invicon_Stone_Sword.png",
+      "facts": [
+        "Оружие ближнего боя",
+        "Материал: камень",
+        "Категория: «оружие»"
+      ]
+    },
+    {
+      "id": "stone_pickaxe",
+      "name": "Кирка из камня",
+      "aliases": [
+        "stone pickaxe",
+        "кирка из камня",
+        "stone pickaxe"
+      ],
+      "category": "инструмент",
+      "icon": "https://minecraft.wiki/images/Invicon_Stone_Pickaxe.png",
+      "facts": [
+        "Добывает руды и камень",
+        "Материал: камень",
+        "Категория: «инструмент»"
+      ]
+    },
+    {
+      "id": "stone_axe",
+      "name": "Топор из камня",
+      "aliases": [
+        "stone axe",
+        "топор из камня",
+        "stone axe"
+      ],
+      "category": "инструмент",
+      "icon": "https://minecraft.wiki/images/Invicon_Stone_Axe.png",
+      "facts": [
+        "Быстро рубит деревья",
+        "Материал: камень",
+        "Категория: «инструмент»"
+      ]
+    },
+    {
+      "id": "stone_shovel",
+      "name": "Лопата из камня",
+      "aliases": [
+        "stone shovel",
+        "лопата из камня",
+        "stone shovel"
+      ],
+      "category": "инструмент",
+      "icon": "https://minecraft.wiki/images/Invicon_Stone_Shovel.png",
+      "facts": [
+        "Копает землю, песок и гравий",
+        "Материал: камень",
+        "Категория: «инструмент»"
+      ]
+    },
+    {
+      "id": "stone_hoe",
+      "name": "Мотыга из камня",
+      "aliases": [
+        "stone hoe",
+        "мотыга из камня",
+        "stone hoe"
+      ],
+      "category": "инструмент",
+      "icon": "https://minecraft.wiki/images/Invicon_Stone_Hoe.png",
+      "facts": [
+        "Вспахивает землю под посевы",
+        "Материал: камень",
+        "Категория: «инструмент»"
+      ]
+    },
+    {
+      "id": "iron_sword",
+      "name": "Меч из железа",
+      "aliases": [
+        "iron sword",
+        "меч из железа",
+        "iron sword"
+      ],
+      "category": "оружие",
+      "icon": "https://minecraft.wiki/images/Invicon_Iron_Sword.png",
+      "facts": [
+        "Оружие ближнего боя",
+        "Материал: железо",
+        "Категория: «оружие»"
+      ]
+    },
+    {
+      "id": "iron_axe",
+      "name": "Топор из железа",
+      "aliases": [
+        "iron axe",
+        "топор из железа",
+        "iron axe"
+      ],
+      "category": "инструмент",
+      "icon": "https://minecraft.wiki/images/Invicon_Iron_Axe.png",
+      "facts": [
+        "Быстро рубит деревья",
+        "Материал: железо",
+        "Категория: «инструмент»"
+      ]
+    },
+    {
+      "id": "iron_shovel",
+      "name": "Лопата из железа",
+      "aliases": [
+        "iron shovel",
+        "лопата из железа",
+        "iron shovel"
+      ],
+      "category": "инструмент",
+      "icon": "https://minecraft.wiki/images/Invicon_Iron_Shovel.png",
+      "facts": [
+        "Копает землю, песок и гравий",
+        "Материал: железо",
+        "Категория: «инструмент»"
+      ]
+    },
+    {
+      "id": "iron_hoe",
+      "name": "Мотыга из железа",
+      "aliases": [
+        "iron hoe",
+        "мотыга из железа",
+        "iron hoe"
+      ],
+      "category": "инструмент",
+      "icon": "https://minecraft.wiki/images/Invicon_Iron_Hoe.png",
+      "facts": [
+        "Вспахивает землю под посевы",
+        "Материал: железо",
+        "Категория: «инструмент»"
+      ]
+    },
+    {
+      "id": "golden_sword",
+      "name": "Меч из золота",
+      "aliases": [
+        "gold sword",
+        "меч из золота",
+        "gold sword"
+      ],
+      "category": "оружие",
+      "icon": "https://minecraft.wiki/images/Invicon_Golden_Sword.png",
+      "facts": [
+        "Оружие ближнего боя",
+        "Материал: золото",
+        "Категория: «оружие»"
+      ]
+    },
+    {
+      "id": "golden_pickaxe",
+      "name": "Кирка из золота",
+      "aliases": [
+        "gold pickaxe",
+        "кирка из золота",
+        "gold pickaxe"
+      ],
+      "category": "инструмент",
+      "icon": "https://minecraft.wiki/images/Invicon_Golden_Pickaxe.png",
+      "facts": [
+        "Добывает руды и камень",
+        "Материал: золото",
+        "Категория: «инструмент»"
+      ]
+    },
+    {
+      "id": "golden_axe",
+      "name": "Топор из золота",
+      "aliases": [
+        "gold axe",
+        "топор из золота",
+        "gold axe"
+      ],
+      "category": "инструмент",
+      "icon": "https://minecraft.wiki/images/Invicon_Golden_Axe.png",
+      "facts": [
+        "Быстро рубит деревья",
+        "Материал: золото",
+        "Категория: «инструмент»"
+      ]
+    },
+    {
+      "id": "golden_shovel",
+      "name": "Лопата из золота",
+      "aliases": [
+        "gold shovel",
+        "лопата из золота",
+        "gold shovel"
+      ],
+      "category": "инструмент",
+      "icon": "https://minecraft.wiki/images/Invicon_Golden_Shovel.png",
+      "facts": [
+        "Копает землю, песок и гравий",
+        "Материал: золото",
+        "Категория: «инструмент»"
+      ]
+    },
+    {
+      "id": "golden_hoe",
+      "name": "Мотыга из золота",
+      "aliases": [
+        "gold hoe",
+        "мотыга из золота",
+        "gold hoe"
+      ],
+      "category": "инструмент",
+      "icon": "https://minecraft.wiki/images/Invicon_Golden_Hoe.png",
+      "facts": [
+        "Вспахивает землю под посевы",
+        "Материал: золото",
+        "Категория: «инструмент»"
+      ]
+    },
+    {
+      "id": "diamond_pickaxe",
+      "name": "Кирка из алмаза",
+      "aliases": [
+        "diamond pickaxe",
+        "кирка из алмаза",
+        "diamond pickaxe"
+      ],
+      "category": "инструмент",
+      "icon": "https://minecraft.wiki/images/Invicon_Diamond_Pickaxe.png",
+      "facts": [
+        "Добывает руды и камень",
+        "Материал: алмаз",
+        "Категория: «инструмент»"
+      ]
+    },
+    {
+      "id": "diamond_axe",
+      "name": "Топор из алмаза",
+      "aliases": [
+        "diamond axe",
+        "топор из алмаза",
+        "diamond axe"
+      ],
+      "category": "инструмент",
+      "icon": "https://minecraft.wiki/images/Invicon_Diamond_Axe.png",
+      "facts": [
+        "Быстро рубит деревья",
+        "Материал: алмаз",
+        "Категория: «инструмент»"
+      ]
+    },
+    {
+      "id": "diamond_shovel",
+      "name": "Лопата из алмаза",
+      "aliases": [
+        "diamond shovel",
+        "лопата из алмаза",
+        "diamond shovel"
+      ],
+      "category": "инструмент",
+      "icon": "https://minecraft.wiki/images/Invicon_Diamond_Shovel.png",
+      "facts": [
+        "Копает землю, песок и гравий",
+        "Материал: алмаз",
+        "Категория: «инструмент»"
+      ]
+    },
+    {
+      "id": "diamond_hoe",
+      "name": "Мотыга из алмаза",
+      "aliases": [
+        "diamond hoe",
+        "мотыга из алмаза",
+        "diamond hoe"
+      ],
+      "category": "инструмент",
+      "icon": "https://minecraft.wiki/images/Invicon_Diamond_Hoe.png",
+      "facts": [
+        "Вспахивает землю под посевы",
+        "Материал: алмаз",
+        "Категория: «инструмент»"
+      ]
+    },
+    {
+      "id": "netherite_sword",
+      "name": "Меч из незерита",
+      "aliases": [
+        "netherite sword",
+        "меч из незерита",
+        "netherite sword"
+      ],
+      "category": "оружие",
+      "icon": "https://minecraft.wiki/images/Invicon_Netherite_Sword.png",
+      "facts": [
+        "Оружие ближнего боя",
+        "Материал: незерит",
+        "Категория: «оружие»"
+      ]
+    },
+    {
+      "id": "netherite_pickaxe",
+      "name": "Кирка из незерита",
+      "aliases": [
+        "netherite pickaxe",
+        "кирка из незерита",
+        "netherite pickaxe"
+      ],
+      "category": "инструмент",
+      "icon": "https://minecraft.wiki/images/Invicon_Netherite_Pickaxe.png",
+      "facts": [
+        "Добывает руды и камень",
+        "Материал: незерит",
+        "Категория: «инструмент»"
+      ]
+    },
+    {
+      "id": "netherite_axe",
+      "name": "Топор из незерита",
+      "aliases": [
+        "netherite axe",
+        "топор из незерита",
+        "netherite axe"
+      ],
+      "category": "инструмент",
+      "icon": "https://minecraft.wiki/images/Invicon_Netherite_Axe.png",
+      "facts": [
+        "Быстро рубит деревья",
+        "Материал: незерит",
+        "Категория: «инструмент»"
+      ]
+    },
+    {
+      "id": "netherite_shovel",
+      "name": "Лопата из незерита",
+      "aliases": [
+        "netherite shovel",
+        "лопата из незерита",
+        "netherite shovel"
+      ],
+      "category": "инструмент",
+      "icon": "https://minecraft.wiki/images/Invicon_Netherite_Shovel.png",
+      "facts": [
+        "Копает землю, песок и гравий",
+        "Материал: незерит",
+        "Категория: «инструмент»"
+      ]
+    },
+    {
+      "id": "netherite_hoe",
+      "name": "Мотыга из незерита",
+      "aliases": [
+        "netherite hoe",
+        "мотыга из незерита",
+        "netherite hoe"
+      ],
+      "category": "инструмент",
+      "icon": "https://minecraft.wiki/images/Invicon_Netherite_Hoe.png",
+      "facts": [
+        "Вспахивает землю под посевы",
+        "Материал: незерит",
+        "Категория: «инструмент»"
+      ]
+    },
+    {
+      "id": "leather_helmet",
+      "name": "Шлем из кожи",
+      "aliases": [
+        "leather helmet",
+        "шлем из кожи",
+        "leather helmet"
+      ],
+      "category": "броня",
+      "icon": "https://minecraft.wiki/images/Invicon_Leather_Cap.png",
+      "facts": [
+        "Защищает голову",
+        "Материал: кожа",
+        "Категория: «броня»"
+      ]
+    },
+    {
+      "id": "leather_chestplate",
+      "name": "Нагрудник из кожи",
+      "aliases": [
+        "leather chestplate",
+        "нагрудник из кожи",
+        "leather chestplate"
+      ],
+      "category": "броня",
+      "icon": "https://minecraft.wiki/images/Invicon_Leather_Tunic.png",
+      "facts": [
+        "Защищает торс",
+        "Материал: кожа",
+        "Категория: «броня»"
+      ]
+    },
+    {
+      "id": "leather_leggings",
+      "name": "Поножи из кожи",
+      "aliases": [
+        "leather leggings",
+        "поножи из кожи",
+        "leather leggings"
+      ],
+      "category": "броня",
+      "icon": "https://minecraft.wiki/images/Invicon_Leather_Pants.png",
+      "facts": [
+        "Защищает ноги",
+        "Материал: кожа",
+        "Категория: «броня»"
+      ]
+    },
+    {
+      "id": "leather_boots",
+      "name": "Ботинки из кожи",
+      "aliases": [
+        "leather boots",
+        "ботинки из кожи",
+        "leather boots"
+      ],
+      "category": "броня",
+      "icon": "https://minecraft.wiki/images/Invicon_Leather_Boots.png",
+      "facts": [
+        "Защищает стопы",
+        "Материал: кожа",
+        "Категория: «броня»"
+      ]
+    },
+    {
+      "id": "chainmail_helmet",
+      "name": "Шлем из кольчужной сетки",
+      "aliases": [
+        "chainmail helmet",
+        "шлем из кольчужной сетки",
+        "chainmail helmet"
+      ],
+      "category": "броня",
+      "icon": "https://minecraft.wiki/images/Invicon_Chainmail_Helmet.png",
+      "facts": [
+        "Защищает голову",
+        "Материал: железо",
+        "Категория: «броня»"
+      ]
+    },
+    {
+      "id": "chainmail_chestplate",
+      "name": "Нагрудник из кольчужной сетки",
+      "aliases": [
+        "chainmail chestplate",
+        "нагрудник из кольчужной сетки",
+        "chainmail chestplate"
+      ],
+      "category": "броня",
+      "icon": "https://minecraft.wiki/images/Invicon_Chainmail_Chestplate.png",
+      "facts": [
+        "Защищает торс",
+        "Материал: железо",
+        "Категория: «броня»"
+      ]
+    },
+    {
+      "id": "chainmail_leggings",
+      "name": "Поножи из кольчужной сетки",
+      "aliases": [
+        "chainmail leggings",
+        "поножи из кольчужной сетки",
+        "chainmail leggings"
+      ],
+      "category": "броня",
+      "icon": "https://minecraft.wiki/images/Invicon_Chainmail_Leggings.png",
+      "facts": [
+        "Защищает ноги",
+        "Материал: железо",
+        "Категория: «броня»"
+      ]
+    },
+    {
+      "id": "chainmail_boots",
+      "name": "Ботинки из кольчужной сетки",
+      "aliases": [
+        "chainmail boots",
+        "ботинки из кольчужной сетки",
+        "chainmail boots"
+      ],
+      "category": "броня",
+      "icon": "https://minecraft.wiki/images/Invicon_Chainmail_Boots.png",
+      "facts": [
+        "Защищает стопы",
+        "Материал: железо",
+        "Категория: «броня»"
+      ]
+    },
+    {
+      "id": "iron_helmet",
+      "name": "Шлем из железа",
+      "aliases": [
+        "iron helmet",
+        "шлем из железа",
+        "iron helmet"
+      ],
+      "category": "броня",
+      "icon": "https://minecraft.wiki/images/Invicon_Iron_Helmet.png",
+      "facts": [
+        "Защищает голову",
+        "Материал: железо",
+        "Категория: «броня»"
+      ]
+    },
+    {
+      "id": "iron_chestplate",
+      "name": "Нагрудник из железа",
+      "aliases": [
+        "iron chestplate",
+        "нагрудник из железа",
+        "iron chestplate"
+      ],
+      "category": "броня",
+      "icon": "https://minecraft.wiki/images/Invicon_Iron_Chestplate.png",
+      "facts": [
+        "Защищает торс",
+        "Материал: железо",
+        "Категория: «броня»"
+      ]
+    },
+    {
+      "id": "iron_leggings",
+      "name": "Поножи из железа",
+      "aliases": [
+        "iron leggings",
+        "поножи из железа",
+        "iron leggings"
+      ],
+      "category": "броня",
+      "icon": "https://minecraft.wiki/images/Invicon_Iron_Leggings.png",
+      "facts": [
+        "Защищает ноги",
+        "Материал: железо",
+        "Категория: «броня»"
+      ]
+    },
+    {
+      "id": "iron_boots",
+      "name": "Ботинки из железа",
+      "aliases": [
+        "iron boots",
+        "ботинки из железа",
+        "iron boots"
+      ],
+      "category": "броня",
+      "icon": "https://minecraft.wiki/images/Invicon_Iron_Boots.png",
+      "facts": [
+        "Защищает стопы",
+        "Материал: железо",
+        "Категория: «броня»"
+      ]
+    },
+    {
+      "id": "golden_helmet",
+      "name": "Шлем из золота",
+      "aliases": [
+        "gold helmet",
+        "шлем из золота",
+        "gold helmet"
+      ],
+      "category": "броня",
+      "icon": "https://minecraft.wiki/images/Invicon_Golden_Helmet.png",
+      "facts": [
+        "Защищает голову",
+        "Материал: золото",
+        "Категория: «броня»"
+      ]
+    },
+    {
+      "id": "golden_chestplate",
+      "name": "Нагрудник из золота",
+      "aliases": [
+        "gold chestplate",
+        "нагрудник из золота",
+        "gold chestplate"
+      ],
+      "category": "броня",
+      "icon": "https://minecraft.wiki/images/Invicon_Golden_Chestplate.png",
+      "facts": [
+        "Защищает торс",
+        "Материал: золото",
+        "Категория: «броня»"
+      ]
+    },
+    {
+      "id": "golden_leggings",
+      "name": "Поножи из золота",
+      "aliases": [
+        "gold leggings",
+        "поножи из золота",
+        "gold leggings"
+      ],
+      "category": "броня",
+      "icon": "https://minecraft.wiki/images/Invicon_Golden_Leggings.png",
+      "facts": [
+        "Защищает ноги",
+        "Материал: золото",
+        "Категория: «броня»"
+      ]
+    },
+    {
+      "id": "golden_boots",
+      "name": "Ботинки из золота",
+      "aliases": [
+        "gold boots",
+        "ботинки из золота",
+        "gold boots"
+      ],
+      "category": "броня",
+      "icon": "https://minecraft.wiki/images/Invicon_Golden_Boots.png",
+      "facts": [
+        "Защищает стопы",
+        "Материал: золото",
+        "Категория: «броня»"
+      ]
+    },
+    {
+      "id": "diamond_helmet",
+      "name": "Шлем из алмаза",
+      "aliases": [
+        "diamond helmet",
+        "шлем из алмаза",
+        "diamond helmet"
+      ],
+      "category": "броня",
+      "icon": "https://minecraft.wiki/images/Invicon_Diamond_Helmet.png",
+      "facts": [
+        "Защищает голову",
+        "Материал: алмаз",
+        "Категория: «броня»"
+      ]
+    },
+    {
+      "id": "diamond_chestplate",
+      "name": "Нагрудник из алмаза",
+      "aliases": [
+        "diamond chestplate",
+        "нагрудник из алмаза",
+        "diamond chestplate"
+      ],
+      "category": "броня",
+      "icon": "https://minecraft.wiki/images/Invicon_Diamond_Chestplate.png",
+      "facts": [
+        "Защищает торс",
+        "Материал: алмаз",
+        "Категория: «броня»"
+      ]
+    },
+    {
+      "id": "diamond_leggings",
+      "name": "Поножи из алмаза",
+      "aliases": [
+        "diamond leggings",
+        "поножи из алмаза",
+        "diamond leggings"
+      ],
+      "category": "броня",
+      "icon": "https://minecraft.wiki/images/Invicon_Diamond_Leggings.png",
+      "facts": [
+        "Защищает ноги",
+        "Материал: алмаз",
+        "Категория: «броня»"
+      ]
+    },
+    {
+      "id": "diamond_boots",
+      "name": "Ботинки из алмаза",
+      "aliases": [
+        "diamond boots",
+        "ботинки из алмаза",
+        "diamond boots"
+      ],
+      "category": "броня",
+      "icon": "https://minecraft.wiki/images/Invicon_Diamond_Boots.png",
+      "facts": [
+        "Защищает стопы",
+        "Материал: алмаз",
+        "Категория: «броня»"
+      ]
+    },
+    {
+      "id": "netherite_helmet",
+      "name": "Шлем из незерита",
+      "aliases": [
+        "netherite helmet",
+        "шлем из незерита",
+        "netherite helmet"
+      ],
+      "category": "броня",
+      "icon": "https://minecraft.wiki/images/Invicon_Netherite_Helmet.png",
+      "facts": [
+        "Защищает голову",
+        "Материал: незерит",
+        "Категория: «броня»"
+      ]
+    },
+    {
+      "id": "netherite_chestplate",
+      "name": "Нагрудник из незерита",
+      "aliases": [
+        "netherite chestplate",
+        "нагрудник из незерита",
+        "netherite chestplate"
+      ],
+      "category": "броня",
+      "icon": "https://minecraft.wiki/images/Invicon_Netherite_Chestplate.png",
+      "facts": [
+        "Защищает торс",
+        "Материал: незерит",
+        "Категория: «броня»"
+      ]
+    },
+    {
+      "id": "netherite_leggings",
+      "name": "Поножи из незерита",
+      "aliases": [
+        "netherite leggings",
+        "поножи из незерита",
+        "netherite leggings"
+      ],
+      "category": "броня",
+      "icon": "https://minecraft.wiki/images/Invicon_Netherite_Leggings.png",
+      "facts": [
+        "Защищает ноги",
+        "Материал: незерит",
+        "Категория: «броня»"
+      ]
+    },
+    {
+      "id": "netherite_boots",
+      "name": "Ботинки из незерита",
+      "aliases": [
+        "netherite boots",
+        "ботинки из незерита",
+        "netherite boots"
+      ],
+      "category": "броня",
+      "icon": "https://minecraft.wiki/images/Invicon_Netherite_Boots.png",
+      "facts": [
+        "Защищает стопы",
+        "Материал: незерит",
+        "Категория: «броня»"
       ]
     }
   ],
@@ -2548,6 +4689,2338 @@ export default {
       "hardness": "высокая",
       "tool": "каменная кирка+",
       "trait": "К нему можно привязать компас"
+    },
+    {
+      "id": "white_wool",
+      "name": "Белая шерсть",
+      "aliases": [
+        "белый wool"
+      ],
+      "category": "шерсть",
+      "hardness": "низкая",
+      "tool": "мотыга (быстрее)",
+      "trait": "Окрашенный блок шерсти, даёт кровать и ковёр"
+    },
+    {
+      "id": "white_concrete",
+      "name": "Бетон (белый)",
+      "aliases": [
+        "белый concrete"
+      ],
+      "category": "бетон",
+      "hardness": "средняя",
+      "tool": "кирка",
+      "trait": "Прочный строительный блок"
+    },
+    {
+      "id": "white_terracotta",
+      "name": "Терракота (белый)",
+      "aliases": [
+        "белый terracotta"
+      ],
+      "category": "глина",
+      "hardness": "средняя",
+      "tool": "кирка",
+      "trait": "Обожжённая глина нужного цвета"
+    },
+    {
+      "id": "white_stained_glass",
+      "name": "Белое стекло",
+      "aliases": [
+        "белый stained glass"
+      ],
+      "category": "стекло",
+      "hardness": "очень низкая",
+      "tool": "любой",
+      "trait": "Прозрачный окрашенный блок"
+    },
+    {
+      "id": "white_carpet",
+      "name": "Ковёр (белый)",
+      "aliases": [
+        "белый carpet"
+      ],
+      "category": "декор",
+      "hardness": "очень низкая",
+      "tool": "мотыга (быстрее)",
+      "trait": "Тонкий блок, стелется поверх других блоков"
+    },
+    {
+      "id": "white_bed",
+      "name": "Белая кровать",
+      "aliases": [
+        "белый bed"
+      ],
+      "category": "функциональный",
+      "hardness": "низкая",
+      "tool": "любой",
+      "trait": "Можно спать и менять точку спавна"
+    },
+    {
+      "id": "orange_wool",
+      "name": "Оранжевая шерсть",
+      "aliases": [
+        "оранжевый wool"
+      ],
+      "category": "шерсть",
+      "hardness": "низкая",
+      "tool": "мотыга (быстрее)",
+      "trait": "Окрашенный блок шерсти, даёт кровать и ковёр"
+    },
+    {
+      "id": "orange_concrete",
+      "name": "Бетон (оранжевый)",
+      "aliases": [
+        "оранжевый concrete"
+      ],
+      "category": "бетон",
+      "hardness": "средняя",
+      "tool": "кирка",
+      "trait": "Прочный строительный блок"
+    },
+    {
+      "id": "orange_terracotta",
+      "name": "Терракота (оранжевый)",
+      "aliases": [
+        "оранжевый terracotta"
+      ],
+      "category": "глина",
+      "hardness": "средняя",
+      "tool": "кирка",
+      "trait": "Обожжённая глина нужного цвета"
+    },
+    {
+      "id": "orange_stained_glass",
+      "name": "Оранжевое стекло",
+      "aliases": [
+        "оранжевый stained glass"
+      ],
+      "category": "стекло",
+      "hardness": "очень низкая",
+      "tool": "любой",
+      "trait": "Прозрачный окрашенный блок"
+    },
+    {
+      "id": "orange_carpet",
+      "name": "Ковёр (оранжевый)",
+      "aliases": [
+        "оранжевый carpet"
+      ],
+      "category": "декор",
+      "hardness": "очень низкая",
+      "tool": "мотыга (быстрее)",
+      "trait": "Тонкий блок, стелется поверх других блоков"
+    },
+    {
+      "id": "orange_bed",
+      "name": "Оранжевая кровать",
+      "aliases": [
+        "оранжевый bed"
+      ],
+      "category": "функциональный",
+      "hardness": "низкая",
+      "tool": "любой",
+      "trait": "Можно спать и менять точку спавна"
+    },
+    {
+      "id": "magenta_wool",
+      "name": "Пурпурная шерсть",
+      "aliases": [
+        "пурпурный wool"
+      ],
+      "category": "шерсть",
+      "hardness": "низкая",
+      "tool": "мотыга (быстрее)",
+      "trait": "Окрашенный блок шерсти, даёт кровать и ковёр"
+    },
+    {
+      "id": "magenta_concrete",
+      "name": "Бетон (пурпурный)",
+      "aliases": [
+        "пурпурный concrete"
+      ],
+      "category": "бетон",
+      "hardness": "средняя",
+      "tool": "кирка",
+      "trait": "Прочный строительный блок"
+    },
+    {
+      "id": "magenta_terracotta",
+      "name": "Терракота (пурпурный)",
+      "aliases": [
+        "пурпурный terracotta"
+      ],
+      "category": "глина",
+      "hardness": "средняя",
+      "tool": "кирка",
+      "trait": "Обожжённая глина нужного цвета"
+    },
+    {
+      "id": "magenta_stained_glass",
+      "name": "Пурпурное стекло",
+      "aliases": [
+        "пурпурный stained glass"
+      ],
+      "category": "стекло",
+      "hardness": "очень низкая",
+      "tool": "любой",
+      "trait": "Прозрачный окрашенный блок"
+    },
+    {
+      "id": "magenta_carpet",
+      "name": "Ковёр (пурпурный)",
+      "aliases": [
+        "пурпурный carpet"
+      ],
+      "category": "декор",
+      "hardness": "очень низкая",
+      "tool": "мотыга (быстрее)",
+      "trait": "Тонкий блок, стелется поверх других блоков"
+    },
+    {
+      "id": "magenta_bed",
+      "name": "Пурпурная кровать",
+      "aliases": [
+        "пурпурный bed"
+      ],
+      "category": "функциональный",
+      "hardness": "низкая",
+      "tool": "любой",
+      "trait": "Можно спать и менять точку спавна"
+    },
+    {
+      "id": "light_blue_wool",
+      "name": "Голубая шерсть",
+      "aliases": [
+        "голубой wool"
+      ],
+      "category": "шерсть",
+      "hardness": "низкая",
+      "tool": "мотыга (быстрее)",
+      "trait": "Окрашенный блок шерсти, даёт кровать и ковёр"
+    },
+    {
+      "id": "light_blue_concrete",
+      "name": "Бетон (голубой)",
+      "aliases": [
+        "голубой concrete"
+      ],
+      "category": "бетон",
+      "hardness": "средняя",
+      "tool": "кирка",
+      "trait": "Прочный строительный блок"
+    },
+    {
+      "id": "light_blue_terracotta",
+      "name": "Терракота (голубой)",
+      "aliases": [
+        "голубой terracotta"
+      ],
+      "category": "глина",
+      "hardness": "средняя",
+      "tool": "кирка",
+      "trait": "Обожжённая глина нужного цвета"
+    },
+    {
+      "id": "light_blue_stained_glass",
+      "name": "Голубое стекло",
+      "aliases": [
+        "голубой stained glass"
+      ],
+      "category": "стекло",
+      "hardness": "очень низкая",
+      "tool": "любой",
+      "trait": "Прозрачный окрашенный блок"
+    },
+    {
+      "id": "light_blue_carpet",
+      "name": "Ковёр (голубой)",
+      "aliases": [
+        "голубой carpet"
+      ],
+      "category": "декор",
+      "hardness": "очень низкая",
+      "tool": "мотыга (быстрее)",
+      "trait": "Тонкий блок, стелется поверх других блоков"
+    },
+    {
+      "id": "light_blue_bed",
+      "name": "Голубая кровать",
+      "aliases": [
+        "голубой bed"
+      ],
+      "category": "функциональный",
+      "hardness": "низкая",
+      "tool": "любой",
+      "trait": "Можно спать и менять точку спавна"
+    },
+    {
+      "id": "yellow_wool",
+      "name": "Жёлтая шерсть",
+      "aliases": [
+        "жёлтый wool"
+      ],
+      "category": "шерсть",
+      "hardness": "низкая",
+      "tool": "мотыга (быстрее)",
+      "trait": "Окрашенный блок шерсти, даёт кровать и ковёр"
+    },
+    {
+      "id": "yellow_concrete",
+      "name": "Бетон (жёлтый)",
+      "aliases": [
+        "жёлтый concrete"
+      ],
+      "category": "бетон",
+      "hardness": "средняя",
+      "tool": "кирка",
+      "trait": "Прочный строительный блок"
+    },
+    {
+      "id": "yellow_terracotta",
+      "name": "Терракота (жёлтый)",
+      "aliases": [
+        "жёлтый terracotta"
+      ],
+      "category": "глина",
+      "hardness": "средняя",
+      "tool": "кирка",
+      "trait": "Обожжённая глина нужного цвета"
+    },
+    {
+      "id": "yellow_stained_glass",
+      "name": "Жёлтое стекло",
+      "aliases": [
+        "жёлтый stained glass"
+      ],
+      "category": "стекло",
+      "hardness": "очень низкая",
+      "tool": "любой",
+      "trait": "Прозрачный окрашенный блок"
+    },
+    {
+      "id": "yellow_carpet",
+      "name": "Ковёр (жёлтый)",
+      "aliases": [
+        "жёлтый carpet"
+      ],
+      "category": "декор",
+      "hardness": "очень низкая",
+      "tool": "мотыга (быстрее)",
+      "trait": "Тонкий блок, стелется поверх других блоков"
+    },
+    {
+      "id": "yellow_bed",
+      "name": "Жёлтая кровать",
+      "aliases": [
+        "жёлтый bed"
+      ],
+      "category": "функциональный",
+      "hardness": "низкая",
+      "tool": "любой",
+      "trait": "Можно спать и менять точку спавна"
+    },
+    {
+      "id": "lime_wool",
+      "name": "Лаймовая шерсть",
+      "aliases": [
+        "лаймовый wool"
+      ],
+      "category": "шерсть",
+      "hardness": "низкая",
+      "tool": "мотыга (быстрее)",
+      "trait": "Окрашенный блок шерсти, даёт кровать и ковёр"
+    },
+    {
+      "id": "lime_concrete",
+      "name": "Бетон (лаймовый)",
+      "aliases": [
+        "лаймовый concrete"
+      ],
+      "category": "бетон",
+      "hardness": "средняя",
+      "tool": "кирка",
+      "trait": "Прочный строительный блок"
+    },
+    {
+      "id": "lime_terracotta",
+      "name": "Терракота (лаймовый)",
+      "aliases": [
+        "лаймовый terracotta"
+      ],
+      "category": "глина",
+      "hardness": "средняя",
+      "tool": "кирка",
+      "trait": "Обожжённая глина нужного цвета"
+    },
+    {
+      "id": "lime_stained_glass",
+      "name": "Лаймовое стекло",
+      "aliases": [
+        "лаймовый stained glass"
+      ],
+      "category": "стекло",
+      "hardness": "очень низкая",
+      "tool": "любой",
+      "trait": "Прозрачный окрашенный блок"
+    },
+    {
+      "id": "lime_carpet",
+      "name": "Ковёр (лаймовый)",
+      "aliases": [
+        "лаймовый carpet"
+      ],
+      "category": "декор",
+      "hardness": "очень низкая",
+      "tool": "мотыга (быстрее)",
+      "trait": "Тонкий блок, стелется поверх других блоков"
+    },
+    {
+      "id": "lime_bed",
+      "name": "Лаймовая кровать",
+      "aliases": [
+        "лаймовый bed"
+      ],
+      "category": "функциональный",
+      "hardness": "низкая",
+      "tool": "любой",
+      "trait": "Можно спать и менять точку спавна"
+    },
+    {
+      "id": "pink_wool",
+      "name": "Розовая шерсть",
+      "aliases": [
+        "розовый wool"
+      ],
+      "category": "шерсть",
+      "hardness": "низкая",
+      "tool": "мотыга (быстрее)",
+      "trait": "Окрашенный блок шерсти, даёт кровать и ковёр"
+    },
+    {
+      "id": "pink_concrete",
+      "name": "Бетон (розовый)",
+      "aliases": [
+        "розовый concrete"
+      ],
+      "category": "бетон",
+      "hardness": "средняя",
+      "tool": "кирка",
+      "trait": "Прочный строительный блок"
+    },
+    {
+      "id": "pink_terracotta",
+      "name": "Терракота (розовый)",
+      "aliases": [
+        "розовый terracotta"
+      ],
+      "category": "глина",
+      "hardness": "средняя",
+      "tool": "кирка",
+      "trait": "Обожжённая глина нужного цвета"
+    },
+    {
+      "id": "pink_stained_glass",
+      "name": "Розовое стекло",
+      "aliases": [
+        "розовый stained glass"
+      ],
+      "category": "стекло",
+      "hardness": "очень низкая",
+      "tool": "любой",
+      "trait": "Прозрачный окрашенный блок"
+    },
+    {
+      "id": "pink_carpet",
+      "name": "Ковёр (розовый)",
+      "aliases": [
+        "розовый carpet"
+      ],
+      "category": "декор",
+      "hardness": "очень низкая",
+      "tool": "мотыга (быстрее)",
+      "trait": "Тонкий блок, стелется поверх других блоков"
+    },
+    {
+      "id": "pink_bed",
+      "name": "Розовая кровать",
+      "aliases": [
+        "розовый bed"
+      ],
+      "category": "функциональный",
+      "hardness": "низкая",
+      "tool": "любой",
+      "trait": "Можно спать и менять точку спавна"
+    },
+    {
+      "id": "gray_wool",
+      "name": "Серая шерсть",
+      "aliases": [
+        "серый wool"
+      ],
+      "category": "шерсть",
+      "hardness": "низкая",
+      "tool": "мотыга (быстрее)",
+      "trait": "Окрашенный блок шерсти, даёт кровать и ковёр"
+    },
+    {
+      "id": "gray_concrete",
+      "name": "Бетон (серый)",
+      "aliases": [
+        "серый concrete"
+      ],
+      "category": "бетон",
+      "hardness": "средняя",
+      "tool": "кирка",
+      "trait": "Прочный строительный блок"
+    },
+    {
+      "id": "gray_terracotta",
+      "name": "Терракота (серый)",
+      "aliases": [
+        "серый terracotta"
+      ],
+      "category": "глина",
+      "hardness": "средняя",
+      "tool": "кирка",
+      "trait": "Обожжённая глина нужного цвета"
+    },
+    {
+      "id": "gray_stained_glass",
+      "name": "Серое стекло",
+      "aliases": [
+        "серый stained glass"
+      ],
+      "category": "стекло",
+      "hardness": "очень низкая",
+      "tool": "любой",
+      "trait": "Прозрачный окрашенный блок"
+    },
+    {
+      "id": "gray_carpet",
+      "name": "Ковёр (серый)",
+      "aliases": [
+        "серый carpet"
+      ],
+      "category": "декор",
+      "hardness": "очень низкая",
+      "tool": "мотыга (быстрее)",
+      "trait": "Тонкий блок, стелется поверх других блоков"
+    },
+    {
+      "id": "gray_bed",
+      "name": "Серая кровать",
+      "aliases": [
+        "серый bed"
+      ],
+      "category": "функциональный",
+      "hardness": "низкая",
+      "tool": "любой",
+      "trait": "Можно спать и менять точку спавна"
+    },
+    {
+      "id": "light_gray_wool",
+      "name": "Светло-серая шерсть",
+      "aliases": [
+        "светло-серый wool"
+      ],
+      "category": "шерсть",
+      "hardness": "низкая",
+      "tool": "мотыга (быстрее)",
+      "trait": "Окрашенный блок шерсти, даёт кровать и ковёр"
+    },
+    {
+      "id": "light_gray_concrete",
+      "name": "Бетон (светло-серый)",
+      "aliases": [
+        "светло-серый concrete"
+      ],
+      "category": "бетон",
+      "hardness": "средняя",
+      "tool": "кирка",
+      "trait": "Прочный строительный блок"
+    },
+    {
+      "id": "light_gray_terracotta",
+      "name": "Терракота (светло-серый)",
+      "aliases": [
+        "светло-серый terracotta"
+      ],
+      "category": "глина",
+      "hardness": "средняя",
+      "tool": "кирка",
+      "trait": "Обожжённая глина нужного цвета"
+    },
+    {
+      "id": "light_gray_stained_glass",
+      "name": "Светло-серое стекло",
+      "aliases": [
+        "светло-серый stained glass"
+      ],
+      "category": "стекло",
+      "hardness": "очень низкая",
+      "tool": "любой",
+      "trait": "Прозрачный окрашенный блок"
+    },
+    {
+      "id": "light_gray_carpet",
+      "name": "Ковёр (светло-серый)",
+      "aliases": [
+        "светло-серый carpet"
+      ],
+      "category": "декор",
+      "hardness": "очень низкая",
+      "tool": "мотыга (быстрее)",
+      "trait": "Тонкий блок, стелется поверх других блоков"
+    },
+    {
+      "id": "light_gray_bed",
+      "name": "Светло-серая кровать",
+      "aliases": [
+        "светло-серый bed"
+      ],
+      "category": "функциональный",
+      "hardness": "низкая",
+      "tool": "любой",
+      "trait": "Можно спать и менять точку спавна"
+    },
+    {
+      "id": "cyan_wool",
+      "name": "Бирюзовая шерсть",
+      "aliases": [
+        "бирюзовый wool"
+      ],
+      "category": "шерсть",
+      "hardness": "низкая",
+      "tool": "мотыга (быстрее)",
+      "trait": "Окрашенный блок шерсти, даёт кровать и ковёр"
+    },
+    {
+      "id": "cyan_concrete",
+      "name": "Бетон (бирюзовый)",
+      "aliases": [
+        "бирюзовый concrete"
+      ],
+      "category": "бетон",
+      "hardness": "средняя",
+      "tool": "кирка",
+      "trait": "Прочный строительный блок"
+    },
+    {
+      "id": "cyan_terracotta",
+      "name": "Терракота (бирюзовый)",
+      "aliases": [
+        "бирюзовый terracotta"
+      ],
+      "category": "глина",
+      "hardness": "средняя",
+      "tool": "кирка",
+      "trait": "Обожжённая глина нужного цвета"
+    },
+    {
+      "id": "cyan_stained_glass",
+      "name": "Бирюзовое стекло",
+      "aliases": [
+        "бирюзовый stained glass"
+      ],
+      "category": "стекло",
+      "hardness": "очень низкая",
+      "tool": "любой",
+      "trait": "Прозрачный окрашенный блок"
+    },
+    {
+      "id": "cyan_carpet",
+      "name": "Ковёр (бирюзовый)",
+      "aliases": [
+        "бирюзовый carpet"
+      ],
+      "category": "декор",
+      "hardness": "очень низкая",
+      "tool": "мотыга (быстрее)",
+      "trait": "Тонкий блок, стелется поверх других блоков"
+    },
+    {
+      "id": "cyan_bed",
+      "name": "Бирюзовая кровать",
+      "aliases": [
+        "бирюзовый bed"
+      ],
+      "category": "функциональный",
+      "hardness": "низкая",
+      "tool": "любой",
+      "trait": "Можно спать и менять точку спавна"
+    },
+    {
+      "id": "purple_wool",
+      "name": "Фиолетовая шерсть",
+      "aliases": [
+        "фиолетовый wool"
+      ],
+      "category": "шерсть",
+      "hardness": "низкая",
+      "tool": "мотыга (быстрее)",
+      "trait": "Окрашенный блок шерсти, даёт кровать и ковёр"
+    },
+    {
+      "id": "purple_concrete",
+      "name": "Бетон (фиолетовый)",
+      "aliases": [
+        "фиолетовый concrete"
+      ],
+      "category": "бетон",
+      "hardness": "средняя",
+      "tool": "кирка",
+      "trait": "Прочный строительный блок"
+    },
+    {
+      "id": "purple_terracotta",
+      "name": "Терракота (фиолетовый)",
+      "aliases": [
+        "фиолетовый terracotta"
+      ],
+      "category": "глина",
+      "hardness": "средняя",
+      "tool": "кирка",
+      "trait": "Обожжённая глина нужного цвета"
+    },
+    {
+      "id": "purple_stained_glass",
+      "name": "Фиолетовое стекло",
+      "aliases": [
+        "фиолетовый stained glass"
+      ],
+      "category": "стекло",
+      "hardness": "очень низкая",
+      "tool": "любой",
+      "trait": "Прозрачный окрашенный блок"
+    },
+    {
+      "id": "purple_carpet",
+      "name": "Ковёр (фиолетовый)",
+      "aliases": [
+        "фиолетовый carpet"
+      ],
+      "category": "декор",
+      "hardness": "очень низкая",
+      "tool": "мотыга (быстрее)",
+      "trait": "Тонкий блок, стелется поверх других блоков"
+    },
+    {
+      "id": "purple_bed",
+      "name": "Фиолетовая кровать",
+      "aliases": [
+        "фиолетовый bed"
+      ],
+      "category": "функциональный",
+      "hardness": "низкая",
+      "tool": "любой",
+      "trait": "Можно спать и менять точку спавна"
+    },
+    {
+      "id": "blue_wool",
+      "name": "Синяя шерсть",
+      "aliases": [
+        "синий wool"
+      ],
+      "category": "шерсть",
+      "hardness": "низкая",
+      "tool": "мотыга (быстрее)",
+      "trait": "Окрашенный блок шерсти, даёт кровать и ковёр"
+    },
+    {
+      "id": "blue_concrete",
+      "name": "Бетон (синий)",
+      "aliases": [
+        "синий concrete"
+      ],
+      "category": "бетон",
+      "hardness": "средняя",
+      "tool": "кирка",
+      "trait": "Прочный строительный блок"
+    },
+    {
+      "id": "blue_terracotta",
+      "name": "Терракота (синий)",
+      "aliases": [
+        "синий terracotta"
+      ],
+      "category": "глина",
+      "hardness": "средняя",
+      "tool": "кирка",
+      "trait": "Обожжённая глина нужного цвета"
+    },
+    {
+      "id": "blue_stained_glass",
+      "name": "Синее стекло",
+      "aliases": [
+        "синий stained glass"
+      ],
+      "category": "стекло",
+      "hardness": "очень низкая",
+      "tool": "любой",
+      "trait": "Прозрачный окрашенный блок"
+    },
+    {
+      "id": "blue_carpet",
+      "name": "Ковёр (синий)",
+      "aliases": [
+        "синий carpet"
+      ],
+      "category": "декор",
+      "hardness": "очень низкая",
+      "tool": "мотыга (быстрее)",
+      "trait": "Тонкий блок, стелется поверх других блоков"
+    },
+    {
+      "id": "blue_bed",
+      "name": "Синяя кровать",
+      "aliases": [
+        "синий bed"
+      ],
+      "category": "функциональный",
+      "hardness": "низкая",
+      "tool": "любой",
+      "trait": "Можно спать и менять точку спавна"
+    },
+    {
+      "id": "brown_wool",
+      "name": "Коричневая шерсть",
+      "aliases": [
+        "коричневый wool"
+      ],
+      "category": "шерсть",
+      "hardness": "низкая",
+      "tool": "мотыга (быстрее)",
+      "trait": "Окрашенный блок шерсти, даёт кровать и ковёр"
+    },
+    {
+      "id": "brown_concrete",
+      "name": "Бетон (коричневый)",
+      "aliases": [
+        "коричневый concrete"
+      ],
+      "category": "бетон",
+      "hardness": "средняя",
+      "tool": "кирка",
+      "trait": "Прочный строительный блок"
+    },
+    {
+      "id": "brown_terracotta",
+      "name": "Терракота (коричневый)",
+      "aliases": [
+        "коричневый terracotta"
+      ],
+      "category": "глина",
+      "hardness": "средняя",
+      "tool": "кирка",
+      "trait": "Обожжённая глина нужного цвета"
+    },
+    {
+      "id": "brown_stained_glass",
+      "name": "Коричневое стекло",
+      "aliases": [
+        "коричневый stained glass"
+      ],
+      "category": "стекло",
+      "hardness": "очень низкая",
+      "tool": "любой",
+      "trait": "Прозрачный окрашенный блок"
+    },
+    {
+      "id": "brown_carpet",
+      "name": "Ковёр (коричневый)",
+      "aliases": [
+        "коричневый carpet"
+      ],
+      "category": "декор",
+      "hardness": "очень низкая",
+      "tool": "мотыга (быстрее)",
+      "trait": "Тонкий блок, стелется поверх других блоков"
+    },
+    {
+      "id": "brown_bed",
+      "name": "Коричневая кровать",
+      "aliases": [
+        "коричневый bed"
+      ],
+      "category": "функциональный",
+      "hardness": "низкая",
+      "tool": "любой",
+      "trait": "Можно спать и менять точку спавна"
+    },
+    {
+      "id": "green_wool",
+      "name": "Зелёная шерсть",
+      "aliases": [
+        "зелёный wool"
+      ],
+      "category": "шерсть",
+      "hardness": "низкая",
+      "tool": "мотыга (быстрее)",
+      "trait": "Окрашенный блок шерсти, даёт кровать и ковёр"
+    },
+    {
+      "id": "green_concrete",
+      "name": "Бетон (зелёный)",
+      "aliases": [
+        "зелёный concrete"
+      ],
+      "category": "бетон",
+      "hardness": "средняя",
+      "tool": "кирка",
+      "trait": "Прочный строительный блок"
+    },
+    {
+      "id": "green_terracotta",
+      "name": "Терракота (зелёный)",
+      "aliases": [
+        "зелёный terracotta"
+      ],
+      "category": "глина",
+      "hardness": "средняя",
+      "tool": "кирка",
+      "trait": "Обожжённая глина нужного цвета"
+    },
+    {
+      "id": "green_stained_glass",
+      "name": "Зелёное стекло",
+      "aliases": [
+        "зелёный stained glass"
+      ],
+      "category": "стекло",
+      "hardness": "очень низкая",
+      "tool": "любой",
+      "trait": "Прозрачный окрашенный блок"
+    },
+    {
+      "id": "green_carpet",
+      "name": "Ковёр (зелёный)",
+      "aliases": [
+        "зелёный carpet"
+      ],
+      "category": "декор",
+      "hardness": "очень низкая",
+      "tool": "мотыга (быстрее)",
+      "trait": "Тонкий блок, стелется поверх других блоков"
+    },
+    {
+      "id": "green_bed",
+      "name": "Зелёная кровать",
+      "aliases": [
+        "зелёный bed"
+      ],
+      "category": "функциональный",
+      "hardness": "низкая",
+      "tool": "любой",
+      "trait": "Можно спать и менять точку спавна"
+    },
+    {
+      "id": "red_wool",
+      "name": "Красная шерсть",
+      "aliases": [
+        "красный wool"
+      ],
+      "category": "шерсть",
+      "hardness": "низкая",
+      "tool": "мотыга (быстрее)",
+      "trait": "Окрашенный блок шерсти, даёт кровать и ковёр"
+    },
+    {
+      "id": "red_concrete",
+      "name": "Бетон (красный)",
+      "aliases": [
+        "красный concrete"
+      ],
+      "category": "бетон",
+      "hardness": "средняя",
+      "tool": "кирка",
+      "trait": "Прочный строительный блок"
+    },
+    {
+      "id": "red_terracotta",
+      "name": "Терракота (красный)",
+      "aliases": [
+        "красный terracotta"
+      ],
+      "category": "глина",
+      "hardness": "средняя",
+      "tool": "кирка",
+      "trait": "Обожжённая глина нужного цвета"
+    },
+    {
+      "id": "red_stained_glass",
+      "name": "Красное стекло",
+      "aliases": [
+        "красный stained glass"
+      ],
+      "category": "стекло",
+      "hardness": "очень низкая",
+      "tool": "любой",
+      "trait": "Прозрачный окрашенный блок"
+    },
+    {
+      "id": "red_carpet",
+      "name": "Ковёр (красный)",
+      "aliases": [
+        "красный carpet"
+      ],
+      "category": "декор",
+      "hardness": "очень низкая",
+      "tool": "мотыга (быстрее)",
+      "trait": "Тонкий блок, стелется поверх других блоков"
+    },
+    {
+      "id": "red_bed",
+      "name": "Красная кровать",
+      "aliases": [
+        "красный bed"
+      ],
+      "category": "функциональный",
+      "hardness": "низкая",
+      "tool": "любой",
+      "trait": "Можно спать и менять точку спавна"
+    },
+    {
+      "id": "black_wool",
+      "name": "Чёрная шерсть",
+      "aliases": [
+        "чёрный wool"
+      ],
+      "category": "шерсть",
+      "hardness": "низкая",
+      "tool": "мотыга (быстрее)",
+      "trait": "Окрашенный блок шерсти, даёт кровать и ковёр"
+    },
+    {
+      "id": "black_concrete",
+      "name": "Бетон (чёрный)",
+      "aliases": [
+        "чёрный concrete"
+      ],
+      "category": "бетон",
+      "hardness": "средняя",
+      "tool": "кирка",
+      "trait": "Прочный строительный блок"
+    },
+    {
+      "id": "black_terracotta",
+      "name": "Терракота (чёрный)",
+      "aliases": [
+        "чёрный terracotta"
+      ],
+      "category": "глина",
+      "hardness": "средняя",
+      "tool": "кирка",
+      "trait": "Обожжённая глина нужного цвета"
+    },
+    {
+      "id": "black_stained_glass",
+      "name": "Чёрное стекло",
+      "aliases": [
+        "чёрный stained glass"
+      ],
+      "category": "стекло",
+      "hardness": "очень низкая",
+      "tool": "любой",
+      "trait": "Прозрачный окрашенный блок"
+    },
+    {
+      "id": "black_carpet",
+      "name": "Ковёр (чёрный)",
+      "aliases": [
+        "чёрный carpet"
+      ],
+      "category": "декор",
+      "hardness": "очень низкая",
+      "tool": "мотыга (быстрее)",
+      "trait": "Тонкий блок, стелется поверх других блоков"
+    },
+    {
+      "id": "black_bed",
+      "name": "Чёрная кровать",
+      "aliases": [
+        "чёрный bed"
+      ],
+      "category": "функциональный",
+      "hardness": "низкая",
+      "tool": "любой",
+      "trait": "Можно спать и менять точку спавна"
+    },
+    {
+      "id": "oak_leaves",
+      "name": "Дубовая листья",
+      "aliases": [
+        "oak leaves"
+      ],
+      "category": "дерево",
+      "hardness": "очень низкая",
+      "tool": "ножницы (быстрее)",
+      "trait": "Листва, со временем исчезает"
+    },
+    {
+      "id": "oak_stairs",
+      "name": "Дубовая ступеньки",
+      "aliases": [
+        "oak stairs"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Наклонный блок для подъёма"
+    },
+    {
+      "id": "oak_slab",
+      "name": "Дубовая плита",
+      "aliases": [
+        "oak slab"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Половинный блок"
+    },
+    {
+      "id": "oak_fence",
+      "name": "Дубовая забор",
+      "aliases": [
+        "oak fence"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Ограда, не пропускает мобов"
+    },
+    {
+      "id": "oak_door",
+      "name": "Дубовая дверь",
+      "aliases": [
+        "oak door"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Открывается по нажатию или редстоуну"
+    },
+    {
+      "id": "oak_trapdoor",
+      "name": "Дубовая люк",
+      "aliases": [
+        "oak trapdoor"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Горизонтальная дверь в полу"
+    },
+    {
+      "id": "oak_fence_gate",
+      "name": "Дубовая ворота",
+      "aliases": [
+        "oak fence gate"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Проход в заборе"
+    },
+    {
+      "id": "spruce_log",
+      "name": "Еловая бревно",
+      "aliases": [
+        "spruce log"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Основной ствол дерева"
+    },
+    {
+      "id": "spruce_planks",
+      "name": "Еловая доски",
+      "aliases": [
+        "spruce planks"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Строительный материал из бревна"
+    },
+    {
+      "id": "spruce_leaves",
+      "name": "Еловая листья",
+      "aliases": [
+        "spruce leaves"
+      ],
+      "category": "дерево",
+      "hardness": "очень низкая",
+      "tool": "ножницы (быстрее)",
+      "trait": "Листва, со временем исчезает"
+    },
+    {
+      "id": "spruce_stairs",
+      "name": "Еловая ступеньки",
+      "aliases": [
+        "spruce stairs"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Наклонный блок для подъёма"
+    },
+    {
+      "id": "spruce_slab",
+      "name": "Еловая плита",
+      "aliases": [
+        "spruce slab"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Половинный блок"
+    },
+    {
+      "id": "spruce_fence",
+      "name": "Еловая забор",
+      "aliases": [
+        "spruce fence"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Ограда, не пропускает мобов"
+    },
+    {
+      "id": "spruce_door",
+      "name": "Еловая дверь",
+      "aliases": [
+        "spruce door"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Открывается по нажатию или редстоуну"
+    },
+    {
+      "id": "spruce_trapdoor",
+      "name": "Еловая люк",
+      "aliases": [
+        "spruce trapdoor"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Горизонтальная дверь в полу"
+    },
+    {
+      "id": "spruce_fence_gate",
+      "name": "Еловая ворота",
+      "aliases": [
+        "spruce fence gate"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Проход в заборе"
+    },
+    {
+      "id": "birch_log",
+      "name": "Берёзовая бревно",
+      "aliases": [
+        "birch log"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Основной ствол дерева"
+    },
+    {
+      "id": "birch_planks",
+      "name": "Берёзовая доски",
+      "aliases": [
+        "birch planks"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Строительный материал из бревна"
+    },
+    {
+      "id": "birch_leaves",
+      "name": "Берёзовая листья",
+      "aliases": [
+        "birch leaves"
+      ],
+      "category": "дерево",
+      "hardness": "очень низкая",
+      "tool": "ножницы (быстрее)",
+      "trait": "Листва, со временем исчезает"
+    },
+    {
+      "id": "birch_stairs",
+      "name": "Берёзовая ступеньки",
+      "aliases": [
+        "birch stairs"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Наклонный блок для подъёма"
+    },
+    {
+      "id": "birch_slab",
+      "name": "Берёзовая плита",
+      "aliases": [
+        "birch slab"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Половинный блок"
+    },
+    {
+      "id": "birch_fence",
+      "name": "Берёзовая забор",
+      "aliases": [
+        "birch fence"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Ограда, не пропускает мобов"
+    },
+    {
+      "id": "birch_door",
+      "name": "Берёзовая дверь",
+      "aliases": [
+        "birch door"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Открывается по нажатию или редстоуну"
+    },
+    {
+      "id": "birch_trapdoor",
+      "name": "Берёзовая люк",
+      "aliases": [
+        "birch trapdoor"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Горизонтальная дверь в полу"
+    },
+    {
+      "id": "birch_fence_gate",
+      "name": "Берёзовая ворота",
+      "aliases": [
+        "birch fence gate"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Проход в заборе"
+    },
+    {
+      "id": "jungle_log",
+      "name": "Тропическая бревно",
+      "aliases": [
+        "jungle log"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Основной ствол дерева"
+    },
+    {
+      "id": "jungle_planks",
+      "name": "Тропическая доски",
+      "aliases": [
+        "jungle planks"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Строительный материал из бревна"
+    },
+    {
+      "id": "jungle_leaves",
+      "name": "Тропическая листья",
+      "aliases": [
+        "jungle leaves"
+      ],
+      "category": "дерево",
+      "hardness": "очень низкая",
+      "tool": "ножницы (быстрее)",
+      "trait": "Листва, со временем исчезает"
+    },
+    {
+      "id": "jungle_stairs",
+      "name": "Тропическая ступеньки",
+      "aliases": [
+        "jungle stairs"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Наклонный блок для подъёма"
+    },
+    {
+      "id": "jungle_slab",
+      "name": "Тропическая плита",
+      "aliases": [
+        "jungle slab"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Половинный блок"
+    },
+    {
+      "id": "jungle_fence",
+      "name": "Тропическая забор",
+      "aliases": [
+        "jungle fence"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Ограда, не пропускает мобов"
+    },
+    {
+      "id": "jungle_door",
+      "name": "Тропическая дверь",
+      "aliases": [
+        "jungle door"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Открывается по нажатию или редстоуну"
+    },
+    {
+      "id": "jungle_trapdoor",
+      "name": "Тропическая люк",
+      "aliases": [
+        "jungle trapdoor"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Горизонтальная дверь в полу"
+    },
+    {
+      "id": "jungle_fence_gate",
+      "name": "Тропическая ворота",
+      "aliases": [
+        "jungle fence gate"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Проход в заборе"
+    },
+    {
+      "id": "acacia_log",
+      "name": "Акациевая бревно",
+      "aliases": [
+        "acacia log"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Основной ствол дерева"
+    },
+    {
+      "id": "acacia_planks",
+      "name": "Акациевая доски",
+      "aliases": [
+        "acacia planks"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Строительный материал из бревна"
+    },
+    {
+      "id": "acacia_leaves",
+      "name": "Акациевая листья",
+      "aliases": [
+        "acacia leaves"
+      ],
+      "category": "дерево",
+      "hardness": "очень низкая",
+      "tool": "ножницы (быстрее)",
+      "trait": "Листва, со временем исчезает"
+    },
+    {
+      "id": "acacia_stairs",
+      "name": "Акациевая ступеньки",
+      "aliases": [
+        "acacia stairs"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Наклонный блок для подъёма"
+    },
+    {
+      "id": "acacia_slab",
+      "name": "Акациевая плита",
+      "aliases": [
+        "acacia slab"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Половинный блок"
+    },
+    {
+      "id": "acacia_fence",
+      "name": "Акациевая забор",
+      "aliases": [
+        "acacia fence"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Ограда, не пропускает мобов"
+    },
+    {
+      "id": "acacia_door",
+      "name": "Акациевая дверь",
+      "aliases": [
+        "acacia door"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Открывается по нажатию или редстоуну"
+    },
+    {
+      "id": "acacia_trapdoor",
+      "name": "Акациевая люк",
+      "aliases": [
+        "acacia trapdoor"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Горизонтальная дверь в полу"
+    },
+    {
+      "id": "acacia_fence_gate",
+      "name": "Акациевая ворота",
+      "aliases": [
+        "acacia fence gate"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Проход в заборе"
+    },
+    {
+      "id": "dark_oak_log",
+      "name": "Тёмно-дубовая бревно",
+      "aliases": [
+        "dark oak log"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Основной ствол дерева"
+    },
+    {
+      "id": "dark_oak_planks",
+      "name": "Тёмно-дубовая доски",
+      "aliases": [
+        "dark oak planks"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Строительный материал из бревна"
+    },
+    {
+      "id": "dark_oak_leaves",
+      "name": "Тёмно-дубовая листья",
+      "aliases": [
+        "dark oak leaves"
+      ],
+      "category": "дерево",
+      "hardness": "очень низкая",
+      "tool": "ножницы (быстрее)",
+      "trait": "Листва, со временем исчезает"
+    },
+    {
+      "id": "dark_oak_stairs",
+      "name": "Тёмно-дубовая ступеньки",
+      "aliases": [
+        "dark oak stairs"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Наклонный блок для подъёма"
+    },
+    {
+      "id": "dark_oak_slab",
+      "name": "Тёмно-дубовая плита",
+      "aliases": [
+        "dark oak slab"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Половинный блок"
+    },
+    {
+      "id": "dark_oak_fence",
+      "name": "Тёмно-дубовая забор",
+      "aliases": [
+        "dark oak fence"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Ограда, не пропускает мобов"
+    },
+    {
+      "id": "dark_oak_door",
+      "name": "Тёмно-дубовая дверь",
+      "aliases": [
+        "dark oak door"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Открывается по нажатию или редстоуну"
+    },
+    {
+      "id": "dark_oak_trapdoor",
+      "name": "Тёмно-дубовая люк",
+      "aliases": [
+        "dark oak trapdoor"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Горизонтальная дверь в полу"
+    },
+    {
+      "id": "dark_oak_fence_gate",
+      "name": "Тёмно-дубовая ворота",
+      "aliases": [
+        "dark oak fence gate"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Проход в заборе"
+    },
+    {
+      "id": "mangrove_log",
+      "name": "Мангровая бревно",
+      "aliases": [
+        "mangrove log"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Основной ствол дерева"
+    },
+    {
+      "id": "mangrove_planks",
+      "name": "Мангровая доски",
+      "aliases": [
+        "mangrove planks"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Строительный материал из бревна"
+    },
+    {
+      "id": "mangrove_leaves",
+      "name": "Мангровая листья",
+      "aliases": [
+        "mangrove leaves"
+      ],
+      "category": "дерево",
+      "hardness": "очень низкая",
+      "tool": "ножницы (быстрее)",
+      "trait": "Листва, со временем исчезает"
+    },
+    {
+      "id": "mangrove_stairs",
+      "name": "Мангровая ступеньки",
+      "aliases": [
+        "mangrove stairs"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Наклонный блок для подъёма"
+    },
+    {
+      "id": "mangrove_slab",
+      "name": "Мангровая плита",
+      "aliases": [
+        "mangrove slab"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Половинный блок"
+    },
+    {
+      "id": "mangrove_fence",
+      "name": "Мангровая забор",
+      "aliases": [
+        "mangrove fence"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Ограда, не пропускает мобов"
+    },
+    {
+      "id": "mangrove_door",
+      "name": "Мангровая дверь",
+      "aliases": [
+        "mangrove door"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Открывается по нажатию или редстоуну"
+    },
+    {
+      "id": "mangrove_trapdoor",
+      "name": "Мангровая люк",
+      "aliases": [
+        "mangrove trapdoor"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Горизонтальная дверь в полу"
+    },
+    {
+      "id": "mangrove_fence_gate",
+      "name": "Мангровая ворота",
+      "aliases": [
+        "mangrove fence gate"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Проход в заборе"
+    },
+    {
+      "id": "cherry_log",
+      "name": "Вишнёвая бревно",
+      "aliases": [
+        "cherry log"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Основной ствол дерева"
+    },
+    {
+      "id": "cherry_planks",
+      "name": "Вишнёвая доски",
+      "aliases": [
+        "cherry planks"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Строительный материал из бревна"
+    },
+    {
+      "id": "cherry_leaves",
+      "name": "Вишнёвая листья",
+      "aliases": [
+        "cherry leaves"
+      ],
+      "category": "дерево",
+      "hardness": "очень низкая",
+      "tool": "ножницы (быстрее)",
+      "trait": "Листва, со временем исчезает"
+    },
+    {
+      "id": "cherry_stairs",
+      "name": "Вишнёвая ступеньки",
+      "aliases": [
+        "cherry stairs"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Наклонный блок для подъёма"
+    },
+    {
+      "id": "cherry_slab",
+      "name": "Вишнёвая плита",
+      "aliases": [
+        "cherry slab"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Половинный блок"
+    },
+    {
+      "id": "cherry_fence",
+      "name": "Вишнёвая забор",
+      "aliases": [
+        "cherry fence"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Ограда, не пропускает мобов"
+    },
+    {
+      "id": "cherry_door",
+      "name": "Вишнёвая дверь",
+      "aliases": [
+        "cherry door"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Открывается по нажатию или редстоуну"
+    },
+    {
+      "id": "cherry_trapdoor",
+      "name": "Вишнёвая люк",
+      "aliases": [
+        "cherry trapdoor"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Горизонтальная дверь в полу"
+    },
+    {
+      "id": "cherry_fence_gate",
+      "name": "Вишнёвая ворота",
+      "aliases": [
+        "cherry fence gate"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Проход в заборе"
+    },
+    {
+      "id": "pale_oak_log",
+      "name": "Бледно-дубовая бревно",
+      "aliases": [
+        "pale oak log"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Основной ствол дерева"
+    },
+    {
+      "id": "pale_oak_planks",
+      "name": "Бледно-дубовая доски",
+      "aliases": [
+        "pale oak planks"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Строительный материал из бревна"
+    },
+    {
+      "id": "pale_oak_leaves",
+      "name": "Бледно-дубовая листья",
+      "aliases": [
+        "pale oak leaves"
+      ],
+      "category": "дерево",
+      "hardness": "очень низкая",
+      "tool": "ножницы (быстрее)",
+      "trait": "Листва, со временем исчезает"
+    },
+    {
+      "id": "pale_oak_stairs",
+      "name": "Бледно-дубовая ступеньки",
+      "aliases": [
+        "pale oak stairs"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Наклонный блок для подъёма"
+    },
+    {
+      "id": "pale_oak_slab",
+      "name": "Бледно-дубовая плита",
+      "aliases": [
+        "pale oak slab"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Половинный блок"
+    },
+    {
+      "id": "pale_oak_fence",
+      "name": "Бледно-дубовая забор",
+      "aliases": [
+        "pale oak fence"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Ограда, не пропускает мобов"
+    },
+    {
+      "id": "pale_oak_door",
+      "name": "Бледно-дубовая дверь",
+      "aliases": [
+        "pale oak door"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Открывается по нажатию или редстоуну"
+    },
+    {
+      "id": "pale_oak_trapdoor",
+      "name": "Бледно-дубовая люк",
+      "aliases": [
+        "pale oak trapdoor"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Горизонтальная дверь в полу"
+    },
+    {
+      "id": "pale_oak_fence_gate",
+      "name": "Бледно-дубовая ворота",
+      "aliases": [
+        "pale oak fence gate"
+      ],
+      "category": "дерево",
+      "hardness": "низкая",
+      "tool": "топор (быстрее)",
+      "trait": "Проход в заборе"
+    },
+    {
+      "id": "emerald_ore",
+      "name": "Изумрудная руда",
+      "aliases": [
+        "emerald ore"
+      ],
+      "category": "руда",
+      "hardness": "средняя",
+      "tool": "кирка (нужен уровень)",
+      "trait": "Даёт изумруды"
+    },
+    {
+      "id": "lapis_ore",
+      "name": "Лазуритовая руда",
+      "aliases": [
+        "lapis ore"
+      ],
+      "category": "руда",
+      "hardness": "средняя",
+      "tool": "кирка (нужен уровень)",
+      "trait": "Даёт лазурит"
+    },
+    {
+      "id": "redstone_ore",
+      "name": "Редстоуновая руда",
+      "aliases": [
+        "redstone ore"
+      ],
+      "category": "руда",
+      "hardness": "средняя",
+      "tool": "кирка (нужен уровень)",
+      "trait": "Даёт пыль редстоуна"
+    },
+    {
+      "id": "copper_ore",
+      "name": "Медная руда",
+      "aliases": [
+        "copper ore"
+      ],
+      "category": "руда",
+      "hardness": "средняя",
+      "tool": "кирка (нужен уровень)",
+      "trait": "Даёт сырую медь"
+    },
+    {
+      "id": "nether_gold_ore",
+      "name": "Золотая руда Незера",
+      "aliases": [
+        "nether gold ore"
+      ],
+      "category": "руда",
+      "hardness": "средняя",
+      "tool": "кирка (нужен уровень)",
+      "trait": "Даёт самородки золота"
+    },
+    {
+      "id": "barrel",
+      "name": "Бочка",
+      "aliases": [
+        "barrel"
+      ],
+      "category": "функциональный/природный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Хранилище, открывается с двух сторон"
+    },
+    {
+      "id": "smithing_table",
+      "name": "Стол кузнеца",
+      "aliases": [
+        "smithing table"
+      ],
+      "category": "функциональный/природный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Улучшает доспехи и инструменты"
+    },
+    {
+      "id": "loom",
+      "name": "Ткацкий станок",
+      "aliases": [
+        "loom"
+      ],
+      "category": "функциональный/природный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Создаёт флаги и узоры"
+    },
+    {
+      "id": "stonecutter",
+      "name": "Каменорез",
+      "aliases": [
+        "stonecutter"
+      ],
+      "category": "функциональный/природный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Экономно режет камень"
+    },
+    {
+      "id": "cartography_table",
+      "name": "Стол картографа",
+      "aliases": [
+        "cartography table"
+      ],
+      "category": "функциональный/природный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Работает с картами"
+    },
+    {
+      "id": "fletching_table",
+      "name": "Стол оперения",
+      "aliases": [
+        "fletching table"
+      ],
+      "category": "функциональный/природный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Работает со стрелами"
+    },
+    {
+      "id": "grindstone",
+      "name": "Точило",
+      "aliases": [
+        "grindstone"
+      ],
+      "category": "функциональный/природный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Снимает чары и чинит"
+    },
+    {
+      "id": "lectern",
+      "name": "Кафедра",
+      "aliases": [
+        "lectern"
+      ],
+      "category": "функциональный/природный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Держит книгу, подаёт редстоун"
+    },
+    {
+      "id": "chiseled_bookshelf",
+      "name": "Резная книжная полка",
+      "aliases": [
+        "chiseled bookshelf"
+      ],
+      "category": "функциональный/природный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Хранит и сортирует книги"
+    },
+    {
+      "id": "composter",
+      "name": "Компостер",
+      "aliases": [
+        "composter"
+      ],
+      "category": "функциональный/природный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Превращает органику в землю"
+    },
+    {
+      "id": "lightning_rod",
+      "name": "Громоотвод",
+      "aliases": [
+        "lightning rod"
+      ],
+      "category": "функциональный/природный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Притягивает молнию, проводит сигнал"
+    },
+    {
+      "id": "sculk_shrieker",
+      "name": "Скалк-крикун",
+      "aliases": [
+        "sculk shrieker"
+      ],
+      "category": "функциональный/природный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Призывает хранителя"
+    },
+    {
+      "id": "sculk_catalyst",
+      "name": "Скалк-катализатор",
+      "aliases": [
+        "sculk catalyst"
+      ],
+      "category": "функциональный/природный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Распространяет скалк"
+    },
+    {
+      "id": "end_portal_frame",
+      "name": "Рамка портала Края",
+      "aliases": [
+        "end portal frame"
+      ],
+      "category": "функциональный/природный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Держит око Эндера"
+    },
+    {
+      "id": "end_stone",
+      "name": "Крайний камень",
+      "aliases": [
+        "end stone"
+      ],
+      "category": "функциональный/природный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Основной блок Края"
+    },
+    {
+      "id": "purpur_block",
+      "name": "Пурпурный блок",
+      "aliases": [
+        "purpur block"
+      ],
+      "category": "функциональный/природный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Блок из лопнувшего плода хоруса"
+    },
+    {
+      "id": "bone_block",
+      "name": "Костный блок",
+      "aliases": [
+        "bone block"
+      ],
+      "category": "функциональный/природный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Декоративный блок из костей"
+    },
+    {
+      "id": "honeycomb_block",
+      "name": "Блок сот",
+      "aliases": [
+        "honeycomb block"
+      ],
+      "category": "функциональный/природный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Добывается из улья"
+    },
+    {
+      "id": "beehive",
+      "name": "Улей",
+      "aliases": [
+        "beehive"
+      ],
+      "category": "функциональный/природный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Дом для пчёл, даёт мёд"
+    },
+    {
+      "id": "froglight",
+      "name": "Фроглайт",
+      "aliases": [
+        "froglight"
+      ],
+      "category": "функциональный/природный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Светящийся блок из лягушек"
+    },
+    {
+      "id": "shroomlight",
+      "name": "Грибной свет",
+      "aliases": [
+        "shroomlight"
+      ],
+      "category": "функциональный/природный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Светится в грибных биомах"
+    },
+    {
+      "id": "redstone_lamp_block",
+      "name": "Лампа редстоуна",
+      "aliases": [
+        "redstone lamp"
+      ],
+      "category": "функциональный/природный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Светится от сигнала"
+    },
+    {
+      "id": "turtle_egg",
+      "name": "Яйцо черепахи",
+      "aliases": [
+        "turtle egg"
+      ],
+      "category": "функциональный/природный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Разбивается, вырастает черепаха"
+    },
+    {
+      "id": "sniffer_egg",
+      "name": "Яйцо нюхача",
+      "aliases": [
+        "sniffer egg"
+      ],
+      "category": "функциональный/природный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Вылупляется в нюхача"
+    },
+    {
+      "id": "snow_block",
+      "name": "Блок снега",
+      "aliases": [
+        "snow block"
+      ],
+      "category": "функциональный/природный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Из четырёх снежков"
+    },
+    {
+      "id": "packed_ice",
+      "name": "Упакованный лёд",
+      "aliases": [
+        "packed ice"
+      ],
+      "category": "функциональный/природный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Ледяной блок из девяти кусков"
+    },
+    {
+      "id": "blue_ice",
+      "name": "Голубой лёд",
+      "aliases": [
+        "blue ice"
+      ],
+      "category": "функциональный/природный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Скользкий блок в глубокой воде"
+    },
+    {
+      "id": "mud",
+      "name": "Грязь",
+      "aliases": [
+        "mud"
+      ],
+      "category": "функциональный/природный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Новая грязь в болотах 1.19"
+    },
+    {
+      "id": "packed_mud",
+      "name": "Прессованная грязь",
+      "aliases": [
+        "packed mud"
+      ],
+      "category": "функциональный/природный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Из четырёх грязевых блоков"
+    },
+    {
+      "id": "mangrove_roots",
+      "name": "Мангровые корни",
+      "aliases": [
+        "mangrove roots"
+      ],
+      "category": "функциональный/природный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Корневой блок мангров"
+    },
+    {
+      "id": "tuff",
+      "name": "Туф",
+      "aliases": [
+        "tuff"
+      ],
+      "category": "функциональный/природный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Камень в глубоких слоях"
+    },
+    {
+      "id": "calcite",
+      "name": "Кальцит",
+      "aliases": [
+        "calcite"
+      ],
+      "category": "функциональный/природный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Белый минерал в пещерах"
     }
   ],
   "recipes": [
@@ -2813,7 +7286,7 @@ export default {
         "compass",
         "компас"
       ],
-      "icon": "https://minecraft.wiki/images/Invicon_Compass.png",
+      "icon": "https://minecraft.wiki/images/Invicon_Compass.gif",
       "ingredients": [
         "Железный слиток",
         "Железный слиток",
@@ -2829,7 +7302,7 @@ export default {
         "clock",
         "часы"
       ],
-      "icon": "https://minecraft.wiki/images/Invicon_Clock.png",
+      "icon": "https://minecraft.wiki/images/Invicon_Clock.gif",
       "ingredients": [
         "Золотой слиток",
         "Золотой слиток",
@@ -3431,6 +7904,2717 @@ export default {
         "Щиток броненосца",
         "Щиток броненосца"
       ]
+    },
+    {
+      "id": "wooden_sword",
+      "name": "Меч из дерева",
+      "aliases": [
+        "wooden sword",
+        "wooden sword"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Wooden_Sword.png",
+      "ingredients": [
+        "Доски",
+        "Доски",
+        "Палка"
+      ]
+    },
+    {
+      "id": "wooden_pickaxe",
+      "name": "Кирка из дерева",
+      "aliases": [
+        "wooden pickaxe",
+        "wooden pickaxe"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Wooden_Pickaxe.png",
+      "ingredients": [
+        "Доски",
+        "Доски",
+        "Доски",
+        "Палка",
+        "Палка"
+      ]
+    },
+    {
+      "id": "wooden_axe",
+      "name": "Топор из дерева",
+      "aliases": [
+        "wooden axe",
+        "wooden axe"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Wooden_Axe.png",
+      "ingredients": [
+        "Доски",
+        "Доски",
+        "Доски",
+        "Палка",
+        "Палка"
+      ]
+    },
+    {
+      "id": "wooden_shovel",
+      "name": "Лопата из дерева",
+      "aliases": [
+        "wooden shovel",
+        "wooden shovel"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Wooden_Shovel.png",
+      "ingredients": [
+        "Доски",
+        "Доски",
+        "Доски",
+        "Палка",
+        "Палка"
+      ]
+    },
+    {
+      "id": "wooden_hoe",
+      "name": "Мотыга из дерева",
+      "aliases": [
+        "wooden hoe",
+        "wooden hoe"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Wooden_Hoe.png",
+      "ingredients": [
+        "Доски",
+        "Доски",
+        "Палка",
+        "Палка"
+      ]
+    },
+    {
+      "id": "stone_sword",
+      "name": "Меч из камня",
+      "aliases": [
+        "stone sword",
+        "stone sword"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Stone_Sword.png",
+      "ingredients": [
+        "Булыжник",
+        "Булыжник",
+        "Палка"
+      ]
+    },
+    {
+      "id": "stone_pickaxe",
+      "name": "Кирка из камня",
+      "aliases": [
+        "stone pickaxe",
+        "stone pickaxe"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Stone_Pickaxe.png",
+      "ingredients": [
+        "Булыжник",
+        "Булыжник",
+        "Булыжник",
+        "Палка",
+        "Палка"
+      ]
+    },
+    {
+      "id": "stone_axe",
+      "name": "Топор из камня",
+      "aliases": [
+        "stone axe",
+        "stone axe"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Stone_Axe.png",
+      "ingredients": [
+        "Булыжник",
+        "Булыжник",
+        "Булыжник",
+        "Палка",
+        "Палка"
+      ]
+    },
+    {
+      "id": "stone_shovel",
+      "name": "Лопата из камня",
+      "aliases": [
+        "stone shovel",
+        "stone shovel"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Stone_Shovel.png",
+      "ingredients": [
+        "Булыжник",
+        "Булыжник",
+        "Булыжник",
+        "Палка",
+        "Палка"
+      ]
+    },
+    {
+      "id": "stone_hoe",
+      "name": "Мотыга из камня",
+      "aliases": [
+        "stone hoe",
+        "stone hoe"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Stone_Hoe.png",
+      "ingredients": [
+        "Булыжник",
+        "Булыжник",
+        "Палка",
+        "Палка"
+      ]
+    },
+    {
+      "id": "iron_sword",
+      "name": "Меч из железа",
+      "aliases": [
+        "iron sword",
+        "iron sword"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Iron_Sword.png",
+      "ingredients": [
+        "Железный слиток",
+        "Железный слиток",
+        "Палка"
+      ]
+    },
+    {
+      "id": "iron_axe",
+      "name": "Топор из железа",
+      "aliases": [
+        "iron axe",
+        "iron axe"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Iron_Axe.png",
+      "ingredients": [
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток",
+        "Палка",
+        "Палка"
+      ]
+    },
+    {
+      "id": "iron_shovel",
+      "name": "Лопата из железа",
+      "aliases": [
+        "iron shovel",
+        "iron shovel"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Iron_Shovel.png",
+      "ingredients": [
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток",
+        "Палка",
+        "Палка"
+      ]
+    },
+    {
+      "id": "iron_hoe",
+      "name": "Мотыга из железа",
+      "aliases": [
+        "iron hoe",
+        "iron hoe"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Iron_Hoe.png",
+      "ingredients": [
+        "Железный слиток",
+        "Железный слиток",
+        "Палка",
+        "Палка"
+      ]
+    },
+    {
+      "id": "golden_sword",
+      "name": "Меч из золота",
+      "aliases": [
+        "gold sword",
+        "gold sword"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Golden_Sword.png",
+      "ingredients": [
+        "Золотой слиток",
+        "Золотой слиток",
+        "Палка"
+      ]
+    },
+    {
+      "id": "golden_pickaxe",
+      "name": "Кирка из золота",
+      "aliases": [
+        "gold pickaxe",
+        "gold pickaxe"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Golden_Pickaxe.png",
+      "ingredients": [
+        "Золотой слиток",
+        "Золотой слиток",
+        "Золотой слиток",
+        "Палка",
+        "Палка"
+      ]
+    },
+    {
+      "id": "golden_axe",
+      "name": "Топор из золота",
+      "aliases": [
+        "gold axe",
+        "gold axe"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Golden_Axe.png",
+      "ingredients": [
+        "Золотой слиток",
+        "Золотой слиток",
+        "Золотой слиток",
+        "Палка",
+        "Палка"
+      ]
+    },
+    {
+      "id": "golden_shovel",
+      "name": "Лопата из золота",
+      "aliases": [
+        "gold shovel",
+        "gold shovel"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Golden_Shovel.png",
+      "ingredients": [
+        "Золотой слиток",
+        "Золотой слиток",
+        "Золотой слиток",
+        "Палка",
+        "Палка"
+      ]
+    },
+    {
+      "id": "golden_hoe",
+      "name": "Мотыга из золота",
+      "aliases": [
+        "gold hoe",
+        "gold hoe"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Golden_Hoe.png",
+      "ingredients": [
+        "Золотой слиток",
+        "Золотой слиток",
+        "Палка",
+        "Палка"
+      ]
+    },
+    {
+      "id": "diamond_pickaxe",
+      "name": "Кирка из алмаза",
+      "aliases": [
+        "diamond pickaxe",
+        "diamond pickaxe"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Diamond_Pickaxe.png",
+      "ingredients": [
+        "Алмаз",
+        "Алмаз",
+        "Алмаз",
+        "Палка",
+        "Палка"
+      ]
+    },
+    {
+      "id": "diamond_axe",
+      "name": "Топор из алмаза",
+      "aliases": [
+        "diamond axe",
+        "diamond axe"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Diamond_Axe.png",
+      "ingredients": [
+        "Алмаз",
+        "Алмаз",
+        "Алмаз",
+        "Палка",
+        "Палка"
+      ]
+    },
+    {
+      "id": "diamond_shovel",
+      "name": "Лопата из алмаза",
+      "aliases": [
+        "diamond shovel",
+        "diamond shovel"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Diamond_Shovel.png",
+      "ingredients": [
+        "Алмаз",
+        "Алмаз",
+        "Алмаз",
+        "Палка",
+        "Палка"
+      ]
+    },
+    {
+      "id": "diamond_hoe",
+      "name": "Мотыга из алмаза",
+      "aliases": [
+        "diamond hoe",
+        "diamond hoe"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Diamond_Hoe.png",
+      "ingredients": [
+        "Алмаз",
+        "Алмаз",
+        "Палка",
+        "Палка"
+      ]
+    },
+    {
+      "id": "netherite_sword",
+      "name": "Меч из незерита",
+      "aliases": [
+        "netherite sword",
+        "netherite sword"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Netherite_Sword.png",
+      "ingredients": [
+        "Незеритовый слиток",
+        "Незеритовый слиток",
+        "Палка"
+      ]
+    },
+    {
+      "id": "netherite_pickaxe",
+      "name": "Кирка из незерита",
+      "aliases": [
+        "netherite pickaxe",
+        "netherite pickaxe"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Netherite_Pickaxe.png",
+      "ingredients": [
+        "Незеритовый слиток",
+        "Незеритовый слиток",
+        "Незеритовый слиток",
+        "Палка",
+        "Палка"
+      ]
+    },
+    {
+      "id": "netherite_axe",
+      "name": "Топор из незерита",
+      "aliases": [
+        "netherite axe",
+        "netherite axe"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Netherite_Axe.png",
+      "ingredients": [
+        "Незеритовый слиток",
+        "Незеритовый слиток",
+        "Незеритовый слиток",
+        "Палка",
+        "Палка"
+      ]
+    },
+    {
+      "id": "netherite_shovel",
+      "name": "Лопата из незерита",
+      "aliases": [
+        "netherite shovel",
+        "netherite shovel"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Netherite_Shovel.png",
+      "ingredients": [
+        "Незеритовый слиток",
+        "Незеритовый слиток",
+        "Незеритовый слиток",
+        "Палка",
+        "Палка"
+      ]
+    },
+    {
+      "id": "netherite_hoe",
+      "name": "Мотыга из незерита",
+      "aliases": [
+        "netherite hoe",
+        "netherite hoe"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Netherite_Hoe.png",
+      "ingredients": [
+        "Незеритовый слиток",
+        "Незеритовый слиток",
+        "Палка",
+        "Палка"
+      ]
+    },
+    {
+      "id": "leather_helmet",
+      "name": "Шлем из кожи",
+      "aliases": [
+        "leather helmet",
+        "leather helmet"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Leather_Cap.png",
+      "ingredients": [
+        "Кожа",
+        "Кожа",
+        "Кожа",
+        "Кожа",
+        "Кожа"
+      ]
+    },
+    {
+      "id": "leather_chestplate",
+      "name": "Нагрудник из кожи",
+      "aliases": [
+        "leather chestplate",
+        "leather chestplate"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Leather_Tunic.png",
+      "ingredients": [
+        "Кожа",
+        "Кожа",
+        "Кожа",
+        "Кожа",
+        "Кожа",
+        "Кожа",
+        "Кожа",
+        "Кожа"
+      ]
+    },
+    {
+      "id": "leather_leggings",
+      "name": "Поножи из кожи",
+      "aliases": [
+        "leather leggings",
+        "leather leggings"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Leather_Pants.png",
+      "ingredients": [
+        "Кожа",
+        "Кожа",
+        "Кожа",
+        "Кожа",
+        "Кожа",
+        "Кожа",
+        "Кожа"
+      ]
+    },
+    {
+      "id": "leather_boots",
+      "name": "Ботинки из кожи",
+      "aliases": [
+        "leather boots",
+        "leather boots"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Leather_Boots.png",
+      "ingredients": [
+        "Кожа",
+        "Кожа",
+        "Кожа",
+        "Кожа"
+      ]
+    },
+    {
+      "id": "chainmail_helmet",
+      "name": "Шлем из кольчужной сетки",
+      "aliases": [
+        "chainmail helmet",
+        "chainmail helmet"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Chainmail_Helmet.png",
+      "ingredients": [
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток"
+      ]
+    },
+    {
+      "id": "chainmail_chestplate",
+      "name": "Нагрудник из кольчужной сетки",
+      "aliases": [
+        "chainmail chestplate",
+        "chainmail chestplate"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Chainmail_Chestplate.png",
+      "ingredients": [
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток"
+      ]
+    },
+    {
+      "id": "chainmail_leggings",
+      "name": "Поножи из кольчужной сетки",
+      "aliases": [
+        "chainmail leggings",
+        "chainmail leggings"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Chainmail_Leggings.png",
+      "ingredients": [
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток"
+      ]
+    },
+    {
+      "id": "chainmail_boots",
+      "name": "Ботинки из кольчужной сетки",
+      "aliases": [
+        "chainmail boots",
+        "chainmail boots"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Chainmail_Boots.png",
+      "ingredients": [
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток"
+      ]
+    },
+    {
+      "id": "iron_helmet",
+      "name": "Шлем из железа",
+      "aliases": [
+        "iron helmet",
+        "iron helmet"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Iron_Helmet.png",
+      "ingredients": [
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток"
+      ]
+    },
+    {
+      "id": "iron_chestplate",
+      "name": "Нагрудник из железа",
+      "aliases": [
+        "iron chestplate",
+        "iron chestplate"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Iron_Chestplate.png",
+      "ingredients": [
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток"
+      ]
+    },
+    {
+      "id": "iron_leggings",
+      "name": "Поножи из железа",
+      "aliases": [
+        "iron leggings",
+        "iron leggings"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Iron_Leggings.png",
+      "ingredients": [
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток"
+      ]
+    },
+    {
+      "id": "iron_boots",
+      "name": "Ботинки из железа",
+      "aliases": [
+        "iron boots",
+        "iron boots"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Iron_Boots.png",
+      "ingredients": [
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток"
+      ]
+    },
+    {
+      "id": "golden_helmet",
+      "name": "Шлем из золота",
+      "aliases": [
+        "gold helmet",
+        "gold helmet"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Golden_Helmet.png",
+      "ingredients": [
+        "Золотой слиток",
+        "Золотой слиток",
+        "Золотой слиток",
+        "Золотой слиток",
+        "Золотой слиток"
+      ]
+    },
+    {
+      "id": "golden_chestplate",
+      "name": "Нагрудник из золота",
+      "aliases": [
+        "gold chestplate",
+        "gold chestplate"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Golden_Chestplate.png",
+      "ingredients": [
+        "Золотой слиток",
+        "Золотой слиток",
+        "Золотой слиток",
+        "Золотой слиток",
+        "Золотой слиток",
+        "Золотой слиток",
+        "Золотой слиток",
+        "Золотой слиток"
+      ]
+    },
+    {
+      "id": "golden_leggings",
+      "name": "Поножи из золота",
+      "aliases": [
+        "gold leggings",
+        "gold leggings"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Golden_Leggings.png",
+      "ingredients": [
+        "Золотой слиток",
+        "Золотой слиток",
+        "Золотой слиток",
+        "Золотой слиток",
+        "Золотой слиток",
+        "Золотой слиток",
+        "Золотой слиток"
+      ]
+    },
+    {
+      "id": "golden_boots",
+      "name": "Ботинки из золота",
+      "aliases": [
+        "gold boots",
+        "gold boots"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Golden_Boots.png",
+      "ingredients": [
+        "Золотой слиток",
+        "Золотой слиток",
+        "Золотой слиток",
+        "Золотой слиток"
+      ]
+    },
+    {
+      "id": "diamond_helmet",
+      "name": "Шлем из алмаза",
+      "aliases": [
+        "diamond helmet",
+        "diamond helmet"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Diamond_Helmet.png",
+      "ingredients": [
+        "Алмаз",
+        "Алмаз",
+        "Алмаз",
+        "Алмаз",
+        "Алмаз"
+      ]
+    },
+    {
+      "id": "diamond_chestplate",
+      "name": "Нагрудник из алмаза",
+      "aliases": [
+        "diamond chestplate",
+        "diamond chestplate"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Diamond_Chestplate.png",
+      "ingredients": [
+        "Алмаз",
+        "Алмаз",
+        "Алмаз",
+        "Алмаз",
+        "Алмаз",
+        "Алмаз",
+        "Алмаз",
+        "Алмаз"
+      ]
+    },
+    {
+      "id": "diamond_leggings",
+      "name": "Поножи из алмаза",
+      "aliases": [
+        "diamond leggings",
+        "diamond leggings"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Diamond_Leggings.png",
+      "ingredients": [
+        "Алмаз",
+        "Алмаз",
+        "Алмаз",
+        "Алмаз",
+        "Алмаз",
+        "Алмаз",
+        "Алмаз"
+      ]
+    },
+    {
+      "id": "diamond_boots",
+      "name": "Ботинки из алмаза",
+      "aliases": [
+        "diamond boots",
+        "diamond boots"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Diamond_Boots.png",
+      "ingredients": [
+        "Алмаз",
+        "Алмаз",
+        "Алмаз",
+        "Алмаз"
+      ]
+    },
+    {
+      "id": "netherite_helmet",
+      "name": "Шлем из незерита",
+      "aliases": [
+        "netherite helmet",
+        "netherite helmet"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Netherite_Helmet.png",
+      "ingredients": [
+        "Незеритовый слиток",
+        "Незеритовый слиток",
+        "Незеритовый слиток",
+        "Незеритовый слиток",
+        "Незеритовый слиток"
+      ]
+    },
+    {
+      "id": "netherite_chestplate",
+      "name": "Нагрудник из незерита",
+      "aliases": [
+        "netherite chestplate",
+        "netherite chestplate"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Netherite_Chestplate.png",
+      "ingredients": [
+        "Незеритовый слиток",
+        "Незеритовый слиток",
+        "Незеритовый слиток",
+        "Незеритовый слиток",
+        "Незеритовый слиток",
+        "Незеритовый слиток",
+        "Незеритовый слиток",
+        "Незеритовый слиток"
+      ]
+    },
+    {
+      "id": "netherite_leggings",
+      "name": "Поножи из незерита",
+      "aliases": [
+        "netherite leggings",
+        "netherite leggings"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Netherite_Leggings.png",
+      "ingredients": [
+        "Незеритовый слиток",
+        "Незеритовый слиток",
+        "Незеритовый слиток",
+        "Незеритовый слиток",
+        "Незеритовый слиток",
+        "Незеритовый слиток",
+        "Незеритовый слиток"
+      ]
+    },
+    {
+      "id": "netherite_boots",
+      "name": "Ботинки из незерита",
+      "aliases": [
+        "netherite boots",
+        "netherite boots"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Netherite_Boots.png",
+      "ingredients": [
+        "Незеритовый слиток",
+        "Незеритовый слиток",
+        "Незеритовый слиток",
+        "Незеритовый слиток"
+      ]
+    },
+    {
+      "id": "oak_planks_recipe",
+      "name": "Дубовая доски",
+      "aliases": [
+        "oak planks"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Oak_Planks.png",
+      "ingredients": [
+        "Дубовая бревно"
+      ]
+    },
+    {
+      "id": "oak_stairs_recipe",
+      "name": "Дубовая ступеньки",
+      "aliases": [
+        "oak stairs"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Oak_Stairs.png",
+      "ingredients": [
+        "Дубовая доски",
+        "Дубовая доски",
+        "Дубовая доски",
+        "Дубовая доски",
+        "Дубовая доски",
+        "Дубовая доски"
+      ]
+    },
+    {
+      "id": "oak_slab_recipe",
+      "name": "Дубовая плита",
+      "aliases": [
+        "oak slab"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Oak_Slab.png",
+      "ingredients": [
+        "Дубовая доски",
+        "Дубовая доски",
+        "Дубовая доски"
+      ]
+    },
+    {
+      "id": "oak_fence_recipe",
+      "name": "Дубовая забор",
+      "aliases": [
+        "oak fence"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Oak_Fence.png",
+      "ingredients": [
+        "Дубовая доски",
+        "Палка",
+        "Дубовая доски",
+        "Палка"
+      ]
+    },
+    {
+      "id": "oak_door_recipe",
+      "name": "Дубовая дверь",
+      "aliases": [
+        "oak door"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Oak_Door.png",
+      "ingredients": [
+        "Дубовая доски",
+        "Дубовая доски",
+        "Дубовая доски",
+        "Дубовая доски",
+        "Дубовая доски",
+        "Дубовая доски"
+      ]
+    },
+    {
+      "id": "oak_boat_recipe",
+      "name": "Дубовая лодка",
+      "aliases": [
+        "oak boat"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Oak_Boat.png",
+      "ingredients": [
+        "Дубовая доски",
+        "Дубовая доски",
+        "Дубовая доски",
+        "Дубовая доски",
+        "Дубовая доски"
+      ]
+    },
+    {
+      "id": "spruce_planks_recipe",
+      "name": "Еловая доски",
+      "aliases": [
+        "spruce planks"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Spruce_Planks.png",
+      "ingredients": [
+        "Еловая бревно"
+      ]
+    },
+    {
+      "id": "spruce_stairs_recipe",
+      "name": "Еловая ступеньки",
+      "aliases": [
+        "spruce stairs"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Spruce_Stairs.png",
+      "ingredients": [
+        "Еловая доски",
+        "Еловая доски",
+        "Еловая доски",
+        "Еловая доски",
+        "Еловая доски",
+        "Еловая доски"
+      ]
+    },
+    {
+      "id": "spruce_slab_recipe",
+      "name": "Еловая плита",
+      "aliases": [
+        "spruce slab"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Spruce_Slab.png",
+      "ingredients": [
+        "Еловая доски",
+        "Еловая доски",
+        "Еловая доски"
+      ]
+    },
+    {
+      "id": "spruce_fence_recipe",
+      "name": "Еловая забор",
+      "aliases": [
+        "spruce fence"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Spruce_Fence.png",
+      "ingredients": [
+        "Еловая доски",
+        "Палка",
+        "Еловая доски",
+        "Палка"
+      ]
+    },
+    {
+      "id": "spruce_door_recipe",
+      "name": "Еловая дверь",
+      "aliases": [
+        "spruce door"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Spruce_Door.png",
+      "ingredients": [
+        "Еловая доски",
+        "Еловая доски",
+        "Еловая доски",
+        "Еловая доски",
+        "Еловая доски",
+        "Еловая доски"
+      ]
+    },
+    {
+      "id": "spruce_boat_recipe",
+      "name": "Еловая лодка",
+      "aliases": [
+        "spruce boat"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Spruce_Boat.png",
+      "ingredients": [
+        "Еловая доски",
+        "Еловая доски",
+        "Еловая доски",
+        "Еловая доски",
+        "Еловая доски"
+      ]
+    },
+    {
+      "id": "birch_planks_recipe",
+      "name": "Берёзовая доски",
+      "aliases": [
+        "birch planks"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Birch_Planks.png",
+      "ingredients": [
+        "Берёзовая бревно"
+      ]
+    },
+    {
+      "id": "birch_stairs_recipe",
+      "name": "Берёзовая ступеньки",
+      "aliases": [
+        "birch stairs"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Birch_Stairs.png",
+      "ingredients": [
+        "Берёзовая доски",
+        "Берёзовая доски",
+        "Берёзовая доски",
+        "Берёзовая доски",
+        "Берёзовая доски",
+        "Берёзовая доски"
+      ]
+    },
+    {
+      "id": "birch_slab_recipe",
+      "name": "Берёзовая плита",
+      "aliases": [
+        "birch slab"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Birch_Slab.png",
+      "ingredients": [
+        "Берёзовая доски",
+        "Берёзовая доски",
+        "Берёзовая доски"
+      ]
+    },
+    {
+      "id": "birch_fence_recipe",
+      "name": "Берёзовая забор",
+      "aliases": [
+        "birch fence"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Birch_Fence.png",
+      "ingredients": [
+        "Берёзовая доски",
+        "Палка",
+        "Берёзовая доски",
+        "Палка"
+      ]
+    },
+    {
+      "id": "birch_door_recipe",
+      "name": "Берёзовая дверь",
+      "aliases": [
+        "birch door"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Birch_Door.png",
+      "ingredients": [
+        "Берёзовая доски",
+        "Берёзовая доски",
+        "Берёзовая доски",
+        "Берёзовая доски",
+        "Берёзовая доски",
+        "Берёзовая доски"
+      ]
+    },
+    {
+      "id": "birch_boat_recipe",
+      "name": "Берёзовая лодка",
+      "aliases": [
+        "birch boat"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Birch_Boat.png",
+      "ingredients": [
+        "Берёзовая доски",
+        "Берёзовая доски",
+        "Берёзовая доски",
+        "Берёзовая доски",
+        "Берёзовая доски"
+      ]
+    },
+    {
+      "id": "jungle_planks_recipe",
+      "name": "Тропическая доски",
+      "aliases": [
+        "jungle planks"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Jungle_Planks.png",
+      "ingredients": [
+        "Тропическая бревно"
+      ]
+    },
+    {
+      "id": "jungle_stairs_recipe",
+      "name": "Тропическая ступеньки",
+      "aliases": [
+        "jungle stairs"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Jungle_Stairs.png",
+      "ingredients": [
+        "Тропическая доски",
+        "Тропическая доски",
+        "Тропическая доски",
+        "Тропическая доски",
+        "Тропическая доски",
+        "Тропическая доски"
+      ]
+    },
+    {
+      "id": "jungle_slab_recipe",
+      "name": "Тропическая плита",
+      "aliases": [
+        "jungle slab"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Jungle_Slab.png",
+      "ingredients": [
+        "Тропическая доски",
+        "Тропическая доски",
+        "Тропическая доски"
+      ]
+    },
+    {
+      "id": "jungle_fence_recipe",
+      "name": "Тропическая забор",
+      "aliases": [
+        "jungle fence"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Jungle_Fence.png",
+      "ingredients": [
+        "Тропическая доски",
+        "Палка",
+        "Тропическая доски",
+        "Палка"
+      ]
+    },
+    {
+      "id": "jungle_door_recipe",
+      "name": "Тропическая дверь",
+      "aliases": [
+        "jungle door"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Jungle_Door.png",
+      "ingredients": [
+        "Тропическая доски",
+        "Тропическая доски",
+        "Тропическая доски",
+        "Тропическая доски",
+        "Тропическая доски",
+        "Тропическая доски"
+      ]
+    },
+    {
+      "id": "jungle_boat_recipe",
+      "name": "Тропическая лодка",
+      "aliases": [
+        "jungle boat"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Jungle_Boat.png",
+      "ingredients": [
+        "Тропическая доски",
+        "Тропическая доски",
+        "Тропическая доски",
+        "Тропическая доски",
+        "Тропическая доски"
+      ]
+    },
+    {
+      "id": "acacia_planks_recipe",
+      "name": "Акациевая доски",
+      "aliases": [
+        "acacia planks"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Acacia_Planks.png",
+      "ingredients": [
+        "Акациевая бревно"
+      ]
+    },
+    {
+      "id": "acacia_stairs_recipe",
+      "name": "Акациевая ступеньки",
+      "aliases": [
+        "acacia stairs"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Acacia_Stairs.png",
+      "ingredients": [
+        "Акациевая доски",
+        "Акациевая доски",
+        "Акациевая доски",
+        "Акациевая доски",
+        "Акациевая доски",
+        "Акациевая доски"
+      ]
+    },
+    {
+      "id": "acacia_slab_recipe",
+      "name": "Акациевая плита",
+      "aliases": [
+        "acacia slab"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Acacia_Slab.png",
+      "ingredients": [
+        "Акациевая доски",
+        "Акациевая доски",
+        "Акациевая доски"
+      ]
+    },
+    {
+      "id": "acacia_fence_recipe",
+      "name": "Акациевая забор",
+      "aliases": [
+        "acacia fence"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Acacia_Fence.png",
+      "ingredients": [
+        "Акациевая доски",
+        "Палка",
+        "Акациевая доски",
+        "Палка"
+      ]
+    },
+    {
+      "id": "acacia_door_recipe",
+      "name": "Акациевая дверь",
+      "aliases": [
+        "acacia door"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Acacia_Door.png",
+      "ingredients": [
+        "Акациевая доски",
+        "Акациевая доски",
+        "Акациевая доски",
+        "Акациевая доски",
+        "Акациевая доски",
+        "Акациевая доски"
+      ]
+    },
+    {
+      "id": "acacia_boat_recipe",
+      "name": "Акациевая лодка",
+      "aliases": [
+        "acacia boat"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Acacia_Boat.png",
+      "ingredients": [
+        "Акациевая доски",
+        "Акациевая доски",
+        "Акациевая доски",
+        "Акациевая доски",
+        "Акациевая доски"
+      ]
+    },
+    {
+      "id": "dark_oak_planks_recipe",
+      "name": "Тёмно-дубовая доски",
+      "aliases": [
+        "dark oak planks"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Dark_Oak_Planks.png",
+      "ingredients": [
+        "Тёмно-дубовая бревно"
+      ]
+    },
+    {
+      "id": "dark_oak_stairs_recipe",
+      "name": "Тёмно-дубовая ступеньки",
+      "aliases": [
+        "dark oak stairs"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Dark_Oak_Stairs.png",
+      "ingredients": [
+        "Тёмно-дубовая доски",
+        "Тёмно-дубовая доски",
+        "Тёмно-дубовая доски",
+        "Тёмно-дубовая доски",
+        "Тёмно-дубовая доски",
+        "Тёмно-дубовая доски"
+      ]
+    },
+    {
+      "id": "dark_oak_slab_recipe",
+      "name": "Тёмно-дубовая плита",
+      "aliases": [
+        "dark oak slab"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Dark_Oak_Slab.png",
+      "ingredients": [
+        "Тёмно-дубовая доски",
+        "Тёмно-дубовая доски",
+        "Тёмно-дубовая доски"
+      ]
+    },
+    {
+      "id": "dark_oak_fence_recipe",
+      "name": "Тёмно-дубовая забор",
+      "aliases": [
+        "dark oak fence"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Dark_Oak_Fence.png",
+      "ingredients": [
+        "Тёмно-дубовая доски",
+        "Палка",
+        "Тёмно-дубовая доски",
+        "Палка"
+      ]
+    },
+    {
+      "id": "dark_oak_door_recipe",
+      "name": "Тёмно-дубовая дверь",
+      "aliases": [
+        "dark oak door"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Dark_Oak_Door.png",
+      "ingredients": [
+        "Тёмно-дубовая доски",
+        "Тёмно-дубовая доски",
+        "Тёмно-дубовая доски",
+        "Тёмно-дубовая доски",
+        "Тёмно-дубовая доски",
+        "Тёмно-дубовая доски"
+      ]
+    },
+    {
+      "id": "dark_oak_boat_recipe",
+      "name": "Тёмно-дубовая лодка",
+      "aliases": [
+        "dark oak boat"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Dark_Oak_Boat.png",
+      "ingredients": [
+        "Тёмно-дубовая доски",
+        "Тёмно-дубовая доски",
+        "Тёмно-дубовая доски",
+        "Тёмно-дубовая доски",
+        "Тёмно-дубовая доски"
+      ]
+    },
+    {
+      "id": "mangrove_planks_recipe",
+      "name": "Мангровая доски",
+      "aliases": [
+        "mangrove planks"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Mangrove_Planks.png",
+      "ingredients": [
+        "Мангровая бревно"
+      ]
+    },
+    {
+      "id": "mangrove_stairs_recipe",
+      "name": "Мангровая ступеньки",
+      "aliases": [
+        "mangrove stairs"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Mangrove_Stairs.png",
+      "ingredients": [
+        "Мангровая доски",
+        "Мангровая доски",
+        "Мангровая доски",
+        "Мангровая доски",
+        "Мангровая доски",
+        "Мангровая доски"
+      ]
+    },
+    {
+      "id": "mangrove_slab_recipe",
+      "name": "Мангровая плита",
+      "aliases": [
+        "mangrove slab"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Mangrove_Slab.png",
+      "ingredients": [
+        "Мангровая доски",
+        "Мангровая доски",
+        "Мангровая доски"
+      ]
+    },
+    {
+      "id": "mangrove_fence_recipe",
+      "name": "Мангровая забор",
+      "aliases": [
+        "mangrove fence"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Mangrove_Fence.png",
+      "ingredients": [
+        "Мангровая доски",
+        "Палка",
+        "Мангровая доски",
+        "Палка"
+      ]
+    },
+    {
+      "id": "mangrove_door_recipe",
+      "name": "Мангровая дверь",
+      "aliases": [
+        "mangrove door"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Mangrove_Door.png",
+      "ingredients": [
+        "Мангровая доски",
+        "Мангровая доски",
+        "Мангровая доски",
+        "Мангровая доски",
+        "Мангровая доски",
+        "Мангровая доски"
+      ]
+    },
+    {
+      "id": "mangrove_boat_recipe",
+      "name": "Мангровая лодка",
+      "aliases": [
+        "mangrove boat"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Mangrove_Boat.png",
+      "ingredients": [
+        "Мангровая доски",
+        "Мангровая доски",
+        "Мангровая доски",
+        "Мангровая доски",
+        "Мангровая доски"
+      ]
+    },
+    {
+      "id": "cherry_planks_recipe",
+      "name": "Вишнёвая доски",
+      "aliases": [
+        "cherry planks"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Cherry_Planks.png",
+      "ingredients": [
+        "Вишнёвая бревно"
+      ]
+    },
+    {
+      "id": "cherry_stairs_recipe",
+      "name": "Вишнёвая ступеньки",
+      "aliases": [
+        "cherry stairs"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Cherry_Stairs.png",
+      "ingredients": [
+        "Вишнёвая доски",
+        "Вишнёвая доски",
+        "Вишнёвая доски",
+        "Вишнёвая доски",
+        "Вишнёвая доски",
+        "Вишнёвая доски"
+      ]
+    },
+    {
+      "id": "cherry_slab_recipe",
+      "name": "Вишнёвая плита",
+      "aliases": [
+        "cherry slab"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Cherry_Slab.png",
+      "ingredients": [
+        "Вишнёвая доски",
+        "Вишнёвая доски",
+        "Вишнёвая доски"
+      ]
+    },
+    {
+      "id": "cherry_fence_recipe",
+      "name": "Вишнёвая забор",
+      "aliases": [
+        "cherry fence"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Cherry_Fence.png",
+      "ingredients": [
+        "Вишнёвая доски",
+        "Палка",
+        "Вишнёвая доски",
+        "Палка"
+      ]
+    },
+    {
+      "id": "cherry_door_recipe",
+      "name": "Вишнёвая дверь",
+      "aliases": [
+        "cherry door"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Cherry_Door.png",
+      "ingredients": [
+        "Вишнёвая доски",
+        "Вишнёвая доски",
+        "Вишнёвая доски",
+        "Вишнёвая доски",
+        "Вишнёвая доски",
+        "Вишнёвая доски"
+      ]
+    },
+    {
+      "id": "cherry_boat_recipe",
+      "name": "Вишнёвая лодка",
+      "aliases": [
+        "cherry boat"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Cherry_Boat.png",
+      "ingredients": [
+        "Вишнёвая доски",
+        "Вишнёвая доски",
+        "Вишнёвая доски",
+        "Вишнёвая доски",
+        "Вишнёвая доски"
+      ]
+    },
+    {
+      "id": "pale_oak_planks_recipe",
+      "name": "Бледно-дубовая доски",
+      "aliases": [
+        "pale oak planks"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Pale_Oak_Planks.png",
+      "ingredients": [
+        "Бледно-дубовая бревно"
+      ]
+    },
+    {
+      "id": "pale_oak_stairs_recipe",
+      "name": "Бледно-дубовая ступеньки",
+      "aliases": [
+        "pale oak stairs"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Pale_Oak_Stairs.png",
+      "ingredients": [
+        "Бледно-дубовая доски",
+        "Бледно-дубовая доски",
+        "Бледно-дубовая доски",
+        "Бледно-дубовая доски",
+        "Бледно-дубовая доски",
+        "Бледно-дубовая доски"
+      ]
+    },
+    {
+      "id": "pale_oak_slab_recipe",
+      "name": "Бледно-дубовая плита",
+      "aliases": [
+        "pale oak slab"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Pale_Oak_Slab.png",
+      "ingredients": [
+        "Бледно-дубовая доски",
+        "Бледно-дубовая доски",
+        "Бледно-дубовая доски"
+      ]
+    },
+    {
+      "id": "pale_oak_fence_recipe",
+      "name": "Бледно-дубовая забор",
+      "aliases": [
+        "pale oak fence"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Pale_Oak_Fence.png",
+      "ingredients": [
+        "Бледно-дубовая доски",
+        "Палка",
+        "Бледно-дубовая доски",
+        "Палка"
+      ]
+    },
+    {
+      "id": "pale_oak_door_recipe",
+      "name": "Бледно-дубовая дверь",
+      "aliases": [
+        "pale oak door"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Pale_Oak_Door.png",
+      "ingredients": [
+        "Бледно-дубовая доски",
+        "Бледно-дубовая доски",
+        "Бледно-дубовая доски",
+        "Бледно-дубовая доски",
+        "Бледно-дубовая доски",
+        "Бледно-дубовая доски"
+      ]
+    },
+    {
+      "id": "pale_oak_boat_recipe",
+      "name": "Бледно-дубовая лодка",
+      "aliases": [
+        "pale oak boat"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Pale_Oak_Boat.png",
+      "ingredients": [
+        "Бледно-дубовая доски",
+        "Бледно-дубовая доски",
+        "Бледно-дубовая доски",
+        "Бледно-дубовая доски",
+        "Бледно-дубовая доски"
+      ]
+    },
+    {
+      "id": "white_carpet_recipe",
+      "name": "Ковёр (белый)",
+      "aliases": [
+        "белый carpet"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_White_Carpet.png",
+      "ingredients": [
+        "Белый Wool",
+        "Белый Wool"
+      ]
+    },
+    {
+      "id": "white_bed_recipe",
+      "name": "Белая кровать",
+      "aliases": [
+        "белый bed"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_White_Bed.png",
+      "ingredients": [
+        "Шерсть",
+        "Шерсть",
+        "Шерсть",
+        "Доски",
+        "Доски",
+        "Доски"
+      ]
+    },
+    {
+      "id": "white_stained_glass_recipe",
+      "name": "Белое стекло",
+      "aliases": [
+        "белый stained glass"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_White_Stained_Glass.png",
+      "ingredients": [
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Белый краситель"
+      ]
+    },
+    {
+      "id": "orange_carpet_recipe",
+      "name": "Ковёр (оранжевый)",
+      "aliases": [
+        "оранжевый carpet"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Orange_Carpet.png",
+      "ingredients": [
+        "Оранжевый Wool",
+        "Оранжевый Wool"
+      ]
+    },
+    {
+      "id": "orange_bed_recipe",
+      "name": "Оранжевая кровать",
+      "aliases": [
+        "оранжевый bed"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Orange_Bed.png",
+      "ingredients": [
+        "Шерсть",
+        "Шерсть",
+        "Шерсть",
+        "Доски",
+        "Доски",
+        "Доски"
+      ]
+    },
+    {
+      "id": "orange_stained_glass_recipe",
+      "name": "Оранжевое стекло",
+      "aliases": [
+        "оранжевый stained glass"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Orange_Stained_Glass.png",
+      "ingredients": [
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Оранжевый краситель"
+      ]
+    },
+    {
+      "id": "magenta_carpet_recipe",
+      "name": "Ковёр (пурпурный)",
+      "aliases": [
+        "пурпурный carpet"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Magenta_Carpet.png",
+      "ingredients": [
+        "Пурпурный Wool",
+        "Пурпурный Wool"
+      ]
+    },
+    {
+      "id": "magenta_bed_recipe",
+      "name": "Пурпурная кровать",
+      "aliases": [
+        "пурпурный bed"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Magenta_Bed.png",
+      "ingredients": [
+        "Шерсть",
+        "Шерсть",
+        "Шерсть",
+        "Доски",
+        "Доски",
+        "Доски"
+      ]
+    },
+    {
+      "id": "magenta_stained_glass_recipe",
+      "name": "Пурпурное стекло",
+      "aliases": [
+        "пурпурный stained glass"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Magenta_Stained_Glass.png",
+      "ingredients": [
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Пурпурный краситель"
+      ]
+    },
+    {
+      "id": "light_blue_carpet_recipe",
+      "name": "Ковёр (голубой)",
+      "aliases": [
+        "голубой carpet"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Blue_Carpet.png",
+      "ingredients": [
+        "Голубой Wool",
+        "Голубой Wool"
+      ]
+    },
+    {
+      "id": "light_blue_bed_recipe",
+      "name": "Голубая кровать",
+      "aliases": [
+        "голубой bed"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Blue_Bed.png",
+      "ingredients": [
+        "Шерсть",
+        "Шерсть",
+        "Шерсть",
+        "Доски",
+        "Доски",
+        "Доски"
+      ]
+    },
+    {
+      "id": "light_blue_stained_glass_recipe",
+      "name": "Голубое стекло",
+      "aliases": [
+        "голубой stained glass"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Blue_Stained_Glass.png",
+      "ingredients": [
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Голубой краситель"
+      ]
+    },
+    {
+      "id": "yellow_carpet_recipe",
+      "name": "Ковёр (жёлтый)",
+      "aliases": [
+        "жёлтый carpet"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Yellow_Carpet.png",
+      "ingredients": [
+        "Жёлтый Wool",
+        "Жёлтый Wool"
+      ]
+    },
+    {
+      "id": "yellow_bed_recipe",
+      "name": "Жёлтая кровать",
+      "aliases": [
+        "жёлтый bed"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Yellow_Bed.png",
+      "ingredients": [
+        "Шерсть",
+        "Шерсть",
+        "Шерсть",
+        "Доски",
+        "Доски",
+        "Доски"
+      ]
+    },
+    {
+      "id": "yellow_stained_glass_recipe",
+      "name": "Жёлтое стекло",
+      "aliases": [
+        "жёлтый stained glass"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Yellow_Stained_Glass.png",
+      "ingredients": [
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Жёлтый краситель"
+      ]
+    },
+    {
+      "id": "lime_carpet_recipe",
+      "name": "Ковёр (лаймовый)",
+      "aliases": [
+        "лаймовый carpet"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Lime_Carpet.png",
+      "ingredients": [
+        "Лаймовый Wool",
+        "Лаймовый Wool"
+      ]
+    },
+    {
+      "id": "lime_bed_recipe",
+      "name": "Лаймовая кровать",
+      "aliases": [
+        "лаймовый bed"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Lime_Bed.png",
+      "ingredients": [
+        "Шерсть",
+        "Шерсть",
+        "Шерсть",
+        "Доски",
+        "Доски",
+        "Доски"
+      ]
+    },
+    {
+      "id": "lime_stained_glass_recipe",
+      "name": "Лаймовое стекло",
+      "aliases": [
+        "лаймовый stained glass"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Lime_Stained_Glass.png",
+      "ingredients": [
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Лаймовый краситель"
+      ]
+    },
+    {
+      "id": "pink_carpet_recipe",
+      "name": "Ковёр (розовый)",
+      "aliases": [
+        "розовый carpet"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Pink_Carpet.png",
+      "ingredients": [
+        "Розовый Wool",
+        "Розовый Wool"
+      ]
+    },
+    {
+      "id": "pink_bed_recipe",
+      "name": "Розовая кровать",
+      "aliases": [
+        "розовый bed"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Pink_Bed.png",
+      "ingredients": [
+        "Шерсть",
+        "Шерсть",
+        "Шерсть",
+        "Доски",
+        "Доски",
+        "Доски"
+      ]
+    },
+    {
+      "id": "pink_stained_glass_recipe",
+      "name": "Розовое стекло",
+      "aliases": [
+        "розовый stained glass"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Pink_Stained_Glass.png",
+      "ingredients": [
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Розовый краситель"
+      ]
+    },
+    {
+      "id": "gray_carpet_recipe",
+      "name": "Ковёр (серый)",
+      "aliases": [
+        "серый carpet"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Gray_Carpet.png",
+      "ingredients": [
+        "Серый Wool",
+        "Серый Wool"
+      ]
+    },
+    {
+      "id": "gray_bed_recipe",
+      "name": "Серая кровать",
+      "aliases": [
+        "серый bed"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Gray_Bed.png",
+      "ingredients": [
+        "Шерсть",
+        "Шерсть",
+        "Шерсть",
+        "Доски",
+        "Доски",
+        "Доски"
+      ]
+    },
+    {
+      "id": "gray_stained_glass_recipe",
+      "name": "Серое стекло",
+      "aliases": [
+        "серый stained glass"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Gray_Stained_Glass.png",
+      "ingredients": [
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Серый краситель"
+      ]
+    },
+    {
+      "id": "light_gray_carpet_recipe",
+      "name": "Ковёр (светло-серый)",
+      "aliases": [
+        "светло-серый carpet"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Gray_Carpet.png",
+      "ingredients": [
+        "Светло-серый Wool",
+        "Светло-серый Wool"
+      ]
+    },
+    {
+      "id": "light_gray_bed_recipe",
+      "name": "Светло-серая кровать",
+      "aliases": [
+        "светло-серый bed"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Gray_Bed.png",
+      "ingredients": [
+        "Шерсть",
+        "Шерсть",
+        "Шерсть",
+        "Доски",
+        "Доски",
+        "Доски"
+      ]
+    },
+    {
+      "id": "light_gray_stained_glass_recipe",
+      "name": "Светло-серое стекло",
+      "aliases": [
+        "светло-серый stained glass"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Gray_Stained_Glass.png",
+      "ingredients": [
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Светло-серый краситель"
+      ]
+    },
+    {
+      "id": "cyan_carpet_recipe",
+      "name": "Ковёр (бирюзовый)",
+      "aliases": [
+        "бирюзовый carpet"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Cyan_Carpet.png",
+      "ingredients": [
+        "Бирюзовый Wool",
+        "Бирюзовый Wool"
+      ]
+    },
+    {
+      "id": "cyan_bed_recipe",
+      "name": "Бирюзовая кровать",
+      "aliases": [
+        "бирюзовый bed"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Cyan_Bed.png",
+      "ingredients": [
+        "Шерсть",
+        "Шерсть",
+        "Шерсть",
+        "Доски",
+        "Доски",
+        "Доски"
+      ]
+    },
+    {
+      "id": "cyan_stained_glass_recipe",
+      "name": "Бирюзовое стекло",
+      "aliases": [
+        "бирюзовый stained glass"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Cyan_Stained_Glass.png",
+      "ingredients": [
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Бирюзовый краситель"
+      ]
+    },
+    {
+      "id": "purple_carpet_recipe",
+      "name": "Ковёр (фиолетовый)",
+      "aliases": [
+        "фиолетовый carpet"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Purple_Carpet.png",
+      "ingredients": [
+        "Фиолетовый Wool",
+        "Фиолетовый Wool"
+      ]
+    },
+    {
+      "id": "purple_bed_recipe",
+      "name": "Фиолетовая кровать",
+      "aliases": [
+        "фиолетовый bed"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Purple_Bed.png",
+      "ingredients": [
+        "Шерсть",
+        "Шерсть",
+        "Шерсть",
+        "Доски",
+        "Доски",
+        "Доски"
+      ]
+    },
+    {
+      "id": "purple_stained_glass_recipe",
+      "name": "Фиолетовое стекло",
+      "aliases": [
+        "фиолетовый stained glass"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Purple_Stained_Glass.png",
+      "ingredients": [
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Фиолетовый краситель"
+      ]
+    },
+    {
+      "id": "blue_carpet_recipe",
+      "name": "Ковёр (синий)",
+      "aliases": [
+        "синий carpet"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Blue_Carpet.png",
+      "ingredients": [
+        "Синий Wool",
+        "Синий Wool"
+      ]
+    },
+    {
+      "id": "blue_bed_recipe",
+      "name": "Синяя кровать",
+      "aliases": [
+        "синий bed"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Blue_Bed.png",
+      "ingredients": [
+        "Шерсть",
+        "Шерсть",
+        "Шерсть",
+        "Доски",
+        "Доски",
+        "Доски"
+      ]
+    },
+    {
+      "id": "blue_stained_glass_recipe",
+      "name": "Синее стекло",
+      "aliases": [
+        "синий stained glass"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Blue_Stained_Glass.png",
+      "ingredients": [
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Синий краситель"
+      ]
+    },
+    {
+      "id": "brown_carpet_recipe",
+      "name": "Ковёр (коричневый)",
+      "aliases": [
+        "коричневый carpet"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Brown_Carpet.png",
+      "ingredients": [
+        "Коричневый Wool",
+        "Коричневый Wool"
+      ]
+    },
+    {
+      "id": "brown_bed_recipe",
+      "name": "Коричневая кровать",
+      "aliases": [
+        "коричневый bed"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Brown_Bed.png",
+      "ingredients": [
+        "Шерсть",
+        "Шерсть",
+        "Шерсть",
+        "Доски",
+        "Доски",
+        "Доски"
+      ]
+    },
+    {
+      "id": "brown_stained_glass_recipe",
+      "name": "Коричневое стекло",
+      "aliases": [
+        "коричневый stained glass"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Brown_Stained_Glass.png",
+      "ingredients": [
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Коричневый краситель"
+      ]
+    },
+    {
+      "id": "green_carpet_recipe",
+      "name": "Ковёр (зелёный)",
+      "aliases": [
+        "зелёный carpet"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Green_Carpet.png",
+      "ingredients": [
+        "Зелёный Wool",
+        "Зелёный Wool"
+      ]
+    },
+    {
+      "id": "green_bed_recipe",
+      "name": "Зелёная кровать",
+      "aliases": [
+        "зелёный bed"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Green_Bed.png",
+      "ingredients": [
+        "Шерсть",
+        "Шерсть",
+        "Шерсть",
+        "Доски",
+        "Доски",
+        "Доски"
+      ]
+    },
+    {
+      "id": "green_stained_glass_recipe",
+      "name": "Зелёное стекло",
+      "aliases": [
+        "зелёный stained glass"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Green_Stained_Glass.png",
+      "ingredients": [
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Зелёный краситель"
+      ]
+    },
+    {
+      "id": "red_carpet_recipe",
+      "name": "Ковёр (красный)",
+      "aliases": [
+        "красный carpet"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Red_Carpet.png",
+      "ingredients": [
+        "Красный Wool",
+        "Красный Wool"
+      ]
+    },
+    {
+      "id": "red_bed_recipe",
+      "name": "Красная кровать",
+      "aliases": [
+        "красный bed"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Red_Bed.png",
+      "ingredients": [
+        "Шерсть",
+        "Шерсть",
+        "Шерсть",
+        "Доски",
+        "Доски",
+        "Доски"
+      ]
+    },
+    {
+      "id": "red_stained_glass_recipe",
+      "name": "Красное стекло",
+      "aliases": [
+        "красный stained glass"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Red_Stained_Glass.png",
+      "ingredients": [
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Красный краситель"
+      ]
+    },
+    {
+      "id": "black_carpet_recipe",
+      "name": "Ковёр (чёрный)",
+      "aliases": [
+        "чёрный carpet"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Black_Carpet.png",
+      "ingredients": [
+        "Чёрный Wool",
+        "Чёрный Wool"
+      ]
+    },
+    {
+      "id": "black_bed_recipe",
+      "name": "Чёрная кровать",
+      "aliases": [
+        "чёрный bed"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Black_Bed.png",
+      "ingredients": [
+        "Шерсть",
+        "Шерсть",
+        "Шерсть",
+        "Доски",
+        "Доски",
+        "Доски"
+      ]
+    },
+    {
+      "id": "black_stained_glass_recipe",
+      "name": "Чёрное стекло",
+      "aliases": [
+        "чёрный stained glass"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Black_Stained_Glass.png",
+      "ingredients": [
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Чёрный краситель"
+      ]
+    },
+    {
+      "id": "bowl_recipe",
+      "name": "Миска",
+      "aliases": [
+        "bowl"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Bowl.png",
+      "ingredients": [
+        "Доски",
+        "Доски",
+        "Доски"
+      ]
+    },
+    {
+      "id": "sign_recipe",
+      "name": "Таблица",
+      "aliases": [
+        "oak sign"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Oak_Sign.png",
+      "ingredients": [
+        "Доски",
+        "Доски",
+        "Доски",
+        "Доски",
+        "Доски",
+        "Доски",
+        "Палка"
+      ]
+    },
+    {
+      "id": "lantern_recipe",
+      "name": "Фонарь",
+      "aliases": [
+        "lantern"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Lantern.png",
+      "ingredients": [
+        "Железный самородок",
+        "Железный самородок",
+        "Железный самородок",
+        "Железный самородок",
+        "Железный самородок",
+        "Железный самородок",
+        "Железный самородок",
+        "Железный самородок",
+        "Факел"
+      ]
+    },
+    {
+      "id": "iron_block_recipe",
+      "name": "Блок железа",
+      "aliases": [
+        "iron block"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Block_of_Iron.png",
+      "ingredients": [
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток",
+        "Железный слиток"
+      ]
+    },
+    {
+      "id": "gold_block_recipe",
+      "name": "Блок золота",
+      "aliases": [
+        "gold block"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Block_of_Gold.png",
+      "ingredients": [
+        "Золотой слиток",
+        "Золотой слиток",
+        "Золотой слиток",
+        "Золотой слиток",
+        "Золотой слиток",
+        "Золотой слиток",
+        "Золотой слиток",
+        "Золотой слиток",
+        "Золотой слиток"
+      ]
+    },
+    {
+      "id": "diamond_block_recipe",
+      "name": "Блок алмазов",
+      "aliases": [
+        "diamond block"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Block_of_Diamond.png",
+      "ingredients": [
+        "Алмаз",
+        "Алмаз",
+        "Алмаз",
+        "Алмаз",
+        "Алмаз",
+        "Алмаз",
+        "Алмаз",
+        "Алмаз",
+        "Алмаз"
+      ]
+    },
+    {
+      "id": "redstone_block_recipe",
+      "name": "Блок редстоуна",
+      "aliases": [
+        "redstone block"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Block_of_Redstone.png",
+      "ingredients": [
+        "Редстоуновая пыль",
+        "Редстоуновая пыль",
+        "Редстоуновая пыль",
+        "Редстоуновая пыль",
+        "Редстоуновая пыль",
+        "Редстоуновая пыль",
+        "Редстоуновая пыль",
+        "Редстоуновая пыль",
+        "Редстоуновая пыль"
+      ]
+    },
+    {
+      "id": "coal_block_recipe",
+      "name": "Блок угля",
+      "aliases": [
+        "coal block"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Block_of_Coal.png",
+      "ingredients": [
+        "Уголь",
+        "Уголь",
+        "Уголь",
+        "Уголь",
+        "Уголь",
+        "Уголь",
+        "Уголь",
+        "Уголь",
+        "Уголь"
+      ]
+    },
+    {
+      "id": "hay_block_recipe",
+      "name": "Сноп сена",
+      "aliases": [
+        "hay block"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Hay_Bale.png",
+      "ingredients": [
+        "Пшеница",
+        "Пшеница",
+        "Пшеница",
+        "Пшеница",
+        "Пшеница",
+        "Пшеница",
+        "Пшеница",
+        "Пшеница",
+        "Пшеница"
+      ]
+    },
+    {
+      "id": "bone_block_recipe",
+      "name": "Костный блок",
+      "aliases": [
+        "bone block"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Bone_Block.png",
+      "ingredients": [
+        "Кость",
+        "Кость",
+        "Кость",
+        "Кость",
+        "Кость",
+        "Кость",
+        "Кость",
+        "Кость",
+        "Кость"
+      ]
+    },
+    {
+      "id": "sponge_recipe",
+      "name": "Губка",
+      "aliases": [
+        "sponge"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Sponge.png",
+      "ingredients": [
+        "Шерсть",
+        "Шерсть",
+        "Шерсть",
+        "Шерсть"
+      ]
+    },
+    {
+      "id": "jukebox_recipe",
+      "name": "Проигрыватель",
+      "aliases": [
+        "jukebox"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Jukebox.png",
+      "ingredients": [
+        "Доски",
+        "Доски",
+        "Доски",
+        "Доски",
+        "Доски",
+        "Доски",
+        "Доски",
+        "Доски",
+        "Алмаз"
+      ]
+    },
+    {
+      "id": "note_block_recipe",
+      "name": "Нотный блок",
+      "aliases": [
+        "note block"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Note_Block.png",
+      "ingredients": [
+        "Доски",
+        "Доски",
+        "Доски",
+        "Доски",
+        "Доски",
+        "Доски",
+        "Доски",
+        "Доски",
+        "Красная пыль"
+      ]
+    },
+    {
+      "id": "redstone_lamp_recipe",
+      "name": "Лампа редстоуна",
+      "aliases": [
+        "redstone lamp"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Redstone_Lamp.png",
+      "ingredients": [
+        "Светокамень",
+        "Редстоуновая пыль",
+        "Редстоуновая пыль",
+        "Редстоуновая пыль",
+        "Редстоуновая пыль"
+      ]
+    },
+    {
+      "id": "repeater_recipe",
+      "name": "Повторитель",
+      "aliases": [
+        "repeater"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Redstone_Repeater.png",
+      "ingredients": [
+        "Редстоуновый факел",
+        "Редстоуновый факел",
+        "Редстоуновая пыль",
+        "Камень",
+        "Редстоуновая пыль",
+        "Камень",
+        "Редстоуновая пыль",
+        "Камень"
+      ]
+    },
+    {
+      "id": "comparator_recipe",
+      "name": "Компаратор",
+      "aliases": [
+        "comparator"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Redstone_Comparator.png",
+      "ingredients": [
+        "Редстоуновый факел",
+        "Редстоуновый факел",
+        "Редстоуновый факел",
+        "Кварц",
+        "Камень",
+        "Кварц",
+        "Камень",
+        "Кварц",
+        "Камень"
+      ]
+    },
+    {
+      "id": "daylight_recipe",
+      "name": "Датчик света",
+      "aliases": [
+        "daylight detector"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Daylight_Detector.png",
+      "ingredients": [
+        "Стекло",
+        "Стекло",
+        "Стекло",
+        "Кварц",
+        "Кварц",
+        "Кварц",
+        "Деревянные плиты",
+        "Деревянные плиты",
+        "Деревянные плиты"
+      ]
+    },
+    {
+      "id": "conduit_recipe",
+      "name": "Морской проводник",
+      "aliases": [
+        "conduit"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Conduit.png",
+      "ingredients": [
+        "Сердце моря",
+        "Призмарин",
+        "Сердце моря",
+        "Призмарин",
+        "Сердце моря",
+        "Призмарин",
+        "Сердце моря",
+        "Призмарин"
+      ]
+    },
+    {
+      "id": "map_recipe",
+      "name": "Карта",
+      "aliases": [
+        "map"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Map.png",
+      "ingredients": [
+        "Бумага",
+        "Бумага",
+        "Бумага",
+        "Бумага",
+        "Бумага",
+        "Бумага",
+        "Бумага",
+        "Бумага",
+        "Компас"
+      ]
+    },
+    {
+      "id": "name_tag_recipe",
+      "name": "Бирка",
+      "aliases": [
+        "name tag"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Name_Tag.png",
+      "ingredients": [
+        "Бумага",
+        "Железный слиток"
+      ]
     }
   ],
   "versions": [
@@ -3803,6 +10987,356 @@ export default {
       ],
       "prompt": "Пиглины и бартер",
       "explain": "Добавлены в 1.16."
+    },
+    {
+      "id": "vmore_0",
+      "name": "Сундук",
+      "answer": "1.0",
+      "accepted": [
+        "1.0"
+      ],
+      "prompt": "Сундук",
+      "explain": "Базовый блок хранения с первого релиза"
+    },
+    {
+      "id": "vmore_1",
+      "name": "Верстак",
+      "answer": "1.0",
+      "accepted": [
+        "1.0"
+      ],
+      "prompt": "Верстак",
+      "explain": "Сетка крафта 3x3 доступна с самых ранних версий"
+    },
+    {
+      "id": "vmore_2",
+      "name": "Печь",
+      "answer": "1.0",
+      "accepted": [
+        "1.0"
+      ],
+      "prompt": "Печь",
+      "explain": "Плавка руд и приготовление еды с 1.0"
+    },
+    {
+      "id": "vmore_3",
+      "name": "Крипер",
+      "answer": "1.0",
+      "accepted": [
+        "1.0"
+      ],
+      "prompt": "Крипер",
+      "explain": "Классический взрывающийся моб"
+    },
+    {
+      "id": "vmore_4",
+      "name": "Эндермен",
+      "answer": "1.0",
+      "accepted": [
+        "1.0"
+      ],
+      "prompt": "Эндермен",
+      "explain": "Телепортирующийся моб Края"
+    },
+    {
+      "id": "vmore_5",
+      "name": "Паук",
+      "answer": "1.0",
+      "accepted": [
+        "1.0"
+      ],
+      "prompt": "Паук",
+      "explain": "Пещерный враждебный моб"
+    },
+    {
+      "id": "vmore_6",
+      "name": "Зомби",
+      "answer": "1.0",
+      "accepted": [
+        "1.0"
+      ],
+      "prompt": "Зомби",
+      "explain": "Некромант-моб, горящий на солнце"
+    },
+    {
+      "id": "vmore_7",
+      "name": "Скелет",
+      "answer": "1.0",
+      "accepted": [
+        "1.0"
+      ],
+      "prompt": "Скелет",
+      "explain": "Лучник из Оверворлда"
+    },
+    {
+      "id": "vmore_8",
+      "name": "Лошадь",
+      "answer": "1.0",
+      "accepted": [
+        "1.0"
+      ],
+      "prompt": "Лошадь",
+      "explain": "Ездовой моб в ранних версиях"
+    },
+    {
+      "id": "vmore_9",
+      "name": "Кровать",
+      "answer": "1.0",
+      "accepted": [
+        "1.0"
+      ],
+      "prompt": "Кровать",
+      "explain": "Сон и точка возрождения"
+    },
+    {
+      "id": "vmore_10",
+      "name": "Стекло",
+      "answer": "1.0",
+      "accepted": [
+        "1.0"
+      ],
+      "prompt": "Стекло",
+      "explain": "Прозрачный блок из песка"
+    },
+    {
+      "id": "vmore_11",
+      "name": "Обсидиан",
+      "answer": "1.0",
+      "accepted": [
+        "1.0"
+      ],
+      "prompt": "Обсидиан",
+      "explain": "Прочный блок для порталов"
+    },
+    {
+      "id": "vmore_12",
+      "name": "Факел",
+      "answer": "1.0",
+      "accepted": [
+        "1.0"
+      ],
+      "prompt": "Факел",
+      "explain": "Источник света и защиты от спавна"
+    },
+    {
+      "id": "vmore_13",
+      "name": "Лук и стрелы",
+      "answer": "1.0",
+      "accepted": [
+        "1.0"
+      ],
+      "prompt": "Лук и стрелы",
+      "explain": "Базовое дальнобойное оружие"
+    },
+    {
+      "id": "vmore_14",
+      "name": "Пшеница",
+      "answer": "1.0",
+      "accepted": [
+        "1.0"
+      ],
+      "prompt": "Пшеница",
+      "explain": "Первая выращиваемая культура"
+    },
+    {
+      "id": "vmore_15",
+      "name": "Кошка",
+      "answer": "1.4",
+      "accepted": [
+        "1.4"
+      ],
+      "prompt": "Кошка",
+      "explain": "Приручаемый моб, отпугивает криперов"
+    },
+    {
+      "id": "vmore_16",
+      "name": "Светокамень",
+      "answer": "1.0",
+      "accepted": [
+        "1.0"
+      ],
+      "prompt": "Светокамень",
+      "explain": "Светящийся блок Незера"
+    },
+    {
+      "id": "vmore_17",
+      "name": "Гаст",
+      "answer": "1.0",
+      "accepted": [
+        "1.0"
+      ],
+      "prompt": "Гаст",
+      "explain": "Летающий стрелок Незера"
+    },
+    {
+      "id": "vmore_18",
+      "name": "Незер-кварц",
+      "answer": "1.5",
+      "accepted": [
+        "1.5"
+      ],
+      "prompt": "Незер-кварц",
+      "explain": "Материал для компаратора и датчика"
+    },
+    {
+      "id": "vmore_19",
+      "name": "Воронка",
+      "answer": "1.5",
+      "accepted": [
+        "1.5"
+      ],
+      "prompt": "Воронка",
+      "explain": "Автоматическая подача предметов"
+    },
+    {
+      "id": "vmore_20",
+      "name": "Компаратор",
+      "answer": "1.5",
+      "accepted": [
+        "1.5"
+      ],
+      "prompt": "Компаратор",
+      "explain": "Сигнал и сравнение контейнеров"
+    },
+    {
+      "id": "vmore_22",
+      "name": "Сноп сена",
+      "answer": "1.6",
+      "accepted": [
+        "1.6"
+      ],
+      "prompt": "Сноп сена",
+      "explain": "Корм для лошадей и смягчение падения"
+    },
+    {
+      "id": "vmore_23",
+      "name": "Ковёр",
+      "answer": "1.6",
+      "accepted": [
+        "1.6"
+      ],
+      "prompt": "Ковёр",
+      "explain": "Тонкий декоративный блок"
+    },
+    {
+      "id": "vmore_24",
+      "name": "Цветной бетон",
+      "answer": "1.12",
+      "accepted": [
+        "1.12"
+      ],
+      "prompt": "Цветной бетон",
+      "explain": "16 цветов строительного блока"
+    },
+    {
+      "id": "vmore_25",
+      "name": "Попугай",
+      "answer": "1.12",
+      "accepted": [
+        "1.12"
+      ],
+      "prompt": "Попугай",
+      "explain": "Джунглевый моб, сидит на плече"
+    },
+    {
+      "id": "vmore_26",
+      "name": "Утопленник",
+      "answer": "1.13",
+      "accepted": [
+        "1.13"
+      ],
+      "prompt": "Утопленник",
+      "explain": "Водный зомби с трезубцем"
+    },
+    {
+      "id": "vmore_31",
+      "name": "Панда",
+      "answer": "1.14",
+      "accepted": [
+        "1.14"
+      ],
+      "prompt": "Панда",
+      "explain": "Мирный моб джунглей"
+    },
+    {
+      "id": "vmore_32",
+      "name": "Разоритель",
+      "answer": "1.14",
+      "accepted": [
+        "1.14"
+      ],
+      "prompt": "Разоритель",
+      "explain": "Большой моб рейдов"
+    },
+    {
+      "id": "vmore_33",
+      "name": "Пчёлы и мёд",
+      "answer": "1.15",
+      "accepted": [
+        "1.15"
+      ],
+      "prompt": "Пчёлы и мёд",
+      "explain": "Новые продукты и улья"
+    },
+    {
+      "id": "vmore_35",
+      "name": "Древние обломки",
+      "answer": "1.16",
+      "accepted": [
+        "1.16"
+      ],
+      "prompt": "Древние обломки",
+      "explain": "Источник незерита"
+    },
+    {
+      "id": "vmore_36",
+      "name": "Скалк-крикун",
+      "answer": "1.19",
+      "accepted": [
+        "1.19"
+      ],
+      "prompt": "Скалк-крикун",
+      "explain": "Призывает хранителя в глубинной тьме"
+    },
+    {
+      "id": "vmore_37",
+      "name": "Мангровое болото",
+      "answer": "1.19",
+      "accepted": [
+        "1.19"
+      ],
+      "prompt": "Мангровое болото",
+      "explain": "Новый биом с корнями"
+    },
+    {
+      "id": "vmore_38",
+      "name": "Броненосец",
+      "answer": "1.21",
+      "accepted": [
+        "1.21"
+      ],
+      "prompt": "Броненосец",
+      "explain": "Щитки для волчьей брони"
+    },
+    {
+      "id": "vmore_39",
+      "name": "Камеры испытаний",
+      "answer": "1.21",
+      "accepted": [
+        "1.21"
+      ],
+      "prompt": "Камеры испытаний",
+      "explain": "Структуры с бризами и наградами"
+    },
+    {
+      "id": "vmore_41",
+      "name": "Автокрафтер",
+      "answer": "1.21",
+      "accepted": [
+        "1.21"
+      ],
+      "prompt": "Автокрафтер",
+      "explain": "Автоматический крафт"
     }
   ]
 };

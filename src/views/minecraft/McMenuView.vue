@@ -4,6 +4,13 @@ import { MC_MODE_LIST } from '../../stores/minecraft.js';
 import mcData from '../../data/minecraft/items.js';
 
 const router = useRouter();
+function variantWord(n) {
+  const mod10 = n % 10;
+  const mod100 = n % 100;
+  if (mod10 === 1 && mod100 !== 11) return 'вариант';
+  if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) return 'варианта';
+  return 'вариантов';
+}
 const counts = {
   item: mcData.items.filter((i) => i.icon).length,
   'item-facts': mcData.items.filter((i) => (i.facts || []).length >= 3).length,
@@ -37,7 +44,7 @@ const counts = {
         <span class="mode-flare" aria-hidden="true" />
         <span class="mode-title">{{ mode.title }}</span>
         <span class="dim mode-blurb">{{ mode.blurb }}</span>
-        <span class="tag">{{ counts[mode.id] }} вариантов</span>
+        <span class="tag">{{ counts[mode.id] }} {{ variantWord(counts[mode.id]) }}</span>
       </button>
     </div>
 
