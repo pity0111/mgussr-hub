@@ -1,0 +1,5 @@
+# The site is meant to be shared by link, not found in search.
+# This is a request, not a guarantee — pair it with Cloudflare Access
+# (Settings → Access) to actually keep people out.
+User-agent: *
+Disallow: /

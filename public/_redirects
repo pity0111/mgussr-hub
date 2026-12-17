@@ -1,0 +1,5 @@
+# SPA fallback for Netlify and Cloudflare Pages.
+#
+# Routes like /play/stats are real paths, not #-anchors, so a direct visit or a
+# refresh has to serve index.html instead of returning 404.
+/*  /index.html  200

@@ -1,0 +1,666 @@
+/* Dota Guesser — fire theme.
+ *
+ * Every surface here is warm: deep ember-black panels over a slow-shifting
+ * orange/red gradient, with gold reserved for a correct answer. Motion is
+ * everywhere on purpose — the brief is a screen that feels alive — so the
+ * animation blocks sit next to the element they animate rather than in one
+ * distant section.
+ */
+
+:root {
+  /* Near-black base: the warm tints survive only as an undertone, so the
+   * glows below have something to light up. */
+  --bg: #050303;
+  --bg-2: #0b0605;
+  --panel: rgba(24, 11, 8, 0.66);
+  --panel-solid: #120806;
+  --border: rgba(255, 138, 46, 0.15);
+  --border-strong: rgba(255, 138, 46, 0.3);
+  --text: #f4e9e1;
+  --text-dim: #b59482;
+  --text-faint: #7d5c4b;
+
+  --accent: #ff7a18;
+  --accent-hot: #ff3d00;
+  --ember: #ffb03a;
+  --accent-dim: rgba(255, 122, 24, 0.16);
+
+  --good: #ffbe3d;
+  --good-dim: rgba(255, 190, 61, 0.16);
+  --close: #ff8c42;
+  --close-dim: rgba(255, 140, 66, 0.16);
+  --bad: #ff4d5e;
+  --bad-dim: rgba(255, 77, 94, 0.16);
+
+  /* The signature gradient. Sized to 200% so background-position can slide. */
+  --fire: linear-gradient(100deg, #ff9a1f 0%, #ff5a00 28%, #ff2d00 52%, #ff7a18 74%, #ffbe3d 100%);
+  --fire-slow: linear-gradient(100deg, #ff6a1f, #ff9a1f, #ff3d00, #ff8c42, #ff6a1f);
+
+  --radius: 18px;
+  --radius-sm: 13px;
+  --shadow: 0 22px 60px rgba(0, 0, 0, 0.7);
+  --glow: 0 0 24px rgba(255, 122, 24, 0.4);
+
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
+  /* Scales with the viewport so a 2560px display doesn't render a 880px column
+   * of 16px text. Floors at the mobile size, tops out before it reads as
+   * oversized on a 4K panel. */
+  font-size: clamp(16px, 0.6vw + 9.3px, 20px);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Two layers behind everything: a static ember glow, and a gradient that
+ * crawls across the viewport so the background is never quite still. Both are
+ * deliberately faint — they should read as light leaking through darkness, not
+ * as a coloured backdrop. */
+body::before {
+  content: '';
+  position: fixed;
+  inset: -20%;
+  z-index: -2;
+  background:
+    radial-gradient(760px 520px at 12% -6%, rgba(255, 90, 0, 0.2), transparent 62%),
+    radial-gradient(680px 460px at 92% 4%, rgba(255, 45, 0, 0.14), transparent 60%),
+    radial-gradient(900px 700px at 50% 118%, rgba(255, 154, 31, 0.11), transparent 65%);
+  pointer-events: none;
+}
+
+body::after {
+  content: '';
+  position: fixed;
+  inset: -30%;
+  z-index: -3;
+  background: var(--fire-slow);
+  background-size: 260% 260%;
+  opacity: 0.07;
+  animation: drift 34s linear infinite;
+  pointer-events: none;
+  filter: saturate(1.1);
+}
+
+@keyframes drift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+#app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+::selection {
+  background: rgba(255, 122, 24, 0.42);
+  color: #fff;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+input {
+  font: inherit;
+  color: inherit;
+}
+
+a {
+  color: var(--ember);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+img {
+  -webkit-user-drag: none;
+  user-select: none;
+}
+
+/* ---------------------------------------------------------------- particles */
+
+/* Ember motes drifting up. Kept tiny and low-contrast so they read as depth
+ * rather than noise; generated with a fixed spread in EmberLayer.vue. */
+.ember {
+  position: absolute;
+  bottom: -12px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #ffd88a 0%, #ff6a1f 55%, rgba(255, 45, 0, 0) 72%);
+  box-shadow: 0 0 8px rgba(255, 154, 31, 0.85);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 1;
+  animation: rise var(--dur, 14s) linear var(--delay, 0s) infinite;
+}
+
+/* --op is set per ember so brighter motes stay brighter through the whole
+ * loop; keyframes beat inline styles, hence the variable. */
+@keyframes rise {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0) scale(0.7);
+  }
+  12% {
+    opacity: var(--op, 0.7);
+  }
+  70% {
+    opacity: calc(var(--op, 0.7) * 0.85);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--sway, 40px), -108vh, 0) scale(1.25);
+  }
+}
+
+/* -------------------------------------------------------------- primitives */
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  backdrop-filter: blur(10px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.2s ease;
+}
+
+/* A warm sheen that crawls across major surfaces. Long duration so it reads as
+ * light moving over glass, not as a loading spinner. */
+.panel::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -60%;
+  width: 45%;
+  height: 100%;
+  background: linear-gradient(105deg, transparent, rgba(255, 178, 58, 0.13), transparent);
+  transform: skewX(-18deg);
+  animation: sheen 7.5s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes sheen {
+  0%,
+  62% {
+    left: -60%;
+  }
+  100% {
+    left: 130%;
+  }
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.8rem 1.5rem;
+  border-radius: var(--radius-sm);
+  background: linear-gradient(180deg, rgba(60, 24, 14, 0.9), rgba(34, 13, 9, 0.9));
+  border: 1px solid var(--border-strong);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.14s ease, box-shadow 0.22s ease, border-color 0.22s ease,
+    filter 0.22s ease;
+}
+
+.btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  box-shadow: var(--glow);
+  filter: brightness(1.12);
+}
+
+.btn:active:not(:disabled) {
+  transform: translateY(0) scale(0.98);
+}
+
+.btn-primary {
+  background: var(--fire);
+  background-size: 220% 100%;
+  border-color: transparent;
+  color: #1c0700;
+  font-weight: 800;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.22);
+  animation: fireSweep 6s ease-in-out infinite;
+}
+
+.btn-primary:hover:not(:disabled) {
+  box-shadow: 0 0 26px rgba(255, 90, 0, 0.6), 0 6px 18px rgba(255, 45, 0, 0.35);
+}
+
+@keyframes fireSweep {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.btn-ghost {
+  background: transparent;
+  border-color: var(--border);
+  color: var(--text-dim);
+}
+
+.btn-sm {
+  padding: 0.55rem 1rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+/* The primary CTA breathes so the eye lands on it without a click. */
+.btn-primary:not(:disabled)::before {
+  content: '';
+  position: absolute;
+  inset: -3px;
+  border-radius: inherit;
+  background: var(--fire);
+  filter: blur(12px);
+  opacity: 0.55;
+  z-index: -1;
+  animation: breathe 2.6s ease-in-out infinite;
+}
+
+@keyframes breathe {
+  0%,
+  100% {
+    opacity: 0.32;
+    transform: scale(0.97);
+  }
+  50% {
+    opacity: 0.72;
+    transform: scale(1.03);
+  }
+}
+
+.dim {
+  color: var(--text-dim);
+}
+
+.faint {
+  color: var(--text-faint);
+}
+
+.tag {
+  display: inline-block;
+  padding: 0.22rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  background: rgba(255, 122, 24, 0.1);
+  border: 1px solid var(--border-strong);
+  color: var(--text-dim);
+  transition: transform 0.18s ease, box-shadow 0.25s ease;
+}
+
+.tag-good {
+  background: var(--good-dim);
+  border-color: rgba(255, 190, 61, 0.5);
+  color: var(--good);
+  box-shadow: 0 0 14px rgba(255, 190, 61, 0.3);
+  animation: pop 0.34s cubic-bezier(0.2, 1.4, 0.4, 1);
+}
+
+.tag-accent {
+  background: var(--accent-dim);
+  border-color: rgba(255, 122, 24, 0.55);
+  color: var(--ember);
+  box-shadow: 0 0 14px rgba(255, 122, 24, 0.3);
+}
+
+/* Text painted with the fire gradient, with the paint slowly travelling. */
+.fire-text {
+  background: var(--fire);
+  background-size: 250% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: fireSweep 5s linear infinite;
+  filter: drop-shadow(0 0 16px rgba(255, 90, 0, 0.45));
+}
+
+/* ----------------------------------------------------------------- layout */
+
+.shell {
+  width: 100%;
+  /* Fills a wide display instead of leaving ~800px of margin on each side,
+   * while never exceeding the viewport minus its gutters. */
+  max-width: min(1500px, calc(100vw - 3rem));
+  margin: 0 auto;
+  padding: 1.75rem 1rem 4.5rem;
+  flex: 1;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid var(--border);
+  background: linear-gradient(180deg, rgba(30, 13, 9, 0.9), rgba(10, 5, 4, 0.7));
+  backdrop-filter: blur(12px);
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+}
+
+/* Hairline of fire under the header, pulsing gently. */
+.topbar::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 1px;
+  background: var(--fire);
+  background-size: 200% 100%;
+  animation: fireSweep 8s linear infinite;
+  box-shadow: 0 0 12px rgba(255, 90, 0, 0.7);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.2rem;
+  font-weight: 800;
+  font-size: 1.4rem;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  position: relative;
+}
+
+.brand:hover {
+  text-decoration: none;
+}
+
+.brand .flame {
+  display: inline-block;
+  transform-origin: 50% 100%;
+  animation: flicker 1.6s ease-in-out infinite;
+}
+
+@keyframes flicker {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-3deg) scale(1);
+  }
+  35% {
+    transform: translateY(-2px) rotate(4deg) scale(1.12);
+  }
+  70% {
+    transform: translateY(0) rotate(-2deg) scale(0.96);
+  }
+}
+
+.topbar nav {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.topbar nav .btn:hover {
+  text-decoration: none;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+}
+
+/* -------------------------------------------------------------- guess box */
+
+/* Shared by HeroInput and CatalogInput — the two are the same widget apart
+ * from their lookup, so the styling lives here instead of twice. */
+
+.guess-box {
+  position: relative;
+}
+
+.guess-box form {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.guess-box .input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.75rem 1rem;
+  background: linear-gradient(180deg, rgba(26, 12, 9, 0.95), rgba(44, 19, 11, 0.95));
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.25s ease, transform 0.2s ease;
+}
+
+.guess-box .input::placeholder {
+  color: var(--text-faint);
+}
+
+.guess-box .input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(255, 122, 24, 0.2), 0 0 24px rgba(255, 90, 0, 0.45);
+  transform: translateY(-1px);
+}
+
+.suggestions {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% + 0.35rem);
+  left: 0;
+  right: 0;
+  margin: 0;
+  padding: 0.3rem;
+  list-style: none;
+  max-height: 320px;
+  overflow-y: auto;
+  box-shadow: var(--shadow), 0 0 30px rgba(255, 90, 0, 0.22);
+  border-color: var(--border-strong);
+  transform-origin: top;
+  animation: dropIn 0.18s cubic-bezier(0.2, 1.1, 0.4, 1);
+}
+
+@keyframes dropIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px) scaleY(0.94);
+  }
+}
+
+.suggestions li {
+  animation: riseIn 0.22s cubic-bezier(0.2, 0.9, 0.3, 1) backwards;
+}
+
+.suggestions li:nth-child(1) {
+  animation-delay: 0.02s;
+}
+.suggestions li:nth-child(2) {
+  animation-delay: 0.05s;
+}
+.suggestions li:nth-child(3) {
+  animation-delay: 0.08s;
+}
+.suggestions li:nth-child(4) {
+  animation-delay: 0.11s;
+}
+.suggestions li:nth-child(5) {
+  animation-delay: 0.14s;
+}
+.suggestions li:nth-child(n + 6) {
+  animation-delay: 0.17s;
+}
+
+.suggestions button {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  width: 100%;
+  padding: 0.45rem 0.55rem;
+  border-radius: 8px;
+  text-align: left;
+  transition: background 0.14s ease, transform 0.14s ease, box-shadow 0.2s ease;
+}
+
+.suggestions button:hover,
+.suggestions button.active {
+  background: linear-gradient(90deg, rgba(255, 90, 0, 0.32), rgba(255, 45, 0, 0.14));
+  transform: translateX(3px);
+  box-shadow: inset 3px 0 0 var(--ember);
+}
+
+.suggestions img {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  object-fit: cover;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.suggestions button:hover img,
+.suggestions button.active img {
+  transform: scale(1.12);
+  box-shadow: 0 0 14px rgba(255, 122, 24, 0.6);
+}
+
+.no-match {
+  margin: 0.5rem 0 0;
+  font-size: 0.85rem;
+  animation: shake 0.35s ease;
+}
+
+/* ------------------------------------------------------------- entrances */
+
+/* Staggered by setting --i inline (or via nth-child below). */
+.enter {
+  animation: riseIn 0.5s cubic-bezier(0.2, 0.9, 0.3, 1) backwards;
+  animation-delay: calc(var(--i, 0) * 70ms);
+}
+
+@keyframes riseIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.pop {
+  animation: pop 0.34s cubic-bezier(0.2, 1.5, 0.4, 1);
+}
+
+@keyframes pop {
+  0% {
+    transform: scale(0.86);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Range of feedback for "that guess was rejected": a hard shake in ember red. */
+.shake-hard {
+  animation: shake 0.4s ease;
+  border-color: var(--bad) !important;
+  box-shadow: 0 0 24px rgba(255, 77, 94, 0.45) !important;
+}
+
+@keyframes shake {
+  15% {
+    transform: translateX(-7px);
+  }
+  30% {
+    transform: translateX(6px);
+  }
+  50% {
+    transform: translateX(-4px);
+  }
+  70% {
+    transform: translateX(3px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+/* Scrollbars, tinted to match the rest. */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 122, 24, 0.45) transparent;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 122, 24, 0.4);
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 122, 24, 0.7);
+  background-clip: padding-box;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

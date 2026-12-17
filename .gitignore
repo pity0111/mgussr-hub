@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.vite
+.vercel
+.vercel
+
+# Harvested match data. It is a working cache that grows on every
+# `npm run fetch:builds` and must never reach the bundle.
+.cache

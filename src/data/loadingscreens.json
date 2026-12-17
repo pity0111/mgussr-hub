@@ -1,0 +1,1019 @@
+{
+ "abaddon": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/e/ea/Compendium_Rider_of_Avarice_Loading_Screen_16x9.png/revision/latest?cb=20160821181421",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Compendium Rider of Avarice Loading Screen",
+  "file": "Compendium Rider of Avarice Loading Screen 16x9.png",
+  "shared": false
+ },
+ "alchemist": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/b/b4/Chemical_Rage_16x9.png/revision/latest?cb=20140604162008",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Chemical Rage (Loading Screen)",
+  "file": "Chemical Rage 16x9.png",
+  "shared": false
+ },
+ "antimage": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/3/33/Acolyte_of_Vengeance_Loading_Screen_16x9.png/revision/latest?cb=20140606230624",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Acolyte of Vengeance Loading Screen",
+  "file": "Acolyte of Vengeance Loading Screen 16x9.png",
+  "shared": false
+ },
+ "arc_warden": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/1/18/Fractured_Envoy_Loading_Screen_16x9.png/revision/latest?cb=20160822135040",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Fractured Envoy Loading Screen",
+  "file": "Fractured Envoy Loading Screen 16x9.png",
+  "shared": false
+ },
+ "axe": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/b/b4/Cosmetic_icon_Armor_of_the_Shattered_Vanguard_Loading_Screen.png/revision/latest?cb=20170322092511",
+  "width": 600,
+  "height": 400,
+  "mime": "image/png",
+  "page": "Armor of the Shattered Vanguard Loading Screen",
+  "file": "Cosmetic icon Armor of the Shattered Vanguard Loading Screen.png",
+  "shared": false
+ },
+ "bane": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/6/6e/Cosmetic_icon_Heir_of_Terror_Loadin_Screen.png/revision/latest?cb=20160604131836",
+  "width": 256,
+  "height": 170,
+  "mime": "image/png",
+  "page": "Heir of Terror Loadin Screen",
+  "file": "Cosmetic icon Heir of Terror Loadin Screen.png",
+  "shared": false
+ },
+ "batrider": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/0/03/Burning_Jack_Bomber_Loading_Screen_16x9.png/revision/latest?cb=20160821171611",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Burning Jack Bomber Loading Screen",
+  "file": "Burning Jack Bomber Loading Screen 16x9.png",
+  "shared": false
+ },
+ "beastmaster": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/0/06/Chimera%27s_Rage_Loading_Screen_16x9.png/revision/latest?cb=20160821174628",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Chimera's Rage Loading Screen",
+  "file": "Chimera's Rage Loading Screen 16x9.png",
+  "shared": false
+ },
+ "bloodseeker": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/5/51/Cosmetic_icon_Hunt_of_the_Weeping_Beast_Loading_Screen.png/revision/latest?cb=20150626010231",
+  "width": 600,
+  "height": 400,
+  "mime": "image/png",
+  "page": "Hunt of the Weeping Beast Loading Screen",
+  "file": "Cosmetic icon Hunt of the Weeping Beast Loading Screen.png",
+  "shared": false
+ },
+ "bounty_hunter": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/a/a0/Ascendant_Bounty_Hunter_Loading_Screen_16x9.png/revision/latest?cb=20160819201937",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Ascendant Bounty Hunter Loading Screen",
+  "file": "Ascendant Bounty Hunter Loading Screen 16x9.png",
+  "shared": false
+ },
+ "brewmaster": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/b/bc/Ascendant_Brewmaster_Loading_Screen_16x9.png/revision/latest?cb=20160819202225",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Ascendant Brewmaster Loading Screen",
+  "file": "Ascendant Brewmaster Loading Screen 16x9.png",
+  "shared": false
+ },
+ "bristleback": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/a/a4/Cosmetic_icon_Barbarous_Blades_Loading_Screen.png/revision/latest?cb=20210626101259",
+  "width": 256,
+  "height": 170,
+  "mime": "image/png",
+  "page": "Barbarous Blades Loading Screen",
+  "file": "Cosmetic icon Barbarous Blades Loading Screen.png",
+  "shared": false
+ },
+ "broodmother": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/d/d9/Amber_Queen_Loading_Screen_16x9.png/revision/latest?cb=20160819190945",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Amber Queen Loading Screen",
+  "file": "Amber Queen Loading Screen 16x9.png",
+  "shared": false
+ },
+ "centaur": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/4/46/Battle_Dress_of_the_Proven_Loading_Screen_16x9.png/revision/latest?cb=20160821153433",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Battle Dress of the Proven Loading Screen",
+  "file": "Battle Dress of the Proven Loading Screen 16x9.png",
+  "shared": false
+ },
+ "chaos_knight": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/9/93/Cosmetic_icon_Burning_Nightmare_Loading_Screen.png/revision/latest?cb=20170107054305",
+  "width": 256,
+  "height": 170,
+  "mime": "image/png",
+  "page": "Burning Nightmare Loading Screen",
+  "file": "Cosmetic icon Burning Nightmare Loading Screen.png",
+  "shared": false
+ },
+ "chen": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/0/02/Cosmetic_icon_Barren_Survivor_Loading_screen.png/revision/latest?cb=20171111005316",
+  "width": 600,
+  "height": 400,
+  "mime": "image/png",
+  "page": "Barren Survivor Loading screen",
+  "file": "Cosmetic icon Barren Survivor Loading screen.png",
+  "shared": false
+ },
+ "clinkz": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/4/4c/Cloak_of_the_Fallen_Loading_Screen_16x9.png/revision/latest?cb=20160821175835",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Cloak of the Fallen Loading Screen",
+  "file": "Cloak of the Fallen Loading Screen 16x9.png",
+  "shared": false
+ },
+ "rattletrap": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/b/b3/Artisan_of_Havoc_Loading_Screen_16x9.png/revision/latest?cb=20141219104327",
+  "width": 2048,
+  "height": 1024,
+  "mime": "image/png",
+  "page": "Artisan of Havoc Loading Screen",
+  "file": "Artisan of Havoc Loading Screen 16x9.png",
+  "shared": false
+ },
+ "crystal_maiden": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/f/fb/Ascendant_Crystal_Maiden_Loading_Screen_16x9.png/revision/latest?cb=20160819202437",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Ascendant Crystal Maiden Loading Screen",
+  "file": "Ascendant Crystal Maiden Loading Screen 16x9.png",
+  "shared": false
+ },
+ "dark_seer": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/e/ec/Forgotten_Tactician_Loading_Screen_16x9.png/revision/latest?cb=20160822134538",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Forgotten Tactician Loading Screen",
+  "file": "Forgotten Tactician Loading Screen 16x9.png",
+  "shared": false
+ },
+ "dark_willow": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/9/97/Cosmetic_icon_Mischief_of_the_Fae_Forager_Loading_Screen.png/revision/latest?cb=20181018010009",
+  "width": 256,
+  "height": 170,
+  "mime": "image/png",
+  "page": "Mischief of the Fae Forager Loading Screen",
+  "file": "Cosmetic icon Mischief of the Fae Forager Loading Screen.png",
+  "shared": false
+ },
+ "dazzle": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/e/e4/Darkclaw_Emissary_Loading_Screen_16x9.png/revision/latest?cb=20160821191702",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Darkclaw Emissary Loading Screen",
+  "file": "Darkclaw Emissary Loading Screen 16x9.png",
+  "shared": false
+ },
+ "death_prophet": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/f/f5/Cosmetic_icon_Eternal_Testament_Loading_Screen.png/revision/latest?cb=20170527011818",
+  "width": 600,
+  "height": 400,
+  "mime": "image/png",
+  "page": "Eternal Testament Loading Screen",
+  "file": "Cosmetic icon Eternal Testament Loading Screen.png",
+  "shared": false
+ },
+ "disruptor": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/a/af/Bindings_of_the_Galvanized_Spark_Loading_Screen_16x9.png/revision/latest?cb=20160821154858",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Bindings of the Galvanized Spark Loading Screen",
+  "file": "Bindings of the Galvanized Spark Loading Screen 16x9.png",
+  "shared": false
+ },
+ "doom_bringer": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/c/c6/Crown_of_Hells_Loading_Screen_16x9.png/revision/latest?cb=20140526162413",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Crown of Hells Loading Screen",
+  "file": "Crown of Hells Loading Screen 16x9.png",
+  "shared": false
+ },
+ "dragon_knight": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/2/23/Blazing_Oblivion_Loading_Screen_16x9.png/revision/latest?cb=20160821163042",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Blazing Oblivion Loading Screen",
+  "file": "Blazing Oblivion Loading Screen 16x9.png",
+  "shared": false
+ },
+ "drow_ranger": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/c/c6/Algid_Falcon_Loading_Screen_16x9.png/revision/latest?cb=20160819190533",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Algid Falcon Loading Screen",
+  "file": "Algid Falcon Loading Screen 16x9.png",
+  "shared": false
+ },
+ "earth_spirit": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/d/de/Cosmetic_icon_Emanations_of_the_Worldcore_Loading_Screen.png/revision/latest?cb=20201202053934",
+  "width": 256,
+  "height": 170,
+  "mime": "image/png",
+  "page": "Emanations of the Worldcore Loading Screen",
+  "file": "Cosmetic icon Emanations of the Worldcore Loading Screen.png",
+  "shared": false
+ },
+ "earthshaker": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/9/91/Crimson_Beast_Loading_Screen_16x9.png/revision/latest?cb=20160821184111",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Crimson Beast Loading Screen",
+  "file": "Crimson Beast Loading Screen 16x9.png",
+  "shared": false
+ },
+ "elder_titan": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/3/3f/Cosmetic_icon_Harness_of_the_Fissured_Soul_Loading_Screen.png/revision/latest?cb=20160129032411",
+  "width": 256,
+  "height": 170,
+  "mime": "image/png",
+  "page": "Harness of the Fissured Soul Loading Screen",
+  "file": "Cosmetic icon Harness of the Fissured Soul Loading Screen.png",
+  "shared": false
+ },
+ "ember_spirit": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/f/f7/Blaze_Armor_Loading_Screen_16x9.png/revision/latest?cb=20141218184700",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Blaze Armor Loading Screen",
+  "file": "Blaze Armor Loading Screen 16x9.png",
+  "shared": false
+ },
+ "enchantress": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/0/01/Amberlight_Loading_Screen_16x9.png/revision/latest?cb=20140525213402",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Amberlight Loading Screen",
+  "file": "Amberlight Loading Screen 16x9.png",
+  "shared": false
+ },
+ "enigma": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/1/10/Cosmetic_icon_Abyssal_Vortex_Loading_Screen.png/revision/latest?cb=20170527022955",
+  "width": 600,
+  "height": 400,
+  "mime": "image/png",
+  "page": "Abyssal Vortex Loading Screen",
+  "file": "Cosmetic icon Abyssal Vortex Loading Screen.png",
+  "shared": false
+ },
+ "faceless_void": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/9/90/Ascendant_Faceless_Void_Loading_Screen_16x9.png/revision/latest?cb=20160819202700",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Ascendant Faceless Void Loading Screen",
+  "file": "Ascendant Faceless Void Loading Screen 16x9.png",
+  "shared": false
+ },
+ "grimstroke": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/b/b3/Cosmetic_icon_Fury_of_the_Damned_Loading_Screen.png/revision/latest?cb=20211026151827",
+  "width": 256,
+  "height": 170,
+  "mime": "image/png",
+  "page": "Fury of the Damned Loading Screen",
+  "file": "Cosmetic icon Fury of the Damned Loading Screen.png",
+  "shared": false
+ },
+ "gyrocopter": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/f/fc/Airborne_Assault_Craft_Loading_Screen_16x9.png/revision/latest?cb=20160819175119",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Airborne Assault Craft Loading Screen",
+  "file": "Airborne Assault Craft Loading Screen 16x9.png",
+  "shared": false
+ },
+ "hoodwink": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/c/ca/Cosmetic_icon_Nemestice_2021_Loading_Screen_I.png/revision/latest?cb=20210626213756",
+  "width": 256,
+  "height": 170,
+  "mime": "image/png",
+  "page": "Nemestice 2021 Loading Screen I",
+  "file": "Cosmetic icon Nemestice 2021 Loading Screen I.png",
+  "shared": false
+ },
+ "huskar": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/a/a8/Cosmetic_icon_Pursuit_of_the_Ember_Demons_Loading_Screen.png/revision/latest?cb=20190608130337",
+  "width": 256,
+  "height": 170,
+  "mime": "image/png",
+  "page": "Pursuit of the Ember Demons Loading Screen",
+  "file": "Cosmetic icon Pursuit of the Ember Demons Loading Screen.png",
+  "shared": false
+ },
+ "invoker": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/1/1e/Arsenal_Magus_Loading_Screen_16x9.png/revision/latest?cb=20140526035704",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Arsenal Magus Loading Screen",
+  "file": "Arsenal Magus Loading Screen 16x9.png",
+  "shared": false
+ },
+ "wisp": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/5/52/Tethered_Spirits_16x9.png/revision/latest?cb=20140526162255",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Tethered Spirits",
+  "file": "Tethered Spirits 16x9.png",
+  "shared": false
+ },
+ "juggernaut": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/e/e0/Cosmetic_icon_Argent_Decimator_Loading_Screen.png/revision/latest?cb=20210302033525",
+  "width": 256,
+  "height": 170,
+  "mime": "image/png",
+  "page": "Argent Decimator Loading Screen",
+  "file": "Cosmetic icon Argent Decimator Loading Screen.png",
+  "shared": false
+ },
+ "keeper_of_the_light": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/1/16/Crucible_of_Light_Loading_Screen_16x9.png/revision/latest?cb=20160821184411",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Crucible of Light Loading Screen",
+  "file": "Crucible of Light Loading Screen 16x9.png",
+  "shared": false
+ },
+ "kunkka": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/c/c0/Bestowments_of_the_Divine_Anchor_Loading_Screen_16x9.png/revision/latest?cb=20140731005700",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Bestowments of the Divine Anchor Loading Screen",
+  "file": "Bestowments of the Divine Anchor Loading Screen 16x9.png",
+  "shared": false
+ },
+ "legion_commander": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/a/ac/Arms_of_the_Onyx_Crucible_Loading_Screen_16x9.png/revision/latest?cb=20160819201128",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Arms of the Onyx Crucible Loading Screen",
+  "file": "Arms of the Onyx Crucible Loading Screen 16x9.png",
+  "shared": false
+ },
+ "leshrac": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/3/3b/Cosmetic_icon_Force_of_Kylin_Loading_Screen.png/revision/latest?cb=20201016053311",
+  "width": 256,
+  "height": 170,
+  "mime": "image/png",
+  "page": "Force of Kylin Loading Screen",
+  "file": "Cosmetic icon Force of Kylin Loading Screen.png",
+  "shared": false
+ },
+ "lich": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/8/80/Cosmetic_icon_Ascendance_of_the_Rime_Lord_Loading_Screen.png/revision/latest?cb=20181201054519",
+  "width": 256,
+  "height": 170,
+  "mime": "image/png",
+  "page": "Ascendance of the Rime Lord Loading Screen",
+  "file": "Cosmetic icon Ascendance of the Rime Lord Loading Screen.png",
+  "shared": false
+ },
+ "life_stealer": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/4/40/Bloody_Ripper_Loading_Screen_16x9.png/revision/latest?cb=20160821164836",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Bloody Ripper Loading Screen",
+  "file": "Bloody Ripper Loading Screen 16x9.png",
+  "shared": false
+ },
+ "lina": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/3/37/Bewitching_Flare_Loading_Screen_16x9.png/revision/latest?cb=20160821154344",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Bewitching Flare Loading Screen",
+  "file": "Bewitching Flare Loading Screen 16x9.png",
+  "shared": false
+ },
+ "lion": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/c/c8/Cosmetic_icon_Gruesome_Embrace_Loading_Screen.png/revision/latest?cb=20150718021808",
+  "width": 600,
+  "height": 400,
+  "mime": "image/png",
+  "page": "Gruesome Embrace Loading Screen",
+  "file": "Cosmetic icon Gruesome Embrace Loading Screen.png",
+  "shared": false
+ },
+ "lone_druid": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/0/0d/Ascendant_Lone_Druid_Loading_Screen_16x9.png/revision/latest?cb=20160819203009",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Ascendant Lone Druid Loading Screen",
+  "file": "Ascendant Lone Druid Loading Screen 16x9.png",
+  "shared": false
+ },
+ "luna": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/4/4f/Armaments_of_the_Night_Grove_Loading_Screen_16x9.png/revision/latest?cb=20160819193253",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Armaments of the Night Grove Loading Screen",
+  "file": "Armaments of the Night Grove Loading Screen 16x9.png",
+  "shared": false
+ },
+ "lycan": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/6/63/Cosmetic_icon_Darkheart_Redemption_Loading_Screen.png/revision/latest?cb=20201031015118",
+  "width": 256,
+  "height": 170,
+  "mime": "image/png",
+  "page": "Darkheart Redemption Loading Screen",
+  "file": "Cosmetic icon Darkheart Redemption Loading Screen.png",
+  "shared": false
+ },
+ "magnataur": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/f/f2/Azurite_Warden_Loading_Screen_16x9.png/revision/latest?cb=20160821151732",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Azurite Warden Loading Screen",
+  "file": "Azurite Warden Loading Screen 16x9.png",
+  "shared": false
+ },
+ "medusa": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/6/60/Cosmetic_icon_Convalescing_Empress_Loading_Screen.png/revision/latest?cb=20201016053904",
+  "width": 256,
+  "height": 170,
+  "mime": "image/png",
+  "page": "Convalescing Empress Loading Screen",
+  "file": "Cosmetic icon Convalescing Empress Loading Screen.png",
+  "shared": false
+ },
+ "meepo": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/9/95/Crystal_Scavenger_Loading_Screen_16x9.png/revision/latest?cb=20140705144151",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Crystal Scavenger Loading Screen",
+  "file": "Crystal Scavenger Loading Screen 16x9.png",
+  "shared": false
+ },
+ "mirana": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/c/c5/Crescent_Loading_Screen_16x9.png/revision/latest?cb=20140607134024",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Crescent Loading Screen",
+  "file": "Crescent Loading Screen 16x9.png",
+  "shared": false
+ },
+ "monkey_king": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/5/5c/Cosmetic_icon_Riptide_Raider_Loading_Screen.png/revision/latest?cb=20170527054847",
+  "width": 600,
+  "height": 400,
+  "mime": "image/png",
+  "page": "Riptide Raider Loading Screen",
+  "file": "Cosmetic icon Riptide Raider Loading Screen.png",
+  "shared": false
+ },
+ "morphling": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/1/11/Cosmetic_icon_Darktrench_Stalker_Loading_Screen.png/revision/latest?cb=20210724215415",
+  "width": 256,
+  "height": 170,
+  "mime": "image/png",
+  "page": "Darktrench Stalker Loading Screen",
+  "file": "Cosmetic icon Darktrench Stalker Loading Screen.png",
+  "shared": false
+ },
+ "naga_siren": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/8/8c/Arms_of_the_Captive_Princess_Loading_Screen_16x9.png/revision/latest?cb=20160819200725",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Arms of the Captive Princess Loading Screen",
+  "file": "Arms of the Captive Princess Loading Screen 16x9.png",
+  "shared": false
+ },
+ "furion": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/7/7e/Cosmetic_icon_Desert_Bloom_Loading_Screen.png/revision/latest?cb=20210724214024",
+  "width": 256,
+  "height": 170,
+  "mime": "image/png",
+  "page": "Desert Bloom Loading Screen",
+  "file": "Cosmetic icon Desert Bloom Loading Screen.png",
+  "shared": false
+ },
+ "necrolyte": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/2/2e/Apostle_of_Decay_Loading_Screen_16x9.png/revision/latest?cb=20160819191746",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Apostle of Decay Loading Screen",
+  "file": "Apostle of Decay Loading Screen 16x9.png",
+  "shared": false
+ },
+ "night_stalker": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/2/29/Cosmetic_icon_Darkness_Wailing_Loading_Screen.png/revision/latest?cb=20201031013653",
+  "width": 256,
+  "height": 170,
+  "mime": "image/png",
+  "page": "Darkness Wailing Loading Screen",
+  "file": "Cosmetic icon Darkness Wailing Loading Screen.png",
+  "shared": false
+ },
+ "nyx_assassin": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/f/f2/Ascendant_Nyx_Loading_Screen_16x9.png/revision/latest?cb=20160819203249",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Ascendant Nyx Loading Screen",
+  "file": "Ascendant Nyx Loading Screen 16x9.png",
+  "shared": false
+ },
+ "ogre_magi": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/7/7c/Ancestral_Luck_Loading_Screen_16x9.png/revision/latest?cb=20140625010757",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Ancestral Luck Loading Screen",
+  "file": "Ancestral Luck Loading Screen 16x9.png",
+  "shared": false
+ },
+ "omniknight": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/2/27/Cosmetic_icon_Heavenly_Light_Loading_Screen.png/revision/latest?cb=20141008083148",
+  "width": 600,
+  "height": 400,
+  "mime": "image/png",
+  "page": "Heavenly Light Loading Screen",
+  "file": "Cosmetic icon Heavenly Light Loading Screen.png",
+  "shared": false
+ },
+ "oracle": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/8/83/Cosmetic_icon_Eye_of_the_Fateweaver_Loading_Screen.png/revision/latest?cb=20201031200002",
+  "width": 256,
+  "height": 170,
+  "mime": "image/png",
+  "page": "Eye of the Fateweaver Loading Screen",
+  "file": "Cosmetic icon Eye of the Fateweaver Loading Screen.png",
+  "shared": false
+ },
+ "pangolier": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/9/96/Cosmetic_icon_Foxtail_Libertine.png/revision/latest?cb=20220708180334",
+  "width": 256,
+  "height": 170,
+  "mime": "image/png",
+  "page": "Foxtail Libertine Loading Screen",
+  "file": "Cosmetic icon Foxtail Libertine.png",
+  "shared": false
+ },
+ "phantom_assassin": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/e/ed/Bloodroot_Guard_Loading_Screen_16x9.png/revision/latest?cb=20160821164540",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Bloodroot Guard Loading Screen",
+  "file": "Bloodroot Guard Loading Screen 16x9.png",
+  "shared": false
+ },
+ "phantom_lancer": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/8/82/Ascendant_Phantom_Lancer_Loading_Screen_16x9.png/revision/latest?cb=20160819203510",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Ascendant Phantom Lancer Loading Screen",
+  "file": "Ascendant Phantom Lancer Loading Screen 16x9.png",
+  "shared": false
+ },
+ "phoenix": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/b/b6/Cosmetic_icon_Blaze_of_Oblivion_Loading_Screen.png/revision/latest?cb=20200815115054",
+  "width": 256,
+  "height": 170,
+  "mime": "image/png",
+  "page": "Blaze of Oblivion Loading Screen",
+  "file": "Cosmetic icon Blaze of Oblivion Loading Screen.png",
+  "shared": false
+ },
+ "puck": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/c/cb/Cosmetic_icon_Essence_of_the_Trickster_Loading_Screen.png/revision/latest?cb=20170107060310",
+  "width": 256,
+  "height": 170,
+  "mime": "image/png",
+  "page": "Essence of the Trickster Loading Screen",
+  "file": "Cosmetic icon Essence of the Trickster Loading Screen.png",
+  "shared": false
+ },
+ "pudge": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/8/89/Arms_of_the_Bogatyr_Loading_Screen_16x9.png/revision/latest?cb=20160819195729",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Arms of the Bogatyr Loading Screen",
+  "file": "Arms of the Bogatyr Loading Screen 16x9.png",
+  "shared": false
+ },
+ "pugna": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/5/58/Cosmetic_icon_Narcissistic_Leech_Loading_Screen.png/revision/latest?cb=20160122095227",
+  "width": 600,
+  "height": 400,
+  "mime": "image/png",
+  "page": "Narcissistic Leech Loading Screen",
+  "file": "Cosmetic icon Narcissistic Leech Loading Screen.png",
+  "shared": false
+ },
+ "queenofpain": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/d/d0/Dark_Angel_Loading_Screen_16x9.png/revision/latest?cb=20140705144216",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Dark Angel Loading Screen",
+  "file": "Dark Angel Loading Screen 16x9.png",
+  "shared": false
+ },
+ "razor": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/b/b1/Cosmetic_icon_Affront_of_the_Overseer_Loading_screen.png/revision/latest?cb=20170304133000",
+  "width": 600,
+  "height": 400,
+  "mime": "image/png",
+  "page": "Affront of the Overseer Loading screen",
+  "file": "Cosmetic icon Affront of the Overseer Loading screen.png",
+  "shared": false
+ },
+ "riki": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/2/25/Ascendant_Riki_Loading_Screen_16x9.png/revision/latest?cb=20160819203946",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Ascendant Riki Loading Screen",
+  "file": "Ascendant Riki Loading Screen 16x9.png",
+  "shared": false
+ },
+ "rubick": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/d/d9/Arcane_Defiance_Loading_Screen_16x9.png/revision/latest?cb=20160821192602",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Arcane Defiance Loading Screen",
+  "file": "Arcane Defiance Loading Screen 16x9.png",
+  "shared": false
+ },
+ "sand_king": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/e/e8/Cosmetic_icon_Corroding_Sands_Loading_Screen.png/revision/latest?cb=20210302032310",
+  "width": 256,
+  "height": 170,
+  "mime": "image/png",
+  "page": "Corroding Sands Loading Screen",
+  "file": "Cosmetic icon Corroding Sands Loading Screen.png",
+  "shared": false
+ },
+ "shadow_demon": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/0/03/Cosmetic_icon_Stygian_Maw_Loading_Screen.png/revision/latest?cb=20171111013946",
+  "width": 600,
+  "height": 400,
+  "mime": "image/png",
+  "page": "Stygian Maw Loading Screen",
+  "file": "Cosmetic icon Stygian Maw Loading Screen.png",
+  "shared": false
+ },
+ "nevermore": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/5/58/Diabolical_Fiend_Loading_Screen_16x9.png/revision/latest?cb=20160821193957",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Diabolical Fiend Loading Screen",
+  "file": "Diabolical Fiend Loading Screen 16x9.png",
+  "shared": false
+ },
+ "shadow_shaman": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/5/5f/Dancer_of_the_Spiteful_Eye_Loading_Screen_16x9.png/revision/latest?cb=20160821191202",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Dancer of the Spiteful Eye Loading Screen",
+  "file": "Dancer of the Spiteful Eye Loading Screen 16x9.png",
+  "shared": false
+ },
+ "silencer": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/2/26/Heirlooms_of_Aeol_Drias_Loading_Screen_16x9.png/revision/latest?cb=20140815032456",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Heirlooms of Aeol Drias Loading Screen",
+  "file": "Heirlooms of Aeol Drias Loading Screen 16x9.png",
+  "shared": false
+ },
+ "skywrath_mage": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/0/08/Ascendant_Skywrath_Mage_Loading_Screen_16x9.png/revision/latest?cb=20160819204234",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Ascendant Skywrath Mage Loading Screen",
+  "file": "Ascendant Skywrath Mage Loading Screen 16x9.png",
+  "shared": false
+ },
+ "slardar": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/9/99/Cosmetic_icon_Bestowments_of_the_Centurion_Vanguard_Loading_Screen.png/revision/latest?cb=20181201060902",
+  "width": 256,
+  "height": 170,
+  "mime": "image/png",
+  "page": "Bestowments of the Centurion Vanguard Loading Screen",
+  "file": "Cosmetic icon Bestowments of the Centurion Vanguard Loading Screen.png",
+  "shared": false
+ },
+ "slark": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/1/12/Cosmetic_icon_Abyssal_Arms_Loading_Screen.png/revision/latest?cb=20210302031231",
+  "width": 256,
+  "height": 170,
+  "mime": "image/png",
+  "page": "Abyssal Arms Loading Screen",
+  "file": "Cosmetic icon Abyssal Arms Loading Screen.png",
+  "shared": false
+ },
+ "sniper": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/3/39/Crack_Shot_Loading_Screen_16x9.png/revision/latest?cb=20141218185648",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Crack Shot Loading Screen",
+  "file": "Crack Shot Loading Screen 16x9.png",
+  "shared": false
+ },
+ "spectre": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/9/99/Cosmetic_icon_Enduring_Solitude_Loading_Screen.png/revision/latest?cb=20171111015243",
+  "width": 600,
+  "height": 400,
+  "mime": "image/png",
+  "page": "Enduring Solitude Loading Screen",
+  "file": "Cosmetic icon Enduring Solitude Loading Screen.png",
+  "shared": false
+ },
+ "spirit_breaker": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/1/14/Cosmetic_icon_Beast_of_the_Outer_Plane_Loading_Screen.png/revision/latest?cb=20201202052849",
+  "width": 256,
+  "height": 170,
+  "mime": "image/png",
+  "page": "Beast of the Outer Plane Loading Screen",
+  "file": "Cosmetic icon Beast of the Outer Plane Loading Screen.png",
+  "shared": false
+ },
+ "storm_spirit": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/4/4e/Blossoming_Harmony_Loading_Screen_16x9.png/revision/latest?cb=20160821165248",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Blossoming Harmony Loading Screen",
+  "file": "Blossoming Harmony Loading Screen 16x9.png",
+  "shared": false
+ },
+ "sven": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/5/5d/Armature_of_the_Belligerent_Ram_Loading_Screen_16x9.png/revision/latest?cb=20160819193717",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Armature of the Belligerent Ram Loading Screen",
+  "file": "Armature of the Belligerent Ram Loading Screen 16x9.png",
+  "shared": false
+ },
+ "techies": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/f/f1/Cosmetic_icon_Bombtrails_and_Boomsticks_Loading_Screen.png/revision/latest?cb=20201031050449",
+  "width": 256,
+  "height": 170,
+  "mime": "image/png",
+  "page": "Bombtrails and Boomsticks Loading Screen",
+  "file": "Cosmetic icon Bombtrails and Boomsticks Loading Screen.png",
+  "shared": false
+ },
+ "templar_assassin": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/f/fe/Cosmetic_icon_Artist_of_the_Astral_Summer.png/revision/latest?cb=20211229083531",
+  "width": 256,
+  "height": 170,
+  "mime": "image/png",
+  "page": "Artist of the Astral Summer Loading Screen",
+  "file": "Cosmetic icon Artist of the Astral Summer.png",
+  "shared": false
+ },
+ "terrorblade": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/5/57/Baleful_Hollow_Loading_Screen_16x9.png/revision/latest?cb=20160821152144",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Baleful Hollow Loading Screen",
+  "file": "Baleful Hollow Loading Screen 16x9.png",
+  "shared": false
+ },
+ "tidehunter": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/5/59/Deepweed_Drowner_Loading_Screen_16x10.png/revision/latest?cb=20140526163557",
+  "width": 1280,
+  "height": 800,
+  "mime": "image/png",
+  "page": "Deepweed Drowner Loading Screen",
+  "file": "Deepweed Drowner Loading Screen 16x10.png",
+  "shared": false
+ },
+ "shredder": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/2/21/Ascendant_Timbersaw_Loading_Screen_16x9.png/revision/latest?cb=20160819204454",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Ascendant Timbersaw Loading Screen",
+  "file": "Ascendant Timbersaw Loading Screen 16x9.png",
+  "shared": false
+ },
+ "tinker": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/f/f5/Fortified_Fabricator_Loading_Screen_16x9.png/revision/latest?cb=20160822134751",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Fortified Fabricator Loading Screen",
+  "file": "Fortified Fabricator Loading Screen 16x9.png",
+  "shared": false
+ },
+ "treant": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/2/21/Agaric_Flourish_Loading_Screen_16x9.png/revision/latest?cb=20141218184817",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Agaric Flourish Loading Screen",
+  "file": "Agaric Flourish Loading Screen 16x9.png",
+  "shared": false
+ },
+ "troll_warlord": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/f/fc/Cosmetic_icon_Conspicuous_Culprit_Loading_Screen.png/revision/latest?cb=20210626102454",
+  "width": 256,
+  "height": 170,
+  "mime": "image/png",
+  "page": "Conspicuous Culprit Loading Screen",
+  "file": "Cosmetic icon Conspicuous Culprit Loading Screen.png",
+  "shared": false
+ },
+ "tusk": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/b/b9/Ascendant_Tusk_Loading_Screen_16x9.png/revision/latest?cb=20160819204713",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Ascendant Tusk Loading Screen",
+  "file": "Ascendant Tusk Loading Screen 16x9.png",
+  "shared": false
+ },
+ "abyssal_underlord": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/a/a9/Cosmetic_icon_Loading_Screen_of_the_Abyssal_Scourge.png/revision/latest?cb=20170217224054",
+  "width": 600,
+  "height": 400,
+  "mime": "image/png",
+  "page": "Loading Screen of the Abyssal Scourge",
+  "file": "Cosmetic icon Loading Screen of the Abyssal Scourge.png",
+  "shared": false
+ },
+ "undying": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/4/4f/Dirgeful_Overlord_Loading_Screen_16x9.png/revision/latest?cb=20160821195619",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Dirgeful Overlord Loading Screen",
+  "file": "Dirgeful Overlord Loading Screen 16x9.png",
+  "shared": false
+ },
+ "ursa": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/a/aa/Ascendant_Ursa_Loading_Screen_16x9.png/revision/latest?cb=20160819204928",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Ascendant Ursa Loading Screen",
+  "file": "Ascendant Ursa Loading Screen 16x9.png",
+  "shared": false
+ },
+ "vengefulspirit": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/e/e5/Ascendant_Vengeful_Spirit_Loading_Screen_16x9.png/revision/latest?cb=20160819205201",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Ascendant Vengeful Spirit Loading Screen",
+  "file": "Ascendant Vengeful Spirit Loading Screen 16x9.png",
+  "shared": false
+ },
+ "venomancer": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/d/dd/Acid_Hydra_Loading_Screen_16x9.png/revision/latest?cb=20141218184753",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Acid Hydra Loading Screen",
+  "file": "Acid Hydra Loading Screen 16x9.png",
+  "shared": false
+ },
+ "viper": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/3/3c/Cosmetic_icon_Advance_of_the_Siege-Drake_Loading_Screen.png/revision/latest?cb=20191023174420",
+  "width": 256,
+  "height": 170,
+  "mime": "image/png",
+  "page": "Advance of the Siege-Drake Loading Screen",
+  "file": "Cosmetic icon Advance of the Siege-Drake Loading Screen.png",
+  "shared": false
+ },
+ "visage": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/7/78/Familiar_Foe_16x9.png/revision/latest?cb=20140526162339",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Familiar Foe",
+  "file": "Familiar Foe 16x9.png",
+  "shared": false
+ },
+ "warlock": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/b/b8/Dark_Curator_Loading_Screen_16x9.png/revision/latest?cb=20160821191452",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Dark Curator Loading Screen",
+  "file": "Dark Curator Loading Screen 16x9.png",
+  "shared": false
+ },
+ "weaver": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/e/e8/Cosmetic_icon_Combine_of_the_Loomkeeper_Loading_Screen.png/revision/latest?cb=20170304143551",
+  "width": 600,
+  "height": 400,
+  "mime": "image/png",
+  "page": "Combine of the Loomkeeper Loading Screen",
+  "file": "Cosmetic icon Combine of the Loomkeeper Loading Screen.png",
+  "shared": false
+ },
+ "windrunner": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/f/fa/Loadscreen_Aria_of_the_Wild_Wind_16x9.png/revision/latest?cb=20140131043508",
+  "width": 1280,
+  "height": 720,
+  "mime": "image/png",
+  "page": "Aria of the Wild Wind",
+  "file": "Loadscreen Aria of the Wild Wind 16x9.png",
+  "shared": false
+ },
+ "winter_wyvern": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/1/19/Cosmetic_icon_Aurora%27s_Pyre_Loading_Screen.png/revision/latest?cb=20210917004717",
+  "width": 256,
+  "height": 170,
+  "mime": "image/png",
+  "page": "Aurora's Pyre Loading Screen",
+  "file": "Cosmetic icon Aurora's Pyre Loading Screen.png",
+  "shared": false
+ },
+ "witch_doctor": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/7/72/Devilish_Conjurer_Loading_Screen_16x9.png/revision/latest?cb=20160821193627",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Devilish Conjurer Loading Screen",
+  "file": "Devilish Conjurer Loading Screen 16x9.png",
+  "shared": false
+ },
+ "skeleton_king": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/9/9c/Aspect_of_the_Year_Beast_Loading_Screen_16x9.png/revision/latest?cb=20160819205427",
+  "width": 1920,
+  "height": 1080,
+  "mime": "image/png",
+  "page": "Aspect of the Year Beast Loading Screen",
+  "file": "Aspect of the Year Beast Loading Screen 16x9.png",
+  "shared": false
+ },
+ "zuus": {
+  "url": "https://images.wikia.com/dota2_gamepedia/images/9/9e/Cosmetic_icon_Arc_of_the_Sovereign_Loading_Screen.png/revision/latest?cb=20211030162516",
+  "width": 256,
+  "height": 170,
+  "mime": "image/png",
+  "page": "Arc of the Sovereign Loading Screen",
+  "file": "Cosmetic icon Arc of the Sovereign Loading Screen.png",
+  "shared": false
+ }
+}
