@@ -1,3 +1,5 @@
+import { TRIVIA_EXTRA } from './triviaMore.js';
+
 const q = (id, text, options, answer, explain) => ({ id, q: text, options, answer, explain });
 
 export const TRIVIA_MODES = {
@@ -15,7 +17,7 @@ export const TRIVIA_MODES = {
 
 export const TRIVIA_MODE_LIST = Object.values(TRIVIA_MODES);
 
-export const TRIVIA = {
+const BASE = {
   fall: [
     q('f01', 'Сколько блоков можно упасть совсем без урона?', ['2', '3', '4', '5'], '3', 'Урон начинается только когда высота падения больше 3 блоков.'),
     q('f02', 'Сколько блоков нужно упасть, чтобы получить 1 ХП урона (полсердца)?', ['3', '4', '5', '6'], '4', 'Урон равен высоте падения минус 3.'),
@@ -297,5 +299,9 @@ export const TRIVIA = {
     q('s20', 'Какая структура была добавлена в 1.20 и хранит ценности в песчаных руинах?', ['Развалины троп', 'Древний город', 'Бастион', 'Иглу'], 'Развалины троп', 'Trail Ruins.'),
   ],
 };
+
+export const TRIVIA = Object.fromEntries(
+  Object.entries(BASE).map(([mode, list]) => [mode, [...list, ...(TRIVIA_EXTRA[mode] || [])]]),
+);
 
 export default TRIVIA;

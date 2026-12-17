@@ -1005,6 +1005,378 @@ export default {
       "hp": 15,
       "spawn": "Создаётся через команды/гром (старые версии)",
       "trait": "Не горит на солнце"
+    },
+    {
+      "id": "temperate_cow",
+      "name": "Умеренная корова",
+      "aliases": [
+        "temperate_cow",
+        "умеренная корова"
+      ],
+      "type": "Мирный",
+      "hp": 10,
+      "spawn": "Равнины, леса",
+      "trait": "Обычная корова в умеренном биоме"
+    },
+    {
+      "id": "cold_cow",
+      "name": "Холодная корова",
+      "aliases": [
+        "cold_cow",
+        "холодная корова"
+      ],
+      "type": "Мирный",
+      "hp": 10,
+      "spawn": "Снежные биомы",
+      "trait": "Белая корова из холодных биомов"
+    },
+    {
+      "id": "warm_cow",
+      "name": "Тёплая корова",
+      "aliases": [
+        "warm_cow",
+        "тёплая корова"
+      ],
+      "type": "Мирный",
+      "hp": 10,
+      "spawn": "Саванна, пустоши",
+      "trait": "Тёмная корова из тёплых биомов"
+    },
+    {
+      "id": "temperate_pig",
+      "name": "Умеренная свинья",
+      "aliases": [
+        "temperate_pig",
+        "умеренная свинья"
+      ],
+      "type": "Мирный",
+      "hp": 10,
+      "spawn": "Равнины, леса",
+      "trait": "Розовая свинья умеренных биомов"
+    },
+    {
+      "id": "cold_pig",
+      "name": "Холодная свинья",
+      "aliases": [
+        "cold_pig",
+        "холодная свинья"
+      ],
+      "type": "Мирный",
+      "hp": 10,
+      "spawn": "Снежные биомы",
+      "trait": "Свинья холодных биомов"
+    },
+    {
+      "id": "warm_pig",
+      "name": "Тёплая свинья",
+      "aliases": [
+        "warm_pig",
+        "тёплая свинья"
+      ],
+      "type": "Мирный",
+      "hp": 10,
+      "spawn": "Саванна, пустоши",
+      "trait": "Свинья тёплых биомов"
+    },
+    {
+      "id": "temperate_chicken",
+      "name": "Умеренная курица",
+      "aliases": [
+        "temperate_chicken",
+        "умеренная курица"
+      ],
+      "type": "Мирный",
+      "hp": 4,
+      "spawn": "Равнины, леса",
+      "trait": "Обычная курица умеренных биомов"
+    },
+    {
+      "id": "cold_chicken",
+      "name": "Холодная курица",
+      "aliases": [
+        "cold_chicken",
+        "холодная курица"
+      ],
+      "type": "Мирный",
+      "hp": 4,
+      "spawn": "Снежные биомы",
+      "trait": "Курица с белым оперением"
+    },
+    {
+      "id": "warm_chicken",
+      "name": "Тёплая курица",
+      "aliases": [
+        "warm_chicken",
+        "тёплая курица"
+      ],
+      "type": "Мирный",
+      "hp": 4,
+      "spawn": "Саванна, пустоши",
+      "trait": "Курица тёплых биомов"
+    },
+    {
+      "id": "tabby_cat",
+      "name": "Кошка-табби",
+      "aliases": [
+        "tabby_cat",
+        "кошка-табби"
+      ],
+      "type": "Мирный",
+      "hp": 10,
+      "spawn": "Деревни",
+      "trait": "Полосатый окрас табби"
+    },
+    {
+      "id": "tuxedo_cat",
+      "name": "Кошка-смокинг",
+      "aliases": [
+        "tuxedo_cat",
+        "кошка-смокинг"
+      ],
+      "type": "Мирный",
+      "hp": 10,
+      "spawn": "Деревни",
+      "trait": "Чёрно-белый окрас"
+    },
+    {
+      "id": "ginger_cat",
+      "name": "Рыжая кошка",
+      "aliases": [
+        "ginger_cat",
+        "рыжая кошка"
+      ],
+      "type": "Мирный",
+      "hp": 10,
+      "spawn": "Деревни",
+      "trait": "Рыжий окрас"
+    },
+    {
+      "id": "siamese_cat",
+      "name": "Сиамская кошка",
+      "aliases": [
+        "siamese_cat",
+        "сиамская кошка"
+      ],
+      "type": "Мирный",
+      "hp": 10,
+      "spawn": "Деревни",
+      "trait": "Светлое тело и тёмные лапы"
+    },
+    {
+      "id": "persian_cat",
+      "name": "Персидская кошка",
+      "aliases": [
+        "persian_cat",
+        "персидская кошка"
+      ],
+      "type": "Мирный",
+      "hp": 10,
+      "spawn": "Деревни",
+      "trait": "Длинная шерсть и плоская морда"
+    },
+    {
+      "id": "ragdoll_cat",
+      "name": "Кошка-регдолл",
+      "aliases": [
+        "ragdoll_cat",
+        "кошка-регдолл"
+      ],
+      "type": "Мирный",
+      "hp": 10,
+      "spawn": "Деревни",
+      "trait": "Голубые глаза и мягкий характер"
+    },
+    {
+      "id": "white_cat",
+      "name": "Белая кошка",
+      "aliases": [
+        "white_cat",
+        "белая кошка"
+      ],
+      "type": "Мирный",
+      "hp": 10,
+      "spawn": "Деревни",
+      "trait": "Чисто белый окрас"
+    },
+    {
+      "id": "black_cat",
+      "name": "Чёрная кошка",
+      "aliases": [
+        "black_cat",
+        "чёрная кошка"
+      ],
+      "type": "Мирный",
+      "hp": 10,
+      "spawn": "Деревни",
+      "trait": "Чёрный окрас"
+    },
+    {
+      "id": "british_shorthair_cat",
+      "name": "Британская короткошёрстная кошка",
+      "aliases": [
+        "british_shorthair_cat",
+        "британская короткошёрстная кошка"
+      ],
+      "type": "Мирный",
+      "hp": 10,
+      "spawn": "Деревни",
+      "trait": "Серый окрас"
+    },
+    {
+      "id": "calico_cat",
+      "name": "Калико-кошка",
+      "aliases": [
+        "calico_cat",
+        "калико-кошка"
+      ],
+      "type": "Мирный",
+      "hp": 10,
+      "spawn": "Деревни",
+      "trait": "Трёхцветный окрас"
+    },
+    {
+      "id": "jellie_cat",
+      "name": "Джелли-кошка",
+      "aliases": [
+        "jellie_cat",
+        "джелли-кошка"
+      ],
+      "type": "Мирный",
+      "hp": 10,
+      "spawn": "Деревни",
+      "trait": "Серо-белый окрас"
+    },
+    {
+      "id": "ashen_wolf",
+      "name": "Пепельный волк",
+      "aliases": [
+        "ashen_wolf",
+        "пепельный волк"
+      ],
+      "type": "Мирный",
+      "hp": 8,
+      "spawn": "Леса и тайга",
+      "trait": "Пепельно-серый окрас"
+    },
+    {
+      "id": "black_wolf",
+      "name": "Чёрный волк",
+      "aliases": [
+        "black_wolf",
+        "чёрный волк"
+      ],
+      "type": "Мирный",
+      "hp": 8,
+      "spawn": "Тёмный лес",
+      "trait": "Чёрный окрас"
+    },
+    {
+      "id": "chestnut_wolf",
+      "name": "Каштановый волк",
+      "aliases": [
+        "chestnut_wolf",
+        "каштановый волк"
+      ],
+      "type": "Мирный",
+      "hp": 8,
+      "spawn": "Леса",
+      "trait": "Каштановый окрас"
+    },
+    {
+      "id": "gray_wolf",
+      "name": "Серый волк",
+      "aliases": [
+        "gray_wolf",
+        "серый волк"
+      ],
+      "type": "Мирный",
+      "hp": 8,
+      "spawn": "Леса и равнины",
+      "trait": "Серый окрас"
+    },
+    {
+      "id": "pale_wolf",
+      "name": "Бледный волк",
+      "aliases": [
+        "pale_wolf",
+        "бледный волк"
+      ],
+      "type": "Мирный",
+      "hp": 8,
+      "spawn": "Снежные биомы",
+      "trait": "Очень светлый окрас"
+    },
+    {
+      "id": "rusty_wolf",
+      "name": "Ржавый волк",
+      "aliases": [
+        "rusty_wolf",
+        "ржавый волк"
+      ],
+      "type": "Мирный",
+      "hp": 8,
+      "spawn": "Пустоши",
+      "trait": "Рыжевато-коричневый окрас"
+    },
+    {
+      "id": "snowy_wolf",
+      "name": "Снежный волк",
+      "aliases": [
+        "snowy_wolf",
+        "снежный волк"
+      ],
+      "type": "Мирный",
+      "hp": 8,
+      "spawn": "Снежные биомы",
+      "trait": "Белый окрас"
+    },
+    {
+      "id": "spotted_wolf",
+      "name": "Пятнистый волк",
+      "aliases": [
+        "spotted_wolf",
+        "пятнистый волк"
+      ],
+      "type": "Мирный",
+      "hp": 8,
+      "spawn": "Джунгли",
+      "trait": "Пятнистый окрас"
+    },
+    {
+      "id": "temperate_frog",
+      "name": "Умеренная лягушка",
+      "aliases": [
+        "temperate_frog",
+        "умеренная лягушка"
+      ],
+      "type": "Мирный",
+      "hp": 10,
+      "spawn": "Болота и реки",
+      "trait": "Зелёная лягушка"
+    },
+    {
+      "id": "cold_frog",
+      "name": "Холодная лягушка",
+      "aliases": [
+        "cold_frog",
+        "холодная лягушка"
+      ],
+      "type": "Мирный",
+      "hp": 10,
+      "spawn": "Снежные биомы",
+      "trait": "Белая лягушка"
+    },
+    {
+      "id": "warm_frog",
+      "name": "Тёплая лягушка",
+      "aliases": [
+        "warm_frog",
+        "тёплая лягушка"
+      ],
+      "type": "Мирный",
+      "hp": 10,
+      "spawn": "Пустоши и саванна",
+      "trait": "Красная лягушка"
     }
   ],
   "items": [
@@ -4005,6 +4377,5894 @@ export default {
         "Защищает стопы",
         "Материал: незерит",
         "Категория: «броня»"
+      ]
+    },
+    {
+      "id": "oak_planks",
+      "name": "Дубовые доски",
+      "aliases": [
+        "oak_planks",
+        "дубовые доски"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Oak_Planks.png",
+      "facts": [
+        "Английское название: Oak Planks",
+        "Категория: «древесный»",
+        "Древесина: дуб (oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "oak_log",
+      "name": "Дубовое бревно",
+      "aliases": [
+        "oak_log",
+        "дубовое бревно"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Oak_Log.png",
+      "facts": [
+        "Английское название: Oak Log",
+        "Категория: «древесный»",
+        "Древесина: дуб (oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "stripped_oak_log",
+      "name": "Обтёсанное дубовое бревно",
+      "aliases": [
+        "stripped_oak_log",
+        "обтёсанное дубовое бревно"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Stripped_Oak_Log.png",
+      "facts": [
+        "Английское название: Stripped Oak Log",
+        "Категория: «древесный»",
+        "Древесина: дуб (oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "oak_wood",
+      "name": "Дубовый блок",
+      "aliases": [
+        "oak_wood",
+        "дубовый блок"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Oak_Wood.png",
+      "facts": [
+        "Английское название: Oak Wood",
+        "Категория: «древесный»",
+        "Древесина: дуб (oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "stripped_oak_wood",
+      "name": "Обтёсанный дубовый блок",
+      "aliases": [
+        "stripped_oak_wood",
+        "обтёсанный дубовый блок"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Stripped_Oak_Wood.png",
+      "facts": [
+        "Английское название: Stripped Oak Wood",
+        "Категория: «древесный»",
+        "Древесина: дуб (oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "oak_slab",
+      "name": "Дубовая плита",
+      "aliases": [
+        "oak_slab",
+        "дубовая плита"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Oak_Slab.png",
+      "facts": [
+        "Английское название: Oak Slab",
+        "Категория: «древесный»",
+        "Древесина: дуб (oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "oak_stairs",
+      "name": "Дубовые ступеньки",
+      "aliases": [
+        "oak_stairs",
+        "дубовые ступеньки"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Oak_Stairs.png",
+      "facts": [
+        "Английское название: Oak Stairs",
+        "Категория: «древесный»",
+        "Древесина: дуб (oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "oak_fence",
+      "name": "Дубовый забор",
+      "aliases": [
+        "oak_fence",
+        "дубовый забор"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Oak_Fence.png",
+      "facts": [
+        "Английское название: Oak Fence",
+        "Категория: «древесный»",
+        "Древесина: дуб (oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "oak_fence_gate",
+      "name": "Дубовые ворота",
+      "aliases": [
+        "oak_fence_gate",
+        "дубовые ворота"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Oak_Fence_Gate.png",
+      "facts": [
+        "Английское название: Oak Fence Gate",
+        "Категория: «древесный»",
+        "Древесина: дуб (oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "oak_door",
+      "name": "Дубовая дверь",
+      "aliases": [
+        "oak_door",
+        "дубовая дверь"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Oak_Door.png",
+      "facts": [
+        "Английское название: Oak Door",
+        "Категория: «древесный»",
+        "Древесина: дуб (oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "oak_trapdoor",
+      "name": "Дубовый люк",
+      "aliases": [
+        "oak_trapdoor",
+        "дубовый люк"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Oak_Trapdoor.png",
+      "facts": [
+        "Английское название: Oak Trapdoor",
+        "Категория: «древесный»",
+        "Древесина: дуб (oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "oak_button",
+      "name": "Дубовая кнопка",
+      "aliases": [
+        "oak_button",
+        "дубовая кнопка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Oak_Button.png",
+      "facts": [
+        "Английское название: Oak Button",
+        "Категория: «древесный»",
+        "Древесина: дуб (oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "oak_pressure_plate",
+      "name": "Дубовая плита давления",
+      "aliases": [
+        "oak_pressure_plate",
+        "дубовая плита давления"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Oak_Pressure_Plate.png",
+      "facts": [
+        "Английское название: Oak Pressure Plate",
+        "Категория: «древесный»",
+        "Древесина: дуб (oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "oak_sign",
+      "name": "Дубовая табличка",
+      "aliases": [
+        "oak_sign",
+        "дубовая табличка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Oak_Sign.png",
+      "facts": [
+        "Английское название: Oak Sign",
+        "Категория: «древесный»",
+        "Древесина: дуб (oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "oak_hanging_sign",
+      "name": "Дубовая висячая табличка",
+      "aliases": [
+        "oak_hanging_sign",
+        "дубовая висячая табличка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Oak_Hanging_Sign.png",
+      "facts": [
+        "Английское название: Oak Hanging Sign",
+        "Категория: «древесный»",
+        "Древесина: дуб (oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "oak_boat",
+      "name": "Дубовая лодка",
+      "aliases": [
+        "oak_boat",
+        "дубовая лодка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Oak_Boat.png",
+      "facts": [
+        "Английское название: Oak Boat",
+        "Категория: «древесный»",
+        "Древесина: дуб (oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "oak_sapling",
+      "name": "Дубовый саженец",
+      "aliases": [
+        "oak_sapling",
+        "дубовый саженец"
+      ],
+      "category": "растение",
+      "icon": "https://minecraft.wiki/images/Invicon_Oak_Sapling.png",
+      "facts": [
+        "Английское название: Oak Sapling",
+        "Категория: «растение»",
+        "Древесина: дуб (oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "oak_leaves",
+      "name": "Дубовые листья",
+      "aliases": [
+        "oak_leaves",
+        "дубовые листья"
+      ],
+      "category": "растение",
+      "icon": "https://minecraft.wiki/images/Invicon_Oak_Leaves.png",
+      "facts": [
+        "Английское название: Oak Leaves",
+        "Категория: «растение»",
+        "Древесина: дуб (oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "spruce_planks",
+      "name": "Еловые доски",
+      "aliases": [
+        "spruce_planks",
+        "еловые доски"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Spruce_Planks.png",
+      "facts": [
+        "Английское название: Spruce Planks",
+        "Категория: «древесный»",
+        "Древесина: ель (spruce).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "spruce_log",
+      "name": "Еловое бревно",
+      "aliases": [
+        "spruce_log",
+        "еловое бревно"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Spruce_Log.png",
+      "facts": [
+        "Английское название: Spruce Log",
+        "Категория: «древесный»",
+        "Древесина: ель (spruce).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "stripped_spruce_log",
+      "name": "Обтёсанное еловое бревно",
+      "aliases": [
+        "stripped_spruce_log",
+        "обтёсанное еловое бревно"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Stripped_Spruce_Log.png",
+      "facts": [
+        "Английское название: Stripped Spruce Log",
+        "Категория: «древесный»",
+        "Древесина: ель (spruce).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "spruce_wood",
+      "name": "Еловый блок",
+      "aliases": [
+        "spruce_wood",
+        "еловый блок"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Spruce_Wood.png",
+      "facts": [
+        "Английское название: Spruce Wood",
+        "Категория: «древесный»",
+        "Древесина: ель (spruce).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "stripped_spruce_wood",
+      "name": "Обтёсанный еловый блок",
+      "aliases": [
+        "stripped_spruce_wood",
+        "обтёсанный еловый блок"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Stripped_Spruce_Wood.png",
+      "facts": [
+        "Английское название: Stripped Spruce Wood",
+        "Категория: «древесный»",
+        "Древесина: ель (spruce).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "spruce_slab",
+      "name": "Еловая плита",
+      "aliases": [
+        "spruce_slab",
+        "еловая плита"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Spruce_Slab.png",
+      "facts": [
+        "Английское название: Spruce Slab",
+        "Категория: «древесный»",
+        "Древесина: ель (spruce).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "spruce_stairs",
+      "name": "Еловые ступеньки",
+      "aliases": [
+        "spruce_stairs",
+        "еловые ступеньки"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Spruce_Stairs.png",
+      "facts": [
+        "Английское название: Spruce Stairs",
+        "Категория: «древесный»",
+        "Древесина: ель (spruce).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "spruce_fence",
+      "name": "Еловый забор",
+      "aliases": [
+        "spruce_fence",
+        "еловый забор"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Spruce_Fence.png",
+      "facts": [
+        "Английское название: Spruce Fence",
+        "Категория: «древесный»",
+        "Древесина: ель (spruce).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "spruce_fence_gate",
+      "name": "Еловые ворота",
+      "aliases": [
+        "spruce_fence_gate",
+        "еловые ворота"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Spruce_Fence_Gate.png",
+      "facts": [
+        "Английское название: Spruce Fence Gate",
+        "Категория: «древесный»",
+        "Древесина: ель (spruce).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "spruce_door",
+      "name": "Еловая дверь",
+      "aliases": [
+        "spruce_door",
+        "еловая дверь"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Spruce_Door.png",
+      "facts": [
+        "Английское название: Spruce Door",
+        "Категория: «древесный»",
+        "Древесина: ель (spruce).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "spruce_trapdoor",
+      "name": "Еловый люк",
+      "aliases": [
+        "spruce_trapdoor",
+        "еловый люк"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Spruce_Trapdoor.png",
+      "facts": [
+        "Английское название: Spruce Trapdoor",
+        "Категория: «древесный»",
+        "Древесина: ель (spruce).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "spruce_button",
+      "name": "Еловая кнопка",
+      "aliases": [
+        "spruce_button",
+        "еловая кнопка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Spruce_Button.png",
+      "facts": [
+        "Английское название: Spruce Button",
+        "Категория: «древесный»",
+        "Древесина: ель (spruce).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "spruce_pressure_plate",
+      "name": "Еловая плита давления",
+      "aliases": [
+        "spruce_pressure_plate",
+        "еловая плита давления"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Spruce_Pressure_Plate.png",
+      "facts": [
+        "Английское название: Spruce Pressure Plate",
+        "Категория: «древесный»",
+        "Древесина: ель (spruce).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "spruce_sign",
+      "name": "Еловая табличка",
+      "aliases": [
+        "spruce_sign",
+        "еловая табличка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Spruce_Sign.png",
+      "facts": [
+        "Английское название: Spruce Sign",
+        "Категория: «древесный»",
+        "Древесина: ель (spruce).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "spruce_hanging_sign",
+      "name": "Еловая висячая табличка",
+      "aliases": [
+        "spruce_hanging_sign",
+        "еловая висячая табличка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Spruce_Hanging_Sign.png",
+      "facts": [
+        "Английское название: Spruce Hanging Sign",
+        "Категория: «древесный»",
+        "Древесина: ель (spruce).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "spruce_boat",
+      "name": "Еловая лодка",
+      "aliases": [
+        "spruce_boat",
+        "еловая лодка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Spruce_Boat.png",
+      "facts": [
+        "Английское название: Spruce Boat",
+        "Категория: «древесный»",
+        "Древесина: ель (spruce).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "spruce_sapling",
+      "name": "Еловый саженец",
+      "aliases": [
+        "spruce_sapling",
+        "еловый саженец"
+      ],
+      "category": "растение",
+      "icon": "https://minecraft.wiki/images/Invicon_Spruce_Sapling.png",
+      "facts": [
+        "Английское название: Spruce Sapling",
+        "Категория: «растение»",
+        "Древесина: ель (spruce).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "spruce_leaves",
+      "name": "Еловые листья",
+      "aliases": [
+        "spruce_leaves",
+        "еловые листья"
+      ],
+      "category": "растение",
+      "icon": "https://minecraft.wiki/images/Invicon_Spruce_Leaves.png",
+      "facts": [
+        "Английское название: Spruce Leaves",
+        "Категория: «растение»",
+        "Древесина: ель (spruce).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "birch_planks",
+      "name": "Берёзовые доски",
+      "aliases": [
+        "birch_planks",
+        "берёзовые доски"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Birch_Planks.png",
+      "facts": [
+        "Английское название: Birch Planks",
+        "Категория: «древесный»",
+        "Древесина: берёза (birch).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "birch_log",
+      "name": "Берёзовое бревно",
+      "aliases": [
+        "birch_log",
+        "берёзовое бревно"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Birch_Log.png",
+      "facts": [
+        "Английское название: Birch Log",
+        "Категория: «древесный»",
+        "Древесина: берёза (birch).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "stripped_birch_log",
+      "name": "Обтёсанное берёзовое бревно",
+      "aliases": [
+        "stripped_birch_log",
+        "обтёсанное берёзовое бревно"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Stripped_Birch_Log.png",
+      "facts": [
+        "Английское название: Stripped Birch Log",
+        "Категория: «древесный»",
+        "Древесина: берёза (birch).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "birch_wood",
+      "name": "Берёзовый блок",
+      "aliases": [
+        "birch_wood",
+        "берёзовый блок"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Birch_Wood.png",
+      "facts": [
+        "Английское название: Birch Wood",
+        "Категория: «древесный»",
+        "Древесина: берёза (birch).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "stripped_birch_wood",
+      "name": "Обтёсанный берёзовый блок",
+      "aliases": [
+        "stripped_birch_wood",
+        "обтёсанный берёзовый блок"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Stripped_Birch_Wood.png",
+      "facts": [
+        "Английское название: Stripped Birch Wood",
+        "Категория: «древесный»",
+        "Древесина: берёза (birch).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "birch_slab",
+      "name": "Берёзовая плита",
+      "aliases": [
+        "birch_slab",
+        "берёзовая плита"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Birch_Slab.png",
+      "facts": [
+        "Английское название: Birch Slab",
+        "Категория: «древесный»",
+        "Древесина: берёза (birch).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "birch_stairs",
+      "name": "Берёзовые ступеньки",
+      "aliases": [
+        "birch_stairs",
+        "берёзовые ступеньки"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Birch_Stairs.png",
+      "facts": [
+        "Английское название: Birch Stairs",
+        "Категория: «древесный»",
+        "Древесина: берёза (birch).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "birch_fence",
+      "name": "Берёзовый забор",
+      "aliases": [
+        "birch_fence",
+        "берёзовый забор"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Birch_Fence.png",
+      "facts": [
+        "Английское название: Birch Fence",
+        "Категория: «древесный»",
+        "Древесина: берёза (birch).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "birch_fence_gate",
+      "name": "Берёзовые ворота",
+      "aliases": [
+        "birch_fence_gate",
+        "берёзовые ворота"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Birch_Fence_Gate.png",
+      "facts": [
+        "Английское название: Birch Fence Gate",
+        "Категория: «древесный»",
+        "Древесина: берёза (birch).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "birch_door",
+      "name": "Берёзовая дверь",
+      "aliases": [
+        "birch_door",
+        "берёзовая дверь"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Birch_Door.png",
+      "facts": [
+        "Английское название: Birch Door",
+        "Категория: «древесный»",
+        "Древесина: берёза (birch).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "birch_trapdoor",
+      "name": "Берёзовый люк",
+      "aliases": [
+        "birch_trapdoor",
+        "берёзовый люк"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Birch_Trapdoor.png",
+      "facts": [
+        "Английское название: Birch Trapdoor",
+        "Категория: «древесный»",
+        "Древесина: берёза (birch).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "birch_button",
+      "name": "Берёзовая кнопка",
+      "aliases": [
+        "birch_button",
+        "берёзовая кнопка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Birch_Button.png",
+      "facts": [
+        "Английское название: Birch Button",
+        "Категория: «древесный»",
+        "Древесина: берёза (birch).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "birch_pressure_plate",
+      "name": "Берёзовая плита давления",
+      "aliases": [
+        "birch_pressure_plate",
+        "берёзовая плита давления"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Birch_Pressure_Plate.png",
+      "facts": [
+        "Английское название: Birch Pressure Plate",
+        "Категория: «древесный»",
+        "Древесина: берёза (birch).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "birch_sign",
+      "name": "Берёзовая табличка",
+      "aliases": [
+        "birch_sign",
+        "берёзовая табличка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Birch_Sign.png",
+      "facts": [
+        "Английское название: Birch Sign",
+        "Категория: «древесный»",
+        "Древесина: берёза (birch).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "birch_hanging_sign",
+      "name": "Берёзовая висячая табличка",
+      "aliases": [
+        "birch_hanging_sign",
+        "берёзовая висячая табличка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Birch_Hanging_Sign.png",
+      "facts": [
+        "Английское название: Birch Hanging Sign",
+        "Категория: «древесный»",
+        "Древесина: берёза (birch).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "birch_boat",
+      "name": "Берёзовая лодка",
+      "aliases": [
+        "birch_boat",
+        "берёзовая лодка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Birch_Boat.png",
+      "facts": [
+        "Английское название: Birch Boat",
+        "Категория: «древесный»",
+        "Древесина: берёза (birch).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "birch_sapling",
+      "name": "Берёзовый саженец",
+      "aliases": [
+        "birch_sapling",
+        "берёзовый саженец"
+      ],
+      "category": "растение",
+      "icon": "https://minecraft.wiki/images/Invicon_Birch_Sapling.png",
+      "facts": [
+        "Английское название: Birch Sapling",
+        "Категория: «растение»",
+        "Древесина: берёза (birch).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "birch_leaves",
+      "name": "Берёзовые листья",
+      "aliases": [
+        "birch_leaves",
+        "берёзовые листья"
+      ],
+      "category": "растение",
+      "icon": "https://minecraft.wiki/images/Invicon_Birch_Leaves.png",
+      "facts": [
+        "Английское название: Birch Leaves",
+        "Категория: «растение»",
+        "Древесина: берёза (birch).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "jungle_planks",
+      "name": "Тропические доски",
+      "aliases": [
+        "jungle_planks",
+        "тропические доски"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Jungle_Planks.png",
+      "facts": [
+        "Английское название: Jungle Planks",
+        "Категория: «древесный»",
+        "Древесина: тропическое дерево (jungle).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "jungle_log",
+      "name": "Тропическое бревно",
+      "aliases": [
+        "jungle_log",
+        "тропическое бревно"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Jungle_Log.png",
+      "facts": [
+        "Английское название: Jungle Log",
+        "Категория: «древесный»",
+        "Древесина: тропическое дерево (jungle).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "stripped_jungle_log",
+      "name": "Обтёсанное тропическое бревно",
+      "aliases": [
+        "stripped_jungle_log",
+        "обтёсанное тропическое бревно"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Stripped_Jungle_Log.png",
+      "facts": [
+        "Английское название: Stripped Jungle Log",
+        "Категория: «древесный»",
+        "Древесина: тропическое дерево (jungle).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "jungle_wood",
+      "name": "Тропический блок",
+      "aliases": [
+        "jungle_wood",
+        "тропический блок"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Jungle_Wood.png",
+      "facts": [
+        "Английское название: Jungle Wood",
+        "Категория: «древесный»",
+        "Древесина: тропическое дерево (jungle).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "stripped_jungle_wood",
+      "name": "Обтёсанный тропический блок",
+      "aliases": [
+        "stripped_jungle_wood",
+        "обтёсанный тропический блок"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Stripped_Jungle_Wood.png",
+      "facts": [
+        "Английское название: Stripped Jungle Wood",
+        "Категория: «древесный»",
+        "Древесина: тропическое дерево (jungle).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "jungle_slab",
+      "name": "Тропическая плита",
+      "aliases": [
+        "jungle_slab",
+        "тропическая плита"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Jungle_Slab.png",
+      "facts": [
+        "Английское название: Jungle Slab",
+        "Категория: «древесный»",
+        "Древесина: тропическое дерево (jungle).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "jungle_stairs",
+      "name": "Тропические ступеньки",
+      "aliases": [
+        "jungle_stairs",
+        "тропические ступеньки"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Jungle_Stairs.png",
+      "facts": [
+        "Английское название: Jungle Stairs",
+        "Категория: «древесный»",
+        "Древесина: тропическое дерево (jungle).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "jungle_fence",
+      "name": "Тропический забор",
+      "aliases": [
+        "jungle_fence",
+        "тропический забор"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Jungle_Fence.png",
+      "facts": [
+        "Английское название: Jungle Fence",
+        "Категория: «древесный»",
+        "Древесина: тропическое дерево (jungle).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "jungle_fence_gate",
+      "name": "Тропические ворота",
+      "aliases": [
+        "jungle_fence_gate",
+        "тропические ворота"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Jungle_Fence_Gate.png",
+      "facts": [
+        "Английское название: Jungle Fence Gate",
+        "Категория: «древесный»",
+        "Древесина: тропическое дерево (jungle).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "jungle_door",
+      "name": "Тропическая дверь",
+      "aliases": [
+        "jungle_door",
+        "тропическая дверь"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Jungle_Door.png",
+      "facts": [
+        "Английское название: Jungle Door",
+        "Категория: «древесный»",
+        "Древесина: тропическое дерево (jungle).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "jungle_trapdoor",
+      "name": "Тропический люк",
+      "aliases": [
+        "jungle_trapdoor",
+        "тропический люк"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Jungle_Trapdoor.png",
+      "facts": [
+        "Английское название: Jungle Trapdoor",
+        "Категория: «древесный»",
+        "Древесина: тропическое дерево (jungle).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "jungle_button",
+      "name": "Тропическая кнопка",
+      "aliases": [
+        "jungle_button",
+        "тропическая кнопка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Jungle_Button.png",
+      "facts": [
+        "Английское название: Jungle Button",
+        "Категория: «древесный»",
+        "Древесина: тропическое дерево (jungle).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "jungle_pressure_plate",
+      "name": "Тропическая плита давления",
+      "aliases": [
+        "jungle_pressure_plate",
+        "тропическая плита давления"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Jungle_Pressure_Plate.png",
+      "facts": [
+        "Английское название: Jungle Pressure Plate",
+        "Категория: «древесный»",
+        "Древесина: тропическое дерево (jungle).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "jungle_sign",
+      "name": "Тропическая табличка",
+      "aliases": [
+        "jungle_sign",
+        "тропическая табличка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Jungle_Sign.png",
+      "facts": [
+        "Английское название: Jungle Sign",
+        "Категория: «древесный»",
+        "Древесина: тропическое дерево (jungle).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "jungle_hanging_sign",
+      "name": "Тропическая висячая табличка",
+      "aliases": [
+        "jungle_hanging_sign",
+        "тропическая висячая табличка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Jungle_Hanging_Sign.png",
+      "facts": [
+        "Английское название: Jungle Hanging Sign",
+        "Категория: «древесный»",
+        "Древесина: тропическое дерево (jungle).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "jungle_boat",
+      "name": "Тропическая лодка",
+      "aliases": [
+        "jungle_boat",
+        "тропическая лодка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Jungle_Boat.png",
+      "facts": [
+        "Английское название: Jungle Boat",
+        "Категория: «древесный»",
+        "Древесина: тропическое дерево (jungle).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "jungle_sapling",
+      "name": "Тропический саженец",
+      "aliases": [
+        "jungle_sapling",
+        "тропический саженец"
+      ],
+      "category": "растение",
+      "icon": "https://minecraft.wiki/images/Invicon_Jungle_Sapling.png",
+      "facts": [
+        "Английское название: Jungle Sapling",
+        "Категория: «растение»",
+        "Древесина: тропическое дерево (jungle).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "jungle_leaves",
+      "name": "Тропические листья",
+      "aliases": [
+        "jungle_leaves",
+        "тропические листья"
+      ],
+      "category": "растение",
+      "icon": "https://minecraft.wiki/images/Invicon_Jungle_Leaves.png",
+      "facts": [
+        "Английское название: Jungle Leaves",
+        "Категория: «растение»",
+        "Древесина: тропическое дерево (jungle).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "acacia_planks",
+      "name": "Акациевые доски",
+      "aliases": [
+        "acacia_planks",
+        "акациевые доски"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Acacia_Planks.png",
+      "facts": [
+        "Английское название: Acacia Planks",
+        "Категория: «древесный»",
+        "Древесина: акация (acacia).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "acacia_log",
+      "name": "Акациевое бревно",
+      "aliases": [
+        "acacia_log",
+        "акациевое бревно"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Acacia_Log.png",
+      "facts": [
+        "Английское название: Acacia Log",
+        "Категория: «древесный»",
+        "Древесина: акация (acacia).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "stripped_acacia_log",
+      "name": "Обтёсанное акациевое бревно",
+      "aliases": [
+        "stripped_acacia_log",
+        "обтёсанное акациевое бревно"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Stripped_Acacia_Log.png",
+      "facts": [
+        "Английское название: Stripped Acacia Log",
+        "Категория: «древесный»",
+        "Древесина: акация (acacia).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "acacia_wood",
+      "name": "Акациевый блок",
+      "aliases": [
+        "acacia_wood",
+        "акациевый блок"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Acacia_Wood.png",
+      "facts": [
+        "Английское название: Acacia Wood",
+        "Категория: «древесный»",
+        "Древесина: акация (acacia).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "stripped_acacia_wood",
+      "name": "Обтёсанный акациевый блок",
+      "aliases": [
+        "stripped_acacia_wood",
+        "обтёсанный акациевый блок"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Stripped_Acacia_Wood.png",
+      "facts": [
+        "Английское название: Stripped Acacia Wood",
+        "Категория: «древесный»",
+        "Древесина: акация (acacia).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "acacia_slab",
+      "name": "Акациевая плита",
+      "aliases": [
+        "acacia_slab",
+        "акациевая плита"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Acacia_Slab.png",
+      "facts": [
+        "Английское название: Acacia Slab",
+        "Категория: «древесный»",
+        "Древесина: акация (acacia).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "acacia_stairs",
+      "name": "Акациевые ступеньки",
+      "aliases": [
+        "acacia_stairs",
+        "акациевые ступеньки"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Acacia_Stairs.png",
+      "facts": [
+        "Английское название: Acacia Stairs",
+        "Категория: «древесный»",
+        "Древесина: акация (acacia).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "acacia_fence",
+      "name": "Акациевый забор",
+      "aliases": [
+        "acacia_fence",
+        "акациевый забор"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Acacia_Fence.png",
+      "facts": [
+        "Английское название: Acacia Fence",
+        "Категория: «древесный»",
+        "Древесина: акация (acacia).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "acacia_fence_gate",
+      "name": "Акациевые ворота",
+      "aliases": [
+        "acacia_fence_gate",
+        "акациевые ворота"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Acacia_Fence_Gate.png",
+      "facts": [
+        "Английское название: Acacia Fence Gate",
+        "Категория: «древесный»",
+        "Древесина: акация (acacia).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "acacia_door",
+      "name": "Акациевая дверь",
+      "aliases": [
+        "acacia_door",
+        "акациевая дверь"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Acacia_Door.png",
+      "facts": [
+        "Английское название: Acacia Door",
+        "Категория: «древесный»",
+        "Древесина: акация (acacia).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "acacia_trapdoor",
+      "name": "Акациевый люк",
+      "aliases": [
+        "acacia_trapdoor",
+        "акациевый люк"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Acacia_Trapdoor.png",
+      "facts": [
+        "Английское название: Acacia Trapdoor",
+        "Категория: «древесный»",
+        "Древесина: акация (acacia).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "acacia_button",
+      "name": "Акациевая кнопка",
+      "aliases": [
+        "acacia_button",
+        "акациевая кнопка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Acacia_Button.png",
+      "facts": [
+        "Английское название: Acacia Button",
+        "Категория: «древесный»",
+        "Древесина: акация (acacia).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "acacia_pressure_plate",
+      "name": "Акациевая плита давления",
+      "aliases": [
+        "acacia_pressure_plate",
+        "акациевая плита давления"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Acacia_Pressure_Plate.png",
+      "facts": [
+        "Английское название: Acacia Pressure Plate",
+        "Категория: «древесный»",
+        "Древесина: акация (acacia).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "acacia_sign",
+      "name": "Акациевая табличка",
+      "aliases": [
+        "acacia_sign",
+        "акациевая табличка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Acacia_Sign.png",
+      "facts": [
+        "Английское название: Acacia Sign",
+        "Категория: «древесный»",
+        "Древесина: акация (acacia).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "acacia_hanging_sign",
+      "name": "Акациевая висячая табличка",
+      "aliases": [
+        "acacia_hanging_sign",
+        "акациевая висячая табличка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Acacia_Hanging_Sign.png",
+      "facts": [
+        "Английское название: Acacia Hanging Sign",
+        "Категория: «древесный»",
+        "Древесина: акация (acacia).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "acacia_boat",
+      "name": "Акациевая лодка",
+      "aliases": [
+        "acacia_boat",
+        "акациевая лодка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Acacia_Boat.png",
+      "facts": [
+        "Английское название: Acacia Boat",
+        "Категория: «древесный»",
+        "Древесина: акация (acacia).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "acacia_sapling",
+      "name": "Акациевый саженец",
+      "aliases": [
+        "acacia_sapling",
+        "акациевый саженец"
+      ],
+      "category": "растение",
+      "icon": "https://minecraft.wiki/images/Invicon_Acacia_Sapling.png",
+      "facts": [
+        "Английское название: Acacia Sapling",
+        "Категория: «растение»",
+        "Древесина: акация (acacia).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "acacia_leaves",
+      "name": "Акациевые листья",
+      "aliases": [
+        "acacia_leaves",
+        "акациевые листья"
+      ],
+      "category": "растение",
+      "icon": "https://minecraft.wiki/images/Invicon_Acacia_Leaves.png",
+      "facts": [
+        "Английское название: Acacia Leaves",
+        "Категория: «растение»",
+        "Древесина: акация (acacia).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "dark_oak_planks",
+      "name": "Тёмно-дубовые доски",
+      "aliases": [
+        "dark_oak_planks",
+        "тёмно-дубовые доски"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Dark_Oak_Planks.png",
+      "facts": [
+        "Английское название: Dark Oak Planks",
+        "Категория: «древесный»",
+        "Древесина: тёмный дуб (dark oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "dark_oak_log",
+      "name": "Тёмно-дубовое бревно",
+      "aliases": [
+        "dark_oak_log",
+        "тёмно-дубовое бревно"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Dark_Oak_Log.png",
+      "facts": [
+        "Английское название: Dark Oak Log",
+        "Категория: «древесный»",
+        "Древесина: тёмный дуб (dark oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "stripped_dark_oak_log",
+      "name": "Обтёсанное тёмно-дубовое бревно",
+      "aliases": [
+        "stripped_dark_oak_log",
+        "обтёсанное тёмно-дубовое бревно"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Stripped_Dark_Oak_Log.png",
+      "facts": [
+        "Английское название: Stripped Dark Oak Log",
+        "Категория: «древесный»",
+        "Древесина: тёмный дуб (dark oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "dark_oak_wood",
+      "name": "Тёмно-дубовый блок",
+      "aliases": [
+        "dark_oak_wood",
+        "тёмно-дубовый блок"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Dark_Oak_Wood.png",
+      "facts": [
+        "Английское название: Dark Oak Wood",
+        "Категория: «древесный»",
+        "Древесина: тёмный дуб (dark oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "stripped_dark_oak_wood",
+      "name": "Обтёсанный тёмно-дубовый блок",
+      "aliases": [
+        "stripped_dark_oak_wood",
+        "обтёсанный тёмно-дубовый блок"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Stripped_Dark_Oak_Wood.png",
+      "facts": [
+        "Английское название: Stripped Dark Oak Wood",
+        "Категория: «древесный»",
+        "Древесина: тёмный дуб (dark oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "dark_oak_slab",
+      "name": "Тёмно-дубовая плита",
+      "aliases": [
+        "dark_oak_slab",
+        "тёмно-дубовая плита"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Dark_Oak_Slab.png",
+      "facts": [
+        "Английское название: Dark Oak Slab",
+        "Категория: «древесный»",
+        "Древесина: тёмный дуб (dark oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "dark_oak_stairs",
+      "name": "Тёмно-дубовые ступеньки",
+      "aliases": [
+        "dark_oak_stairs",
+        "тёмно-дубовые ступеньки"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Dark_Oak_Stairs.png",
+      "facts": [
+        "Английское название: Dark Oak Stairs",
+        "Категория: «древесный»",
+        "Древесина: тёмный дуб (dark oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "dark_oak_fence",
+      "name": "Тёмно-дубовый забор",
+      "aliases": [
+        "dark_oak_fence",
+        "тёмно-дубовый забор"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Dark_Oak_Fence.png",
+      "facts": [
+        "Английское название: Dark Oak Fence",
+        "Категория: «древесный»",
+        "Древесина: тёмный дуб (dark oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "dark_oak_fence_gate",
+      "name": "Тёмно-дубовые ворота",
+      "aliases": [
+        "dark_oak_fence_gate",
+        "тёмно-дубовые ворота"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Dark_Oak_Fence_Gate.png",
+      "facts": [
+        "Английское название: Dark Oak Fence Gate",
+        "Категория: «древесный»",
+        "Древесина: тёмный дуб (dark oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "dark_oak_door",
+      "name": "Тёмно-дубовая дверь",
+      "aliases": [
+        "dark_oak_door",
+        "тёмно-дубовая дверь"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Dark_Oak_Door.png",
+      "facts": [
+        "Английское название: Dark Oak Door",
+        "Категория: «древесный»",
+        "Древесина: тёмный дуб (dark oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "dark_oak_trapdoor",
+      "name": "Тёмно-дубовый люк",
+      "aliases": [
+        "dark_oak_trapdoor",
+        "тёмно-дубовый люк"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Dark_Oak_Trapdoor.png",
+      "facts": [
+        "Английское название: Dark Oak Trapdoor",
+        "Категория: «древесный»",
+        "Древесина: тёмный дуб (dark oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "dark_oak_button",
+      "name": "Тёмно-дубовая кнопка",
+      "aliases": [
+        "dark_oak_button",
+        "тёмно-дубовая кнопка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Dark_Oak_Button.png",
+      "facts": [
+        "Английское название: Dark Oak Button",
+        "Категория: «древесный»",
+        "Древесина: тёмный дуб (dark oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "dark_oak_pressure_plate",
+      "name": "Тёмно-дубовая плита давления",
+      "aliases": [
+        "dark_oak_pressure_plate",
+        "тёмно-дубовая плита давления"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Dark_Oak_Pressure_Plate.png",
+      "facts": [
+        "Английское название: Dark Oak Pressure Plate",
+        "Категория: «древесный»",
+        "Древесина: тёмный дуб (dark oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "dark_oak_sign",
+      "name": "Тёмно-дубовая табличка",
+      "aliases": [
+        "dark_oak_sign",
+        "тёмно-дубовая табличка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Dark_Oak_Sign.png",
+      "facts": [
+        "Английское название: Dark Oak Sign",
+        "Категория: «древесный»",
+        "Древесина: тёмный дуб (dark oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "dark_oak_hanging_sign",
+      "name": "Тёмно-дубовая висячая табличка",
+      "aliases": [
+        "dark_oak_hanging_sign",
+        "тёмно-дубовая висячая табличка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Dark_Oak_Hanging_Sign.png",
+      "facts": [
+        "Английское название: Dark Oak Hanging Sign",
+        "Категория: «древесный»",
+        "Древесина: тёмный дуб (dark oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "dark_oak_boat",
+      "name": "Тёмно-дубовая лодка",
+      "aliases": [
+        "dark_oak_boat",
+        "тёмно-дубовая лодка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Dark_Oak_Boat.png",
+      "facts": [
+        "Английское название: Dark Oak Boat",
+        "Категория: «древесный»",
+        "Древесина: тёмный дуб (dark oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "dark_oak_sapling",
+      "name": "Тёмно-дубовый саженец",
+      "aliases": [
+        "dark_oak_sapling",
+        "тёмно-дубовый саженец"
+      ],
+      "category": "растение",
+      "icon": "https://minecraft.wiki/images/Invicon_Dark_Oak_Sapling.png",
+      "facts": [
+        "Английское название: Dark Oak Sapling",
+        "Категория: «растение»",
+        "Древесина: тёмный дуб (dark oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "dark_oak_leaves",
+      "name": "Тёмно-дубовые листья",
+      "aliases": [
+        "dark_oak_leaves",
+        "тёмно-дубовые листья"
+      ],
+      "category": "растение",
+      "icon": "https://minecraft.wiki/images/Invicon_Dark_Oak_Leaves.png",
+      "facts": [
+        "Английское название: Dark Oak Leaves",
+        "Категория: «растение»",
+        "Древесина: тёмный дуб (dark oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "mangrove_planks",
+      "name": "Мангровые доски",
+      "aliases": [
+        "mangrove_planks",
+        "мангровые доски"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Mangrove_Planks.png",
+      "facts": [
+        "Английское название: Mangrove Planks",
+        "Категория: «древесный»",
+        "Древесина: мангровое дерево (mangrove).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "mangrove_log",
+      "name": "Мангровое бревно",
+      "aliases": [
+        "mangrove_log",
+        "мангровое бревно"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Mangrove_Log.png",
+      "facts": [
+        "Английское название: Mangrove Log",
+        "Категория: «древесный»",
+        "Древесина: мангровое дерево (mangrove).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "stripped_mangrove_log",
+      "name": "Обтёсанное мангровое бревно",
+      "aliases": [
+        "stripped_mangrove_log",
+        "обтёсанное мангровое бревно"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Stripped_Mangrove_Log.png",
+      "facts": [
+        "Английское название: Stripped Mangrove Log",
+        "Категория: «древесный»",
+        "Древесина: мангровое дерево (mangrove).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "mangrove_wood",
+      "name": "Мангровый блок",
+      "aliases": [
+        "mangrove_wood",
+        "мангровый блок"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Mangrove_Wood.png",
+      "facts": [
+        "Английское название: Mangrove Wood",
+        "Категория: «древесный»",
+        "Древесина: мангровое дерево (mangrove).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "stripped_mangrove_wood",
+      "name": "Обтёсанный мангровый блок",
+      "aliases": [
+        "stripped_mangrove_wood",
+        "обтёсанный мангровый блок"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Stripped_Mangrove_Wood.png",
+      "facts": [
+        "Английское название: Stripped Mangrove Wood",
+        "Категория: «древесный»",
+        "Древесина: мангровое дерево (mangrove).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "mangrove_slab",
+      "name": "Мангровая плита",
+      "aliases": [
+        "mangrove_slab",
+        "мангровая плита"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Mangrove_Slab.png",
+      "facts": [
+        "Английское название: Mangrove Slab",
+        "Категория: «древесный»",
+        "Древесина: мангровое дерево (mangrove).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "mangrove_stairs",
+      "name": "Мангровые ступеньки",
+      "aliases": [
+        "mangrove_stairs",
+        "мангровые ступеньки"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Mangrove_Stairs.png",
+      "facts": [
+        "Английское название: Mangrove Stairs",
+        "Категория: «древесный»",
+        "Древесина: мангровое дерево (mangrove).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "mangrove_fence",
+      "name": "Мангровый забор",
+      "aliases": [
+        "mangrove_fence",
+        "мангровый забор"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Mangrove_Fence.png",
+      "facts": [
+        "Английское название: Mangrove Fence",
+        "Категория: «древесный»",
+        "Древесина: мангровое дерево (mangrove).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "mangrove_fence_gate",
+      "name": "Мангровые ворота",
+      "aliases": [
+        "mangrove_fence_gate",
+        "мангровые ворота"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Mangrove_Fence_Gate.png",
+      "facts": [
+        "Английское название: Mangrove Fence Gate",
+        "Категория: «древесный»",
+        "Древесина: мангровое дерево (mangrove).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "mangrove_door",
+      "name": "Мангровая дверь",
+      "aliases": [
+        "mangrove_door",
+        "мангровая дверь"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Mangrove_Door.png",
+      "facts": [
+        "Английское название: Mangrove Door",
+        "Категория: «древесный»",
+        "Древесина: мангровое дерево (mangrove).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "mangrove_trapdoor",
+      "name": "Мангровый люк",
+      "aliases": [
+        "mangrove_trapdoor",
+        "мангровый люк"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Mangrove_Trapdoor.png",
+      "facts": [
+        "Английское название: Mangrove Trapdoor",
+        "Категория: «древесный»",
+        "Древесина: мангровое дерево (mangrove).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "mangrove_button",
+      "name": "Мангровая кнопка",
+      "aliases": [
+        "mangrove_button",
+        "мангровая кнопка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Mangrove_Button.png",
+      "facts": [
+        "Английское название: Mangrove Button",
+        "Категория: «древесный»",
+        "Древесина: мангровое дерево (mangrove).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "mangrove_pressure_plate",
+      "name": "Мангровая плита давления",
+      "aliases": [
+        "mangrove_pressure_plate",
+        "мангровая плита давления"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Mangrove_Pressure_Plate.png",
+      "facts": [
+        "Английское название: Mangrove Pressure Plate",
+        "Категория: «древесный»",
+        "Древесина: мангровое дерево (mangrove).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "mangrove_sign",
+      "name": "Мангровая табличка",
+      "aliases": [
+        "mangrove_sign",
+        "мангровая табличка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Mangrove_Sign.png",
+      "facts": [
+        "Английское название: Mangrove Sign",
+        "Категория: «древесный»",
+        "Древесина: мангровое дерево (mangrove).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "mangrove_hanging_sign",
+      "name": "Мангровая висячая табличка",
+      "aliases": [
+        "mangrove_hanging_sign",
+        "мангровая висячая табличка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Mangrove_Hanging_Sign.png",
+      "facts": [
+        "Английское название: Mangrove Hanging Sign",
+        "Категория: «древесный»",
+        "Древесина: мангровое дерево (mangrove).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "mangrove_boat",
+      "name": "Мангровая лодка",
+      "aliases": [
+        "mangrove_boat",
+        "мангровая лодка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Mangrove_Boat.png",
+      "facts": [
+        "Английское название: Mangrove Boat",
+        "Категория: «древесный»",
+        "Древесина: мангровое дерево (mangrove).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "mangrove_sapling",
+      "name": "Мангровый саженец",
+      "aliases": [
+        "mangrove_sapling",
+        "мангровый саженец"
+      ],
+      "category": "растение",
+      "icon": "https://minecraft.wiki/images/Invicon_Mangrove_Propagule.png",
+      "facts": [
+        "Английское название: Mangrove Sapling",
+        "Категория: «растение»",
+        "Древесина: мангровое дерево (mangrove).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "mangrove_leaves",
+      "name": "Мангровые листья",
+      "aliases": [
+        "mangrove_leaves",
+        "мангровые листья"
+      ],
+      "category": "растение",
+      "icon": "https://minecraft.wiki/images/Invicon_Mangrove_Leaves.png",
+      "facts": [
+        "Английское название: Mangrove Leaves",
+        "Категория: «растение»",
+        "Древесина: мангровое дерево (mangrove).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "cherry_planks",
+      "name": "Вишнёвые доски",
+      "aliases": [
+        "cherry_planks",
+        "вишнёвые доски"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Cherry_Planks.png",
+      "facts": [
+        "Английское название: Cherry Planks",
+        "Категория: «древесный»",
+        "Древесина: вишня (cherry).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "cherry_log",
+      "name": "Вишнёвое бревно",
+      "aliases": [
+        "cherry_log",
+        "вишнёвое бревно"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Cherry_Log.png",
+      "facts": [
+        "Английское название: Cherry Log",
+        "Категория: «древесный»",
+        "Древесина: вишня (cherry).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "stripped_cherry_log",
+      "name": "Обтёсанное вишнёвое бревно",
+      "aliases": [
+        "stripped_cherry_log",
+        "обтёсанное вишнёвое бревно"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Stripped_Cherry_Log.png",
+      "facts": [
+        "Английское название: Stripped Cherry Log",
+        "Категория: «древесный»",
+        "Древесина: вишня (cherry).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "cherry_wood",
+      "name": "Вишнёвый блок",
+      "aliases": [
+        "cherry_wood",
+        "вишнёвый блок"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Cherry_Wood.png",
+      "facts": [
+        "Английское название: Cherry Wood",
+        "Категория: «древесный»",
+        "Древесина: вишня (cherry).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "stripped_cherry_wood",
+      "name": "Обтёсанный вишнёвый блок",
+      "aliases": [
+        "stripped_cherry_wood",
+        "обтёсанный вишнёвый блок"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Stripped_Cherry_Wood.png",
+      "facts": [
+        "Английское название: Stripped Cherry Wood",
+        "Категория: «древесный»",
+        "Древесина: вишня (cherry).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "cherry_slab",
+      "name": "Вишнёвая плита",
+      "aliases": [
+        "cherry_slab",
+        "вишнёвая плита"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Cherry_Slab.png",
+      "facts": [
+        "Английское название: Cherry Slab",
+        "Категория: «древесный»",
+        "Древесина: вишня (cherry).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "cherry_stairs",
+      "name": "Вишнёвые ступеньки",
+      "aliases": [
+        "cherry_stairs",
+        "вишнёвые ступеньки"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Cherry_Stairs.png",
+      "facts": [
+        "Английское название: Cherry Stairs",
+        "Категория: «древесный»",
+        "Древесина: вишня (cherry).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "cherry_fence",
+      "name": "Вишнёвый забор",
+      "aliases": [
+        "cherry_fence",
+        "вишнёвый забор"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Cherry_Fence.png",
+      "facts": [
+        "Английское название: Cherry Fence",
+        "Категория: «древесный»",
+        "Древесина: вишня (cherry).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "cherry_fence_gate",
+      "name": "Вишнёвые ворота",
+      "aliases": [
+        "cherry_fence_gate",
+        "вишнёвые ворота"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Cherry_Fence_Gate.png",
+      "facts": [
+        "Английское название: Cherry Fence Gate",
+        "Категория: «древесный»",
+        "Древесина: вишня (cherry).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "cherry_door",
+      "name": "Вишнёвая дверь",
+      "aliases": [
+        "cherry_door",
+        "вишнёвая дверь"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Cherry_Door.png",
+      "facts": [
+        "Английское название: Cherry Door",
+        "Категория: «древесный»",
+        "Древесина: вишня (cherry).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "cherry_trapdoor",
+      "name": "Вишнёвый люк",
+      "aliases": [
+        "cherry_trapdoor",
+        "вишнёвый люк"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Cherry_Trapdoor.png",
+      "facts": [
+        "Английское название: Cherry Trapdoor",
+        "Категория: «древесный»",
+        "Древесина: вишня (cherry).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "cherry_button",
+      "name": "Вишнёвая кнопка",
+      "aliases": [
+        "cherry_button",
+        "вишнёвая кнопка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Cherry_Button.png",
+      "facts": [
+        "Английское название: Cherry Button",
+        "Категория: «древесный»",
+        "Древесина: вишня (cherry).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "cherry_pressure_plate",
+      "name": "Вишнёвая плита давления",
+      "aliases": [
+        "cherry_pressure_plate",
+        "вишнёвая плита давления"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Cherry_Pressure_Plate.png",
+      "facts": [
+        "Английское название: Cherry Pressure Plate",
+        "Категория: «древесный»",
+        "Древесина: вишня (cherry).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "cherry_sign",
+      "name": "Вишнёвая табличка",
+      "aliases": [
+        "cherry_sign",
+        "вишнёвая табличка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Cherry_Sign.png",
+      "facts": [
+        "Английское название: Cherry Sign",
+        "Категория: «древесный»",
+        "Древесина: вишня (cherry).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "cherry_hanging_sign",
+      "name": "Вишнёвая висячая табличка",
+      "aliases": [
+        "cherry_hanging_sign",
+        "вишнёвая висячая табличка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Cherry_Hanging_Sign.png",
+      "facts": [
+        "Английское название: Cherry Hanging Sign",
+        "Категория: «древесный»",
+        "Древесина: вишня (cherry).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "cherry_boat",
+      "name": "Вишнёвая лодка",
+      "aliases": [
+        "cherry_boat",
+        "вишнёвая лодка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Cherry_Boat.png",
+      "facts": [
+        "Английское название: Cherry Boat",
+        "Категория: «древесный»",
+        "Древесина: вишня (cherry).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "cherry_sapling",
+      "name": "Вишнёвый саженец",
+      "aliases": [
+        "cherry_sapling",
+        "вишнёвый саженец"
+      ],
+      "category": "растение",
+      "icon": "https://minecraft.wiki/images/Invicon_Cherry_Sapling.png",
+      "facts": [
+        "Английское название: Cherry Sapling",
+        "Категория: «растение»",
+        "Древесина: вишня (cherry).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "cherry_leaves",
+      "name": "Вишнёвые листья",
+      "aliases": [
+        "cherry_leaves",
+        "вишнёвые листья"
+      ],
+      "category": "растение",
+      "icon": "https://minecraft.wiki/images/Invicon_Cherry_Leaves.png",
+      "facts": [
+        "Английское название: Cherry Leaves",
+        "Категория: «растение»",
+        "Древесина: вишня (cherry).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "pale_oak_planks",
+      "name": "Бледно-дубовые доски",
+      "aliases": [
+        "pale_oak_planks",
+        "бледно-дубовые доски"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Pale_Oak_Planks.png",
+      "facts": [
+        "Английское название: Pale Oak Planks",
+        "Категория: «древесный»",
+        "Древесина: бледный дуб (pale oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "pale_oak_log",
+      "name": "Бледно-дубовое бревно",
+      "aliases": [
+        "pale_oak_log",
+        "бледно-дубовое бревно"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Pale_Oak_Log.png",
+      "facts": [
+        "Английское название: Pale Oak Log",
+        "Категория: «древесный»",
+        "Древесина: бледный дуб (pale oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "stripped_pale_oak_log",
+      "name": "Обтёсанное бледно-дубовое бревно",
+      "aliases": [
+        "stripped_pale_oak_log",
+        "обтёсанное бледно-дубовое бревно"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Stripped_Pale_Oak_Log.png",
+      "facts": [
+        "Английское название: Stripped Pale Oak Log",
+        "Категория: «древесный»",
+        "Древесина: бледный дуб (pale oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "pale_oak_wood",
+      "name": "Бледно-дубовый блок",
+      "aliases": [
+        "pale_oak_wood",
+        "бледно-дубовый блок"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Pale_Oak_Wood.png",
+      "facts": [
+        "Английское название: Pale Oak Wood",
+        "Категория: «древесный»",
+        "Древесина: бледный дуб (pale oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "stripped_pale_oak_wood",
+      "name": "Обтёсанный бледно-дубовый блок",
+      "aliases": [
+        "stripped_pale_oak_wood",
+        "обтёсанный бледно-дубовый блок"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Stripped_Pale_Oak_Wood.png",
+      "facts": [
+        "Английское название: Stripped Pale Oak Wood",
+        "Категория: «древесный»",
+        "Древесина: бледный дуб (pale oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "pale_oak_slab",
+      "name": "Бледно-дубовая плита",
+      "aliases": [
+        "pale_oak_slab",
+        "бледно-дубовая плита"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Pale_Oak_Slab.png",
+      "facts": [
+        "Английское название: Pale Oak Slab",
+        "Категория: «древесный»",
+        "Древесина: бледный дуб (pale oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "pale_oak_stairs",
+      "name": "Бледно-дубовые ступеньки",
+      "aliases": [
+        "pale_oak_stairs",
+        "бледно-дубовые ступеньки"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Pale_Oak_Stairs.png",
+      "facts": [
+        "Английское название: Pale Oak Stairs",
+        "Категория: «древесный»",
+        "Древесина: бледный дуб (pale oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "pale_oak_fence",
+      "name": "Бледно-дубовый забор",
+      "aliases": [
+        "pale_oak_fence",
+        "бледно-дубовый забор"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Pale_Oak_Fence.png",
+      "facts": [
+        "Английское название: Pale Oak Fence",
+        "Категория: «древесный»",
+        "Древесина: бледный дуб (pale oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "pale_oak_fence_gate",
+      "name": "Бледно-дубовые ворота",
+      "aliases": [
+        "pale_oak_fence_gate",
+        "бледно-дубовые ворота"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Pale_Oak_Fence_Gate.png",
+      "facts": [
+        "Английское название: Pale Oak Fence Gate",
+        "Категория: «древесный»",
+        "Древесина: бледный дуб (pale oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "pale_oak_door",
+      "name": "Бледно-дубовая дверь",
+      "aliases": [
+        "pale_oak_door",
+        "бледно-дубовая дверь"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Pale_Oak_Door.png",
+      "facts": [
+        "Английское название: Pale Oak Door",
+        "Категория: «древесный»",
+        "Древесина: бледный дуб (pale oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "pale_oak_trapdoor",
+      "name": "Бледно-дубовый люк",
+      "aliases": [
+        "pale_oak_trapdoor",
+        "бледно-дубовый люк"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Pale_Oak_Trapdoor.png",
+      "facts": [
+        "Английское название: Pale Oak Trapdoor",
+        "Категория: «древесный»",
+        "Древесина: бледный дуб (pale oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "pale_oak_button",
+      "name": "Бледно-дубовая кнопка",
+      "aliases": [
+        "pale_oak_button",
+        "бледно-дубовая кнопка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Pale_Oak_Button.png",
+      "facts": [
+        "Английское название: Pale Oak Button",
+        "Категория: «древесный»",
+        "Древесина: бледный дуб (pale oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "pale_oak_pressure_plate",
+      "name": "Бледно-дубовая плита давления",
+      "aliases": [
+        "pale_oak_pressure_plate",
+        "бледно-дубовая плита давления"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Pale_Oak_Pressure_Plate.png",
+      "facts": [
+        "Английское название: Pale Oak Pressure Plate",
+        "Категория: «древесный»",
+        "Древесина: бледный дуб (pale oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "pale_oak_sign",
+      "name": "Бледно-дубовая табличка",
+      "aliases": [
+        "pale_oak_sign",
+        "бледно-дубовая табличка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Pale_Oak_Sign.png",
+      "facts": [
+        "Английское название: Pale Oak Sign",
+        "Категория: «древесный»",
+        "Древесина: бледный дуб (pale oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "pale_oak_hanging_sign",
+      "name": "Бледно-дубовая висячая табличка",
+      "aliases": [
+        "pale_oak_hanging_sign",
+        "бледно-дубовая висячая табличка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Pale_Oak_Hanging_Sign.png",
+      "facts": [
+        "Английское название: Pale Oak Hanging Sign",
+        "Категория: «древесный»",
+        "Древесина: бледный дуб (pale oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "pale_oak_boat",
+      "name": "Бледно-дубовая лодка",
+      "aliases": [
+        "pale_oak_boat",
+        "бледно-дубовая лодка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Pale_Oak_Boat.png",
+      "facts": [
+        "Английское название: Pale Oak Boat",
+        "Категория: «древесный»",
+        "Древесина: бледный дуб (pale oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "pale_oak_sapling",
+      "name": "Бледно-дубовый саженец",
+      "aliases": [
+        "pale_oak_sapling",
+        "бледно-дубовый саженец"
+      ],
+      "category": "растение",
+      "icon": "https://minecraft.wiki/images/Invicon_Pale_Oak_Sapling.png",
+      "facts": [
+        "Английское название: Pale Oak Sapling",
+        "Категория: «растение»",
+        "Древесина: бледный дуб (pale oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "pale_oak_leaves",
+      "name": "Бледно-дубовые листья",
+      "aliases": [
+        "pale_oak_leaves",
+        "бледно-дубовые листья"
+      ],
+      "category": "растение",
+      "icon": "https://minecraft.wiki/images/Invicon_Pale_Oak_Leaves.png",
+      "facts": [
+        "Английское название: Pale Oak Leaves",
+        "Категория: «растение»",
+        "Древесина: бледный дуб (pale oak).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "crimson_planks",
+      "name": "Багровые доски",
+      "aliases": [
+        "crimson_planks",
+        "багровые доски"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Crimson_Planks.png",
+      "facts": [
+        "Английское название: Crimson Planks",
+        "Категория: «древесный»",
+        "Древесина: багровый гриб (crimson).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "crimson_stem",
+      "name": "Багровый стебель",
+      "aliases": [
+        "crimson_stem",
+        "багровый стебель"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Crimson_Stem.gif",
+      "facts": [
+        "Английское название: Crimson Stem",
+        "Категория: «древесный»",
+        "Древесина: багровый гриб (crimson).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "stripped_crimson_stem",
+      "name": "Обтёсанный багровый стебель",
+      "aliases": [
+        "stripped_crimson_stem",
+        "обтёсанный багровый стебель"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Stripped_Crimson_Stem.png",
+      "facts": [
+        "Английское название: Stripped Crimson Stem",
+        "Категория: «древесный»",
+        "Древесина: багровый гриб (crimson).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "crimson_hyphae",
+      "name": "Багровые гифы",
+      "aliases": [
+        "crimson_hyphae",
+        "багровые гифы"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Crimson_Hyphae.gif",
+      "facts": [
+        "Английское название: Crimson Hyphae",
+        "Категория: «древесный»",
+        "Древесина: багровый гриб (crimson).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "stripped_crimson_hyphae",
+      "name": "Обтёсанные багровые гифы",
+      "aliases": [
+        "stripped_crimson_hyphae",
+        "обтёсанные багровые гифы"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Stripped_Crimson_Hyphae.png",
+      "facts": [
+        "Английское название: Stripped Crimson Hyphae",
+        "Категория: «древесный»",
+        "Древесина: багровый гриб (crimson).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "crimson_slab",
+      "name": "Багровая плита",
+      "aliases": [
+        "crimson_slab",
+        "багровая плита"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Crimson_Slab.png",
+      "facts": [
+        "Английское название: Crimson Slab",
+        "Категория: «древесный»",
+        "Древесина: багровый гриб (crimson).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "crimson_stairs",
+      "name": "Багровые ступеньки",
+      "aliases": [
+        "crimson_stairs",
+        "багровые ступеньки"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Crimson_Stairs.png",
+      "facts": [
+        "Английское название: Crimson Stairs",
+        "Категория: «древесный»",
+        "Древесина: багровый гриб (crimson).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "crimson_fence",
+      "name": "Багровый забор",
+      "aliases": [
+        "crimson_fence",
+        "багровый забор"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Crimson_Fence.png",
+      "facts": [
+        "Английское название: Crimson Fence",
+        "Категория: «древесный»",
+        "Древесина: багровый гриб (crimson).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "crimson_fence_gate",
+      "name": "Багровые ворота",
+      "aliases": [
+        "crimson_fence_gate",
+        "багровые ворота"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Crimson_Fence_Gate.png",
+      "facts": [
+        "Английское название: Crimson Fence Gate",
+        "Категория: «древесный»",
+        "Древесина: багровый гриб (crimson).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "crimson_door",
+      "name": "Багровая дверь",
+      "aliases": [
+        "crimson_door",
+        "багровая дверь"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Crimson_Door.png",
+      "facts": [
+        "Английское название: Crimson Door",
+        "Категория: «древесный»",
+        "Древесина: багровый гриб (crimson).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "crimson_trapdoor",
+      "name": "Багровый люк",
+      "aliases": [
+        "crimson_trapdoor",
+        "багровый люк"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Crimson_Trapdoor.png",
+      "facts": [
+        "Английское название: Crimson Trapdoor",
+        "Категория: «древесный»",
+        "Древесина: багровый гриб (crimson).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "crimson_button",
+      "name": "Багровая кнопка",
+      "aliases": [
+        "crimson_button",
+        "багровая кнопка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Crimson_Button.png",
+      "facts": [
+        "Английское название: Crimson Button",
+        "Категория: «древесный»",
+        "Древесина: багровый гриб (crimson).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "crimson_pressure_plate",
+      "name": "Багровая плита давления",
+      "aliases": [
+        "crimson_pressure_plate",
+        "багровая плита давления"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Crimson_Pressure_Plate.png",
+      "facts": [
+        "Английское название: Crimson Pressure Plate",
+        "Категория: «древесный»",
+        "Древесина: багровый гриб (crimson).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "crimson_sign",
+      "name": "Багровая табличка",
+      "aliases": [
+        "crimson_sign",
+        "багровая табличка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Crimson_Sign.png",
+      "facts": [
+        "Английское название: Crimson Sign",
+        "Категория: «древесный»",
+        "Древесина: багровый гриб (crimson).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "crimson_hanging_sign",
+      "name": "Багровая висячая табличка",
+      "aliases": [
+        "crimson_hanging_sign",
+        "багровая висячая табличка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Crimson_Hanging_Sign.png",
+      "facts": [
+        "Английское название: Crimson Hanging Sign",
+        "Категория: «древесный»",
+        "Древесина: багровый гриб (crimson).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "warped_planks",
+      "name": "Искажённые доски",
+      "aliases": [
+        "warped_planks",
+        "искажённые доски"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Warped_Planks.png",
+      "facts": [
+        "Английское название: Warped Planks",
+        "Категория: «древесный»",
+        "Древесина: искажённый гриб (warped).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "warped_stem",
+      "name": "Искажённый стебель",
+      "aliases": [
+        "warped_stem",
+        "искажённый стебель"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Warped_Stem.gif",
+      "facts": [
+        "Английское название: Warped Stem",
+        "Категория: «древесный»",
+        "Древесина: искажённый гриб (warped).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "stripped_warped_stem",
+      "name": "Обтёсанный искажённый стебель",
+      "aliases": [
+        "stripped_warped_stem",
+        "обтёсанный искажённый стебель"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Stripped_Warped_Stem.png",
+      "facts": [
+        "Английское название: Stripped Warped Stem",
+        "Категория: «древесный»",
+        "Древесина: искажённый гриб (warped).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "warped_hyphae",
+      "name": "Искажённые гифы",
+      "aliases": [
+        "warped_hyphae",
+        "искажённые гифы"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Warped_Hyphae.gif",
+      "facts": [
+        "Английское название: Warped Hyphae",
+        "Категория: «древесный»",
+        "Древесина: искажённый гриб (warped).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "stripped_warped_hyphae",
+      "name": "Обтёсанные искажённые гифы",
+      "aliases": [
+        "stripped_warped_hyphae",
+        "обтёсанные искажённые гифы"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Stripped_Warped_Hyphae.png",
+      "facts": [
+        "Английское название: Stripped Warped Hyphae",
+        "Категория: «древесный»",
+        "Древесина: искажённый гриб (warped).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "warped_slab",
+      "name": "Искажённая плита",
+      "aliases": [
+        "warped_slab",
+        "искажённая плита"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Warped_Slab.png",
+      "facts": [
+        "Английское название: Warped Slab",
+        "Категория: «древесный»",
+        "Древесина: искажённый гриб (warped).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "warped_stairs",
+      "name": "Искажённые ступеньки",
+      "aliases": [
+        "warped_stairs",
+        "искажённые ступеньки"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Warped_Stairs.png",
+      "facts": [
+        "Английское название: Warped Stairs",
+        "Категория: «древесный»",
+        "Древесина: искажённый гриб (warped).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "warped_fence",
+      "name": "Искажённый забор",
+      "aliases": [
+        "warped_fence",
+        "искажённый забор"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Warped_Fence.png",
+      "facts": [
+        "Английское название: Warped Fence",
+        "Категория: «древесный»",
+        "Древесина: искажённый гриб (warped).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "warped_fence_gate",
+      "name": "Искажённые ворота",
+      "aliases": [
+        "warped_fence_gate",
+        "искажённые ворота"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Warped_Fence_Gate.png",
+      "facts": [
+        "Английское название: Warped Fence Gate",
+        "Категория: «древесный»",
+        "Древесина: искажённый гриб (warped).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "warped_door",
+      "name": "Искажённая дверь",
+      "aliases": [
+        "warped_door",
+        "искажённая дверь"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Warped_Door.png",
+      "facts": [
+        "Английское название: Warped Door",
+        "Категория: «древесный»",
+        "Древесина: искажённый гриб (warped).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "warped_trapdoor",
+      "name": "Искажённый люк",
+      "aliases": [
+        "warped_trapdoor",
+        "искажённый люк"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Warped_Trapdoor.png",
+      "facts": [
+        "Английское название: Warped Trapdoor",
+        "Категория: «древесный»",
+        "Древесина: искажённый гриб (warped).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "warped_button",
+      "name": "Искажённая кнопка",
+      "aliases": [
+        "warped_button",
+        "искажённая кнопка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Warped_Button.png",
+      "facts": [
+        "Английское название: Warped Button",
+        "Категория: «древесный»",
+        "Древесина: искажённый гриб (warped).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "warped_pressure_plate",
+      "name": "Искажённая плита давления",
+      "aliases": [
+        "warped_pressure_plate",
+        "искажённая плита давления"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Warped_Pressure_Plate.png",
+      "facts": [
+        "Английское название: Warped Pressure Plate",
+        "Категория: «древесный»",
+        "Древесина: искажённый гриб (warped).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "warped_sign",
+      "name": "Искажённая табличка",
+      "aliases": [
+        "warped_sign",
+        "искажённая табличка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Warped_Sign.png",
+      "facts": [
+        "Английское название: Warped Sign",
+        "Категория: «древесный»",
+        "Древесина: искажённый гриб (warped).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "warped_hanging_sign",
+      "name": "Искажённая висячая табличка",
+      "aliases": [
+        "warped_hanging_sign",
+        "искажённая висячая табличка"
+      ],
+      "category": "древесный",
+      "icon": "https://minecraft.wiki/images/Invicon_Warped_Hanging_Sign.png",
+      "facts": [
+        "Английское название: Warped Hanging Sign",
+        "Категория: «древесный»",
+        "Древесина: искажённый гриб (warped).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "white_dye",
+      "name": "Белый краситель",
+      "aliases": [
+        "white_dye",
+        "белый краситель"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_White_Dye.png",
+      "facts": [
+        "Английское название: White Dye",
+        "Категория: «материал»",
+        "Цвет: white (белый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "white_wool",
+      "name": "Белая шерсть",
+      "aliases": [
+        "white_wool",
+        "белая шерсть"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_White_Wool.png",
+      "facts": [
+        "Английское название: White Wool",
+        "Категория: «материал»",
+        "Цвет: white (белый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "white_carpet",
+      "name": "Белый ковёр",
+      "aliases": [
+        "white_carpet",
+        "белый ковёр"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_White_Carpet.png",
+      "facts": [
+        "Английское название: White Carpet",
+        "Категория: «декор»",
+        "Цвет: white (белый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "white_bed",
+      "name": "Белая кровать",
+      "aliases": [
+        "white_bed",
+        "белая кровать"
+      ],
+      "category": "мебель",
+      "icon": "https://minecraft.wiki/images/Invicon_White_Bed.png",
+      "facts": [
+        "Английское название: White Bed",
+        "Категория: «мебель»",
+        "Цвет: white (белый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "white_stained_glass",
+      "name": "Белое стекло",
+      "aliases": [
+        "white_stained_glass",
+        "белое стекло"
+      ],
+      "category": "стекло",
+      "icon": "https://minecraft.wiki/images/Invicon_White_Stained_Glass.png",
+      "facts": [
+        "Английское название: White Stained Glass",
+        "Категория: «стекло»",
+        "Цвет: white (белый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "white_concrete",
+      "name": "Белый бетон",
+      "aliases": [
+        "white_concrete",
+        "белый бетон"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_White_Concrete.png",
+      "facts": [
+        "Английское название: White Concrete",
+        "Категория: «строительный»",
+        "Цвет: white (белый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "white_concrete_powder",
+      "name": "Белый порошок бетона",
+      "aliases": [
+        "white_concrete_powder",
+        "белый порошок бетона"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_White_Concrete_Powder.png",
+      "facts": [
+        "Английское название: White Concrete Powder",
+        "Категория: «строительный»",
+        "Цвет: white (белый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "white_terracotta",
+      "name": "Белая терракота",
+      "aliases": [
+        "white_terracotta",
+        "белая терракота"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_White_Terracotta.png",
+      "facts": [
+        "Английское название: White Terracotta",
+        "Категория: «строительный»",
+        "Цвет: white (белый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "white_glazed_terracotta",
+      "name": "Белая глазурованная терракота",
+      "aliases": [
+        "white_glazed_terracotta",
+        "белая глазурованная терракота"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_White_Glazed_Terracotta.png",
+      "facts": [
+        "Английское название: White Glazed Terracotta",
+        "Категория: «декор»",
+        "Цвет: white (белый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "white_shulker_box",
+      "name": "Белый шалкер-бокс",
+      "aliases": [
+        "white_shulker_box",
+        "белый шалкер-бокс"
+      ],
+      "category": "хранение",
+      "icon": "https://minecraft.wiki/images/Invicon_White_Shulker_Box.png",
+      "facts": [
+        "Английское название: White Shulker Box",
+        "Категория: «хранение»",
+        "Цвет: white (белый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "white_banner",
+      "name": "Белый флаг",
+      "aliases": [
+        "white_banner",
+        "белый флаг"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_White_Banner.png",
+      "facts": [
+        "Английское название: White Banner",
+        "Категория: «декор»",
+        "Цвет: white (белый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "orange_dye",
+      "name": "Оранжевый краситель",
+      "aliases": [
+        "orange_dye",
+        "оранжевый краситель"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Orange_Dye.png",
+      "facts": [
+        "Английское название: Orange Dye",
+        "Категория: «материал»",
+        "Цвет: orange (оранжевый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "orange_wool",
+      "name": "Оранжевая шерсть",
+      "aliases": [
+        "orange_wool",
+        "оранжевая шерсть"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Orange_Wool.png",
+      "facts": [
+        "Английское название: Orange Wool",
+        "Категория: «материал»",
+        "Цвет: orange (оранжевый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "orange_carpet",
+      "name": "Оранжевый ковёр",
+      "aliases": [
+        "orange_carpet",
+        "оранжевый ковёр"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Orange_Carpet.png",
+      "facts": [
+        "Английское название: Orange Carpet",
+        "Категория: «декор»",
+        "Цвет: orange (оранжевый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "orange_bed",
+      "name": "Оранжевая кровать",
+      "aliases": [
+        "orange_bed",
+        "оранжевая кровать"
+      ],
+      "category": "мебель",
+      "icon": "https://minecraft.wiki/images/Invicon_Orange_Bed.png",
+      "facts": [
+        "Английское название: Orange Bed",
+        "Категория: «мебель»",
+        "Цвет: orange (оранжевый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "orange_stained_glass",
+      "name": "Оранжевое стекло",
+      "aliases": [
+        "orange_stained_glass",
+        "оранжевое стекло"
+      ],
+      "category": "стекло",
+      "icon": "https://minecraft.wiki/images/Invicon_Orange_Stained_Glass.png",
+      "facts": [
+        "Английское название: Orange Stained Glass",
+        "Категория: «стекло»",
+        "Цвет: orange (оранжевый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "orange_concrete",
+      "name": "Оранжевый бетон",
+      "aliases": [
+        "orange_concrete",
+        "оранжевый бетон"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Orange_Concrete.png",
+      "facts": [
+        "Английское название: Orange Concrete",
+        "Категория: «строительный»",
+        "Цвет: orange (оранжевый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "orange_concrete_powder",
+      "name": "Оранжевый порошок бетона",
+      "aliases": [
+        "orange_concrete_powder",
+        "оранжевый порошок бетона"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Orange_Concrete_Powder.png",
+      "facts": [
+        "Английское название: Orange Concrete Powder",
+        "Категория: «строительный»",
+        "Цвет: orange (оранжевый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "orange_terracotta",
+      "name": "Оранжевая терракота",
+      "aliases": [
+        "orange_terracotta",
+        "оранжевая терракота"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Orange_Terracotta.png",
+      "facts": [
+        "Английское название: Orange Terracotta",
+        "Категория: «строительный»",
+        "Цвет: orange (оранжевый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "orange_glazed_terracotta",
+      "name": "Оранжевая глазурованная терракота",
+      "aliases": [
+        "orange_glazed_terracotta",
+        "оранжевая глазурованная терракота"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Orange_Glazed_Terracotta.png",
+      "facts": [
+        "Английское название: Orange Glazed Terracotta",
+        "Категория: «декор»",
+        "Цвет: orange (оранжевый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "orange_shulker_box",
+      "name": "Оранжевый шалкер-бокс",
+      "aliases": [
+        "orange_shulker_box",
+        "оранжевый шалкер-бокс"
+      ],
+      "category": "хранение",
+      "icon": "https://minecraft.wiki/images/Invicon_Orange_Shulker_Box.png",
+      "facts": [
+        "Английское название: Orange Shulker Box",
+        "Категория: «хранение»",
+        "Цвет: orange (оранжевый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "orange_banner",
+      "name": "Оранжевый флаг",
+      "aliases": [
+        "orange_banner",
+        "оранжевый флаг"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Orange_Banner.png",
+      "facts": [
+        "Английское название: Orange Banner",
+        "Категория: «декор»",
+        "Цвет: orange (оранжевый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "magenta_dye",
+      "name": "Пурпурный краситель",
+      "aliases": [
+        "magenta_dye",
+        "пурпурный краситель"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Magenta_Dye.png",
+      "facts": [
+        "Английское название: Magenta Dye",
+        "Категория: «материал»",
+        "Цвет: magenta (пурпурный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "magenta_wool",
+      "name": "Пурпурная шерсть",
+      "aliases": [
+        "magenta_wool",
+        "пурпурная шерсть"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Magenta_Wool.png",
+      "facts": [
+        "Английское название: Magenta Wool",
+        "Категория: «материал»",
+        "Цвет: magenta (пурпурный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "magenta_carpet",
+      "name": "Пурпурный ковёр",
+      "aliases": [
+        "magenta_carpet",
+        "пурпурный ковёр"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Magenta_Carpet.png",
+      "facts": [
+        "Английское название: Magenta Carpet",
+        "Категория: «декор»",
+        "Цвет: magenta (пурпурный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "magenta_bed",
+      "name": "Пурпурная кровать",
+      "aliases": [
+        "magenta_bed",
+        "пурпурная кровать"
+      ],
+      "category": "мебель",
+      "icon": "https://minecraft.wiki/images/Invicon_Magenta_Bed.png",
+      "facts": [
+        "Английское название: Magenta Bed",
+        "Категория: «мебель»",
+        "Цвет: magenta (пурпурный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "magenta_stained_glass",
+      "name": "Пурпурное стекло",
+      "aliases": [
+        "magenta_stained_glass",
+        "пурпурное стекло"
+      ],
+      "category": "стекло",
+      "icon": "https://minecraft.wiki/images/Invicon_Magenta_Stained_Glass.png",
+      "facts": [
+        "Английское название: Magenta Stained Glass",
+        "Категория: «стекло»",
+        "Цвет: magenta (пурпурный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "magenta_concrete",
+      "name": "Пурпурный бетон",
+      "aliases": [
+        "magenta_concrete",
+        "пурпурный бетон"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Magenta_Concrete.png",
+      "facts": [
+        "Английское название: Magenta Concrete",
+        "Категория: «строительный»",
+        "Цвет: magenta (пурпурный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "magenta_concrete_powder",
+      "name": "Пурпурный порошок бетона",
+      "aliases": [
+        "magenta_concrete_powder",
+        "пурпурный порошок бетона"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Magenta_Concrete_Powder.png",
+      "facts": [
+        "Английское название: Magenta Concrete Powder",
+        "Категория: «строительный»",
+        "Цвет: magenta (пурпурный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "magenta_terracotta",
+      "name": "Пурпурная терракота",
+      "aliases": [
+        "magenta_terracotta",
+        "пурпурная терракота"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Magenta_Terracotta.png",
+      "facts": [
+        "Английское название: Magenta Terracotta",
+        "Категория: «строительный»",
+        "Цвет: magenta (пурпурный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "magenta_glazed_terracotta",
+      "name": "Пурпурная глазурованная терракота",
+      "aliases": [
+        "magenta_glazed_terracotta",
+        "пурпурная глазурованная терракота"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Magenta_Glazed_Terracotta.png",
+      "facts": [
+        "Английское название: Magenta Glazed Terracotta",
+        "Категория: «декор»",
+        "Цвет: magenta (пурпурный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "magenta_shulker_box",
+      "name": "Пурпурный шалкер-бокс",
+      "aliases": [
+        "magenta_shulker_box",
+        "пурпурный шалкер-бокс"
+      ],
+      "category": "хранение",
+      "icon": "https://minecraft.wiki/images/Invicon_Magenta_Shulker_Box.png",
+      "facts": [
+        "Английское название: Magenta Shulker Box",
+        "Категория: «хранение»",
+        "Цвет: magenta (пурпурный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "magenta_banner",
+      "name": "Пурпурный флаг",
+      "aliases": [
+        "magenta_banner",
+        "пурпурный флаг"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Magenta_Banner.png",
+      "facts": [
+        "Английское название: Magenta Banner",
+        "Категория: «декор»",
+        "Цвет: magenta (пурпурный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "light_blue_dye",
+      "name": "Светло-голубой краситель",
+      "aliases": [
+        "light_blue_dye",
+        "светло-голубой краситель"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Blue_Dye.png",
+      "facts": [
+        "Английское название: Light Blue Dye",
+        "Категория: «материал»",
+        "Цвет: light blue (светло-голубой).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "light_blue_wool",
+      "name": "Светло-голубая шерсть",
+      "aliases": [
+        "light_blue_wool",
+        "светло-голубая шерсть"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Blue_Wool.png",
+      "facts": [
+        "Английское название: Light Blue Wool",
+        "Категория: «материал»",
+        "Цвет: light blue (светло-голубой).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "light_blue_carpet",
+      "name": "Светло-голубой ковёр",
+      "aliases": [
+        "light_blue_carpet",
+        "светло-голубой ковёр"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Blue_Carpet.png",
+      "facts": [
+        "Английское название: Light Blue Carpet",
+        "Категория: «декор»",
+        "Цвет: light blue (светло-голубой).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "light_blue_bed",
+      "name": "Светло-голубая кровать",
+      "aliases": [
+        "light_blue_bed",
+        "светло-голубая кровать"
+      ],
+      "category": "мебель",
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Blue_Bed.png",
+      "facts": [
+        "Английское название: Light Blue Bed",
+        "Категория: «мебель»",
+        "Цвет: light blue (светло-голубой).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "light_blue_stained_glass",
+      "name": "Светло-голубое стекло",
+      "aliases": [
+        "light_blue_stained_glass",
+        "светло-голубое стекло"
+      ],
+      "category": "стекло",
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Blue_Stained_Glass.png",
+      "facts": [
+        "Английское название: Light Blue Stained Glass",
+        "Категория: «стекло»",
+        "Цвет: light blue (светло-голубой).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "light_blue_concrete",
+      "name": "Светло-голубой бетон",
+      "aliases": [
+        "light_blue_concrete",
+        "светло-голубой бетон"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Blue_Concrete.png",
+      "facts": [
+        "Английское название: Light Blue Concrete",
+        "Категория: «строительный»",
+        "Цвет: light blue (светло-голубой).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "light_blue_concrete_powder",
+      "name": "Светло-голубой порошок бетона",
+      "aliases": [
+        "light_blue_concrete_powder",
+        "светло-голубой порошок бетона"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Blue_Concrete_Powder.png",
+      "facts": [
+        "Английское название: Light Blue Concrete Powder",
+        "Категория: «строительный»",
+        "Цвет: light blue (светло-голубой).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "light_blue_terracotta",
+      "name": "Светло-голубая терракота",
+      "aliases": [
+        "light_blue_terracotta",
+        "светло-голубая терракота"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Blue_Terracotta.png",
+      "facts": [
+        "Английское название: Light Blue Terracotta",
+        "Категория: «строительный»",
+        "Цвет: light blue (светло-голубой).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "light_blue_glazed_terracotta",
+      "name": "Светло-голубая глазурованная терракота",
+      "aliases": [
+        "light_blue_glazed_terracotta",
+        "светло-голубая глазурованная терракота"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Blue_Glazed_Terracotta.png",
+      "facts": [
+        "Английское название: Light Blue Glazed Terracotta",
+        "Категория: «декор»",
+        "Цвет: light blue (светло-голубой).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "light_blue_shulker_box",
+      "name": "Светло-голубой шалкер-бокс",
+      "aliases": [
+        "light_blue_shulker_box",
+        "светло-голубой шалкер-бокс"
+      ],
+      "category": "хранение",
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Blue_Shulker_Box.png",
+      "facts": [
+        "Английское название: Light Blue Shulker Box",
+        "Категория: «хранение»",
+        "Цвет: light blue (светло-голубой).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "light_blue_banner",
+      "name": "Светло-голубой флаг",
+      "aliases": [
+        "light_blue_banner",
+        "светло-голубой флаг"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Blue_Banner.png",
+      "facts": [
+        "Английское название: Light Blue Banner",
+        "Категория: «декор»",
+        "Цвет: light blue (светло-голубой).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "yellow_dye",
+      "name": "Жёлтый краситель",
+      "aliases": [
+        "yellow_dye",
+        "жёлтый краситель"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Yellow_Dye.png",
+      "facts": [
+        "Английское название: Yellow Dye",
+        "Категория: «материал»",
+        "Цвет: yellow (жёлтый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "yellow_wool",
+      "name": "Жёлтая шерсть",
+      "aliases": [
+        "yellow_wool",
+        "жёлтая шерсть"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Yellow_Wool.png",
+      "facts": [
+        "Английское название: Yellow Wool",
+        "Категория: «материал»",
+        "Цвет: yellow (жёлтый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "yellow_carpet",
+      "name": "Жёлтый ковёр",
+      "aliases": [
+        "yellow_carpet",
+        "жёлтый ковёр"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Yellow_Carpet.png",
+      "facts": [
+        "Английское название: Yellow Carpet",
+        "Категория: «декор»",
+        "Цвет: yellow (жёлтый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "yellow_bed",
+      "name": "Жёлтая кровать",
+      "aliases": [
+        "yellow_bed",
+        "жёлтая кровать"
+      ],
+      "category": "мебель",
+      "icon": "https://minecraft.wiki/images/Invicon_Yellow_Bed.png",
+      "facts": [
+        "Английское название: Yellow Bed",
+        "Категория: «мебель»",
+        "Цвет: yellow (жёлтый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "yellow_stained_glass",
+      "name": "Жёлтое стекло",
+      "aliases": [
+        "yellow_stained_glass",
+        "жёлтое стекло"
+      ],
+      "category": "стекло",
+      "icon": "https://minecraft.wiki/images/Invicon_Yellow_Stained_Glass.png",
+      "facts": [
+        "Английское название: Yellow Stained Glass",
+        "Категория: «стекло»",
+        "Цвет: yellow (жёлтый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "yellow_concrete",
+      "name": "Жёлтый бетон",
+      "aliases": [
+        "yellow_concrete",
+        "жёлтый бетон"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Yellow_Concrete.png",
+      "facts": [
+        "Английское название: Yellow Concrete",
+        "Категория: «строительный»",
+        "Цвет: yellow (жёлтый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "yellow_concrete_powder",
+      "name": "Жёлтый порошок бетона",
+      "aliases": [
+        "yellow_concrete_powder",
+        "жёлтый порошок бетона"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Yellow_Concrete_Powder.png",
+      "facts": [
+        "Английское название: Yellow Concrete Powder",
+        "Категория: «строительный»",
+        "Цвет: yellow (жёлтый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "yellow_terracotta",
+      "name": "Жёлтая терракота",
+      "aliases": [
+        "yellow_terracotta",
+        "жёлтая терракота"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Yellow_Terracotta.png",
+      "facts": [
+        "Английское название: Yellow Terracotta",
+        "Категория: «строительный»",
+        "Цвет: yellow (жёлтый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "yellow_glazed_terracotta",
+      "name": "Жёлтая глазурованная терракота",
+      "aliases": [
+        "yellow_glazed_terracotta",
+        "жёлтая глазурованная терракота"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Yellow_Glazed_Terracotta.png",
+      "facts": [
+        "Английское название: Yellow Glazed Terracotta",
+        "Категория: «декор»",
+        "Цвет: yellow (жёлтый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "yellow_shulker_box",
+      "name": "Жёлтый шалкер-бокс",
+      "aliases": [
+        "yellow_shulker_box",
+        "жёлтый шалкер-бокс"
+      ],
+      "category": "хранение",
+      "icon": "https://minecraft.wiki/images/Invicon_Yellow_Shulker_Box.png",
+      "facts": [
+        "Английское название: Yellow Shulker Box",
+        "Категория: «хранение»",
+        "Цвет: yellow (жёлтый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "yellow_banner",
+      "name": "Жёлтый флаг",
+      "aliases": [
+        "yellow_banner",
+        "жёлтый флаг"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Yellow_Banner.png",
+      "facts": [
+        "Английское название: Yellow Banner",
+        "Категория: «декор»",
+        "Цвет: yellow (жёлтый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "lime_dye",
+      "name": "Лаймовый краситель",
+      "aliases": [
+        "lime_dye",
+        "лаймовый краситель"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Lime_Dye.png",
+      "facts": [
+        "Английское название: Lime Dye",
+        "Категория: «материал»",
+        "Цвет: lime (лаймовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "lime_wool",
+      "name": "Лаймовая шерсть",
+      "aliases": [
+        "lime_wool",
+        "лаймовая шерсть"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Lime_Wool.png",
+      "facts": [
+        "Английское название: Lime Wool",
+        "Категория: «материал»",
+        "Цвет: lime (лаймовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "lime_carpet",
+      "name": "Лаймовый ковёр",
+      "aliases": [
+        "lime_carpet",
+        "лаймовый ковёр"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Lime_Carpet.png",
+      "facts": [
+        "Английское название: Lime Carpet",
+        "Категория: «декор»",
+        "Цвет: lime (лаймовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "lime_bed",
+      "name": "Лаймовая кровать",
+      "aliases": [
+        "lime_bed",
+        "лаймовая кровать"
+      ],
+      "category": "мебель",
+      "icon": "https://minecraft.wiki/images/Invicon_Lime_Bed.png",
+      "facts": [
+        "Английское название: Lime Bed",
+        "Категория: «мебель»",
+        "Цвет: lime (лаймовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "lime_stained_glass",
+      "name": "Лаймовое стекло",
+      "aliases": [
+        "lime_stained_glass",
+        "лаймовое стекло"
+      ],
+      "category": "стекло",
+      "icon": "https://minecraft.wiki/images/Invicon_Lime_Stained_Glass.png",
+      "facts": [
+        "Английское название: Lime Stained Glass",
+        "Категория: «стекло»",
+        "Цвет: lime (лаймовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "lime_concrete",
+      "name": "Лаймовый бетон",
+      "aliases": [
+        "lime_concrete",
+        "лаймовый бетон"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Lime_Concrete.png",
+      "facts": [
+        "Английское название: Lime Concrete",
+        "Категория: «строительный»",
+        "Цвет: lime (лаймовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "lime_concrete_powder",
+      "name": "Лаймовый порошок бетона",
+      "aliases": [
+        "lime_concrete_powder",
+        "лаймовый порошок бетона"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Lime_Concrete_Powder.png",
+      "facts": [
+        "Английское название: Lime Concrete Powder",
+        "Категория: «строительный»",
+        "Цвет: lime (лаймовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "lime_terracotta",
+      "name": "Лаймовая терракота",
+      "aliases": [
+        "lime_terracotta",
+        "лаймовая терракота"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Lime_Terracotta.png",
+      "facts": [
+        "Английское название: Lime Terracotta",
+        "Категория: «строительный»",
+        "Цвет: lime (лаймовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "lime_glazed_terracotta",
+      "name": "Лаймовая глазурованная терракота",
+      "aliases": [
+        "lime_glazed_terracotta",
+        "лаймовая глазурованная терракота"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Lime_Glazed_Terracotta.png",
+      "facts": [
+        "Английское название: Lime Glazed Terracotta",
+        "Категория: «декор»",
+        "Цвет: lime (лаймовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "lime_shulker_box",
+      "name": "Лаймовый шалкер-бокс",
+      "aliases": [
+        "lime_shulker_box",
+        "лаймовый шалкер-бокс"
+      ],
+      "category": "хранение",
+      "icon": "https://minecraft.wiki/images/Invicon_Lime_Shulker_Box.png",
+      "facts": [
+        "Английское название: Lime Shulker Box",
+        "Категория: «хранение»",
+        "Цвет: lime (лаймовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "lime_banner",
+      "name": "Лаймовый флаг",
+      "aliases": [
+        "lime_banner",
+        "лаймовый флаг"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Lime_Banner.png",
+      "facts": [
+        "Английское название: Lime Banner",
+        "Категория: «декор»",
+        "Цвет: lime (лаймовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "pink_dye",
+      "name": "Розовый краситель",
+      "aliases": [
+        "pink_dye",
+        "розовый краситель"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Pink_Dye.png",
+      "facts": [
+        "Английское название: Pink Dye",
+        "Категория: «материал»",
+        "Цвет: pink (розовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "pink_wool",
+      "name": "Розовая шерсть",
+      "aliases": [
+        "pink_wool",
+        "розовая шерсть"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Pink_Wool.png",
+      "facts": [
+        "Английское название: Pink Wool",
+        "Категория: «материал»",
+        "Цвет: pink (розовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "pink_carpet",
+      "name": "Розовый ковёр",
+      "aliases": [
+        "pink_carpet",
+        "розовый ковёр"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Pink_Carpet.png",
+      "facts": [
+        "Английское название: Pink Carpet",
+        "Категория: «декор»",
+        "Цвет: pink (розовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "pink_bed",
+      "name": "Розовая кровать",
+      "aliases": [
+        "pink_bed",
+        "розовая кровать"
+      ],
+      "category": "мебель",
+      "icon": "https://minecraft.wiki/images/Invicon_Pink_Bed.png",
+      "facts": [
+        "Английское название: Pink Bed",
+        "Категория: «мебель»",
+        "Цвет: pink (розовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "pink_stained_glass",
+      "name": "Розовое стекло",
+      "aliases": [
+        "pink_stained_glass",
+        "розовое стекло"
+      ],
+      "category": "стекло",
+      "icon": "https://minecraft.wiki/images/Invicon_Pink_Stained_Glass.png",
+      "facts": [
+        "Английское название: Pink Stained Glass",
+        "Категория: «стекло»",
+        "Цвет: pink (розовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "pink_concrete",
+      "name": "Розовый бетон",
+      "aliases": [
+        "pink_concrete",
+        "розовый бетон"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Pink_Concrete.png",
+      "facts": [
+        "Английское название: Pink Concrete",
+        "Категория: «строительный»",
+        "Цвет: pink (розовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "pink_concrete_powder",
+      "name": "Розовый порошок бетона",
+      "aliases": [
+        "pink_concrete_powder",
+        "розовый порошок бетона"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Pink_Concrete_Powder.png",
+      "facts": [
+        "Английское название: Pink Concrete Powder",
+        "Категория: «строительный»",
+        "Цвет: pink (розовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "pink_terracotta",
+      "name": "Розовая терракота",
+      "aliases": [
+        "pink_terracotta",
+        "розовая терракота"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Pink_Terracotta.png",
+      "facts": [
+        "Английское название: Pink Terracotta",
+        "Категория: «строительный»",
+        "Цвет: pink (розовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "pink_glazed_terracotta",
+      "name": "Розовая глазурованная терракота",
+      "aliases": [
+        "pink_glazed_terracotta",
+        "розовая глазурованная терракота"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Pink_Glazed_Terracotta.png",
+      "facts": [
+        "Английское название: Pink Glazed Terracotta",
+        "Категория: «декор»",
+        "Цвет: pink (розовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "pink_shulker_box",
+      "name": "Розовый шалкер-бокс",
+      "aliases": [
+        "pink_shulker_box",
+        "розовый шалкер-бокс"
+      ],
+      "category": "хранение",
+      "icon": "https://minecraft.wiki/images/Invicon_Pink_Shulker_Box.png",
+      "facts": [
+        "Английское название: Pink Shulker Box",
+        "Категория: «хранение»",
+        "Цвет: pink (розовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "pink_banner",
+      "name": "Розовый флаг",
+      "aliases": [
+        "pink_banner",
+        "розовый флаг"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Pink_Banner.png",
+      "facts": [
+        "Английское название: Pink Banner",
+        "Категория: «декор»",
+        "Цвет: pink (розовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "gray_dye",
+      "name": "Серый краситель",
+      "aliases": [
+        "gray_dye",
+        "серый краситель"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Gray_Dye.png",
+      "facts": [
+        "Английское название: Gray Dye",
+        "Категория: «материал»",
+        "Цвет: gray (серый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "gray_wool",
+      "name": "Серая шерсть",
+      "aliases": [
+        "gray_wool",
+        "серая шерсть"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Gray_Wool.png",
+      "facts": [
+        "Английское название: Gray Wool",
+        "Категория: «материал»",
+        "Цвет: gray (серый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "gray_carpet",
+      "name": "Серый ковёр",
+      "aliases": [
+        "gray_carpet",
+        "серый ковёр"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Gray_Carpet.png",
+      "facts": [
+        "Английское название: Gray Carpet",
+        "Категория: «декор»",
+        "Цвет: gray (серый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "gray_bed",
+      "name": "Серая кровать",
+      "aliases": [
+        "gray_bed",
+        "серая кровать"
+      ],
+      "category": "мебель",
+      "icon": "https://minecraft.wiki/images/Invicon_Gray_Bed.png",
+      "facts": [
+        "Английское название: Gray Bed",
+        "Категория: «мебель»",
+        "Цвет: gray (серый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "gray_stained_glass",
+      "name": "Серое стекло",
+      "aliases": [
+        "gray_stained_glass",
+        "серое стекло"
+      ],
+      "category": "стекло",
+      "icon": "https://minecraft.wiki/images/Invicon_Gray_Stained_Glass.png",
+      "facts": [
+        "Английское название: Gray Stained Glass",
+        "Категория: «стекло»",
+        "Цвет: gray (серый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "gray_concrete",
+      "name": "Серый бетон",
+      "aliases": [
+        "gray_concrete",
+        "серый бетон"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Gray_Concrete.png",
+      "facts": [
+        "Английское название: Gray Concrete",
+        "Категория: «строительный»",
+        "Цвет: gray (серый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "gray_concrete_powder",
+      "name": "Серый порошок бетона",
+      "aliases": [
+        "gray_concrete_powder",
+        "серый порошок бетона"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Gray_Concrete_Powder.png",
+      "facts": [
+        "Английское название: Gray Concrete Powder",
+        "Категория: «строительный»",
+        "Цвет: gray (серый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "gray_terracotta",
+      "name": "Серая терракота",
+      "aliases": [
+        "gray_terracotta",
+        "серая терракота"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Gray_Terracotta.png",
+      "facts": [
+        "Английское название: Gray Terracotta",
+        "Категория: «строительный»",
+        "Цвет: gray (серый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "gray_glazed_terracotta",
+      "name": "Серая глазурованная терракота",
+      "aliases": [
+        "gray_glazed_terracotta",
+        "серая глазурованная терракота"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Gray_Glazed_Terracotta.png",
+      "facts": [
+        "Английское название: Gray Glazed Terracotta",
+        "Категория: «декор»",
+        "Цвет: gray (серый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "gray_shulker_box",
+      "name": "Серый шалкер-бокс",
+      "aliases": [
+        "gray_shulker_box",
+        "серый шалкер-бокс"
+      ],
+      "category": "хранение",
+      "icon": "https://minecraft.wiki/images/Invicon_Gray_Shulker_Box.png",
+      "facts": [
+        "Английское название: Gray Shulker Box",
+        "Категория: «хранение»",
+        "Цвет: gray (серый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "gray_banner",
+      "name": "Серый флаг",
+      "aliases": [
+        "gray_banner",
+        "серый флаг"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Gray_Banner.png",
+      "facts": [
+        "Английское название: Gray Banner",
+        "Категория: «декор»",
+        "Цвет: gray (серый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "light_gray_dye",
+      "name": "Светло-серый краситель",
+      "aliases": [
+        "light_gray_dye",
+        "светло-серый краситель"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Gray_Dye.png",
+      "facts": [
+        "Английское название: Light Gray Dye",
+        "Категория: «материал»",
+        "Цвет: light gray (светло-серый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "light_gray_wool",
+      "name": "Светло-серая шерсть",
+      "aliases": [
+        "light_gray_wool",
+        "светло-серая шерсть"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Gray_Wool.png",
+      "facts": [
+        "Английское название: Light Gray Wool",
+        "Категория: «материал»",
+        "Цвет: light gray (светло-серый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "light_gray_carpet",
+      "name": "Светло-серый ковёр",
+      "aliases": [
+        "light_gray_carpet",
+        "светло-серый ковёр"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Gray_Carpet.png",
+      "facts": [
+        "Английское название: Light Gray Carpet",
+        "Категория: «декор»",
+        "Цвет: light gray (светло-серый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "light_gray_bed",
+      "name": "Светло-серая кровать",
+      "aliases": [
+        "light_gray_bed",
+        "светло-серая кровать"
+      ],
+      "category": "мебель",
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Gray_Bed.png",
+      "facts": [
+        "Английское название: Light Gray Bed",
+        "Категория: «мебель»",
+        "Цвет: light gray (светло-серый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "light_gray_stained_glass",
+      "name": "Светло-серое стекло",
+      "aliases": [
+        "light_gray_stained_glass",
+        "светло-серое стекло"
+      ],
+      "category": "стекло",
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Gray_Stained_Glass.png",
+      "facts": [
+        "Английское название: Light Gray Stained Glass",
+        "Категория: «стекло»",
+        "Цвет: light gray (светло-серый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "light_gray_concrete",
+      "name": "Светло-серый бетон",
+      "aliases": [
+        "light_gray_concrete",
+        "светло-серый бетон"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Gray_Concrete.png",
+      "facts": [
+        "Английское название: Light Gray Concrete",
+        "Категория: «строительный»",
+        "Цвет: light gray (светло-серый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "light_gray_concrete_powder",
+      "name": "Светло-серый порошок бетона",
+      "aliases": [
+        "light_gray_concrete_powder",
+        "светло-серый порошок бетона"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Gray_Concrete_Powder.png",
+      "facts": [
+        "Английское название: Light Gray Concrete Powder",
+        "Категория: «строительный»",
+        "Цвет: light gray (светло-серый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "light_gray_terracotta",
+      "name": "Светло-серая терракота",
+      "aliases": [
+        "light_gray_terracotta",
+        "светло-серая терракота"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Gray_Terracotta.png",
+      "facts": [
+        "Английское название: Light Gray Terracotta",
+        "Категория: «строительный»",
+        "Цвет: light gray (светло-серый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "light_gray_glazed_terracotta",
+      "name": "Светло-серая глазурованная терракота",
+      "aliases": [
+        "light_gray_glazed_terracotta",
+        "светло-серая глазурованная терракота"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Gray_Glazed_Terracotta.png",
+      "facts": [
+        "Английское название: Light Gray Glazed Terracotta",
+        "Категория: «декор»",
+        "Цвет: light gray (светло-серый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "light_gray_shulker_box",
+      "name": "Светло-серый шалкер-бокс",
+      "aliases": [
+        "light_gray_shulker_box",
+        "светло-серый шалкер-бокс"
+      ],
+      "category": "хранение",
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Gray_Shulker_Box.png",
+      "facts": [
+        "Английское название: Light Gray Shulker Box",
+        "Категория: «хранение»",
+        "Цвет: light gray (светло-серый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "light_gray_banner",
+      "name": "Светло-серый флаг",
+      "aliases": [
+        "light_gray_banner",
+        "светло-серый флаг"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Gray_Banner.png",
+      "facts": [
+        "Английское название: Light Gray Banner",
+        "Категория: «декор»",
+        "Цвет: light gray (светло-серый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "cyan_dye",
+      "name": "Бирюзовый краситель",
+      "aliases": [
+        "cyan_dye",
+        "бирюзовый краситель"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Cyan_Dye.png",
+      "facts": [
+        "Английское название: Cyan Dye",
+        "Категория: «материал»",
+        "Цвет: cyan (бирюзовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "cyan_wool",
+      "name": "Бирюзовая шерсть",
+      "aliases": [
+        "cyan_wool",
+        "бирюзовая шерсть"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Cyan_Wool.png",
+      "facts": [
+        "Английское название: Cyan Wool",
+        "Категория: «материал»",
+        "Цвет: cyan (бирюзовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "cyan_carpet",
+      "name": "Бирюзовый ковёр",
+      "aliases": [
+        "cyan_carpet",
+        "бирюзовый ковёр"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Cyan_Carpet.png",
+      "facts": [
+        "Английское название: Cyan Carpet",
+        "Категория: «декор»",
+        "Цвет: cyan (бирюзовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "cyan_bed",
+      "name": "Бирюзовая кровать",
+      "aliases": [
+        "cyan_bed",
+        "бирюзовая кровать"
+      ],
+      "category": "мебель",
+      "icon": "https://minecraft.wiki/images/Invicon_Cyan_Bed.png",
+      "facts": [
+        "Английское название: Cyan Bed",
+        "Категория: «мебель»",
+        "Цвет: cyan (бирюзовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "cyan_stained_glass",
+      "name": "Бирюзовое стекло",
+      "aliases": [
+        "cyan_stained_glass",
+        "бирюзовое стекло"
+      ],
+      "category": "стекло",
+      "icon": "https://minecraft.wiki/images/Invicon_Cyan_Stained_Glass.png",
+      "facts": [
+        "Английское название: Cyan Stained Glass",
+        "Категория: «стекло»",
+        "Цвет: cyan (бирюзовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "cyan_concrete",
+      "name": "Бирюзовый бетон",
+      "aliases": [
+        "cyan_concrete",
+        "бирюзовый бетон"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Cyan_Concrete.png",
+      "facts": [
+        "Английское название: Cyan Concrete",
+        "Категория: «строительный»",
+        "Цвет: cyan (бирюзовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "cyan_concrete_powder",
+      "name": "Бирюзовый порошок бетона",
+      "aliases": [
+        "cyan_concrete_powder",
+        "бирюзовый порошок бетона"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Cyan_Concrete_Powder.png",
+      "facts": [
+        "Английское название: Cyan Concrete Powder",
+        "Категория: «строительный»",
+        "Цвет: cyan (бирюзовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "cyan_terracotta",
+      "name": "Бирюзовая терракота",
+      "aliases": [
+        "cyan_terracotta",
+        "бирюзовая терракота"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Cyan_Terracotta.png",
+      "facts": [
+        "Английское название: Cyan Terracotta",
+        "Категория: «строительный»",
+        "Цвет: cyan (бирюзовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "cyan_glazed_terracotta",
+      "name": "Бирюзовая глазурованная терракота",
+      "aliases": [
+        "cyan_glazed_terracotta",
+        "бирюзовая глазурованная терракота"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Cyan_Glazed_Terracotta.png",
+      "facts": [
+        "Английское название: Cyan Glazed Terracotta",
+        "Категория: «декор»",
+        "Цвет: cyan (бирюзовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "cyan_shulker_box",
+      "name": "Бирюзовый шалкер-бокс",
+      "aliases": [
+        "cyan_shulker_box",
+        "бирюзовый шалкер-бокс"
+      ],
+      "category": "хранение",
+      "icon": "https://minecraft.wiki/images/Invicon_Cyan_Shulker_Box.png",
+      "facts": [
+        "Английское название: Cyan Shulker Box",
+        "Категория: «хранение»",
+        "Цвет: cyan (бирюзовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "cyan_banner",
+      "name": "Бирюзовый флаг",
+      "aliases": [
+        "cyan_banner",
+        "бирюзовый флаг"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Cyan_Banner.png",
+      "facts": [
+        "Английское название: Cyan Banner",
+        "Категория: «декор»",
+        "Цвет: cyan (бирюзовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "purple_dye",
+      "name": "Фиолетовый краситель",
+      "aliases": [
+        "purple_dye",
+        "фиолетовый краситель"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Purple_Dye.png",
+      "facts": [
+        "Английское название: Purple Dye",
+        "Категория: «материал»",
+        "Цвет: purple (фиолетовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "purple_wool",
+      "name": "Фиолетовая шерсть",
+      "aliases": [
+        "purple_wool",
+        "фиолетовая шерсть"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Purple_Wool.png",
+      "facts": [
+        "Английское название: Purple Wool",
+        "Категория: «материал»",
+        "Цвет: purple (фиолетовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "purple_carpet",
+      "name": "Фиолетовый ковёр",
+      "aliases": [
+        "purple_carpet",
+        "фиолетовый ковёр"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Purple_Carpet.png",
+      "facts": [
+        "Английское название: Purple Carpet",
+        "Категория: «декор»",
+        "Цвет: purple (фиолетовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "purple_bed",
+      "name": "Фиолетовая кровать",
+      "aliases": [
+        "purple_bed",
+        "фиолетовая кровать"
+      ],
+      "category": "мебель",
+      "icon": "https://minecraft.wiki/images/Invicon_Purple_Bed.png",
+      "facts": [
+        "Английское название: Purple Bed",
+        "Категория: «мебель»",
+        "Цвет: purple (фиолетовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "purple_stained_glass",
+      "name": "Фиолетовое стекло",
+      "aliases": [
+        "purple_stained_glass",
+        "фиолетовое стекло"
+      ],
+      "category": "стекло",
+      "icon": "https://minecraft.wiki/images/Invicon_Purple_Stained_Glass.png",
+      "facts": [
+        "Английское название: Purple Stained Glass",
+        "Категория: «стекло»",
+        "Цвет: purple (фиолетовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "purple_concrete",
+      "name": "Фиолетовый бетон",
+      "aliases": [
+        "purple_concrete",
+        "фиолетовый бетон"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Purple_Concrete.png",
+      "facts": [
+        "Английское название: Purple Concrete",
+        "Категория: «строительный»",
+        "Цвет: purple (фиолетовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "purple_concrete_powder",
+      "name": "Фиолетовый порошок бетона",
+      "aliases": [
+        "purple_concrete_powder",
+        "фиолетовый порошок бетона"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Purple_Concrete_Powder.png",
+      "facts": [
+        "Английское название: Purple Concrete Powder",
+        "Категория: «строительный»",
+        "Цвет: purple (фиолетовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "purple_terracotta",
+      "name": "Фиолетовая терракота",
+      "aliases": [
+        "purple_terracotta",
+        "фиолетовая терракота"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Purple_Terracotta.png",
+      "facts": [
+        "Английское название: Purple Terracotta",
+        "Категория: «строительный»",
+        "Цвет: purple (фиолетовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "purple_glazed_terracotta",
+      "name": "Фиолетовая глазурованная терракота",
+      "aliases": [
+        "purple_glazed_terracotta",
+        "фиолетовая глазурованная терракота"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Purple_Glazed_Terracotta.png",
+      "facts": [
+        "Английское название: Purple Glazed Terracotta",
+        "Категория: «декор»",
+        "Цвет: purple (фиолетовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "purple_shulker_box",
+      "name": "Фиолетовый шалкер-бокс",
+      "aliases": [
+        "purple_shulker_box",
+        "фиолетовый шалкер-бокс"
+      ],
+      "category": "хранение",
+      "icon": "https://minecraft.wiki/images/Invicon_Purple_Shulker_Box.png",
+      "facts": [
+        "Английское название: Purple Shulker Box",
+        "Категория: «хранение»",
+        "Цвет: purple (фиолетовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "purple_banner",
+      "name": "Фиолетовый флаг",
+      "aliases": [
+        "purple_banner",
+        "фиолетовый флаг"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Purple_Banner.png",
+      "facts": [
+        "Английское название: Purple Banner",
+        "Категория: «декор»",
+        "Цвет: purple (фиолетовый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "blue_dye",
+      "name": "Синий краситель",
+      "aliases": [
+        "blue_dye",
+        "синий краситель"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Blue_Dye.png",
+      "facts": [
+        "Английское название: Blue Dye",
+        "Категория: «материал»",
+        "Цвет: blue (синий).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "blue_wool",
+      "name": "Синяя шерсть",
+      "aliases": [
+        "blue_wool",
+        "синяя шерсть"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Blue_Wool.png",
+      "facts": [
+        "Английское название: Blue Wool",
+        "Категория: «материал»",
+        "Цвет: blue (синий).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "blue_carpet",
+      "name": "Синий ковёр",
+      "aliases": [
+        "blue_carpet",
+        "синий ковёр"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Blue_Carpet.png",
+      "facts": [
+        "Английское название: Blue Carpet",
+        "Категория: «декор»",
+        "Цвет: blue (синий).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "blue_bed",
+      "name": "Синяя кровать",
+      "aliases": [
+        "blue_bed",
+        "синяя кровать"
+      ],
+      "category": "мебель",
+      "icon": "https://minecraft.wiki/images/Invicon_Blue_Bed.png",
+      "facts": [
+        "Английское название: Blue Bed",
+        "Категория: «мебель»",
+        "Цвет: blue (синий).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "blue_stained_glass",
+      "name": "Синее стекло",
+      "aliases": [
+        "blue_stained_glass",
+        "синее стекло"
+      ],
+      "category": "стекло",
+      "icon": "https://minecraft.wiki/images/Invicon_Blue_Stained_Glass.png",
+      "facts": [
+        "Английское название: Blue Stained Glass",
+        "Категория: «стекло»",
+        "Цвет: blue (синий).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "blue_concrete",
+      "name": "Синий бетон",
+      "aliases": [
+        "blue_concrete",
+        "синий бетон"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Blue_Concrete.png",
+      "facts": [
+        "Английское название: Blue Concrete",
+        "Категория: «строительный»",
+        "Цвет: blue (синий).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "blue_concrete_powder",
+      "name": "Синий порошок бетона",
+      "aliases": [
+        "blue_concrete_powder",
+        "синий порошок бетона"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Blue_Concrete_Powder.png",
+      "facts": [
+        "Английское название: Blue Concrete Powder",
+        "Категория: «строительный»",
+        "Цвет: blue (синий).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "blue_terracotta",
+      "name": "Синяя терракота",
+      "aliases": [
+        "blue_terracotta",
+        "синяя терракота"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Blue_Terracotta.png",
+      "facts": [
+        "Английское название: Blue Terracotta",
+        "Категория: «строительный»",
+        "Цвет: blue (синий).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "blue_glazed_terracotta",
+      "name": "Синяя глазурованная терракота",
+      "aliases": [
+        "blue_glazed_terracotta",
+        "синяя глазурованная терракота"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Blue_Glazed_Terracotta.png",
+      "facts": [
+        "Английское название: Blue Glazed Terracotta",
+        "Категория: «декор»",
+        "Цвет: blue (синий).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "blue_shulker_box",
+      "name": "Синий шалкер-бокс",
+      "aliases": [
+        "blue_shulker_box",
+        "синий шалкер-бокс"
+      ],
+      "category": "хранение",
+      "icon": "https://minecraft.wiki/images/Invicon_Blue_Shulker_Box.png",
+      "facts": [
+        "Английское название: Blue Shulker Box",
+        "Категория: «хранение»",
+        "Цвет: blue (синий).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "blue_banner",
+      "name": "Синий флаг",
+      "aliases": [
+        "blue_banner",
+        "синий флаг"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Blue_Banner.png",
+      "facts": [
+        "Английское название: Blue Banner",
+        "Категория: «декор»",
+        "Цвет: blue (синий).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "brown_dye",
+      "name": "Коричневый краситель",
+      "aliases": [
+        "brown_dye",
+        "коричневый краситель"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Brown_Dye.png",
+      "facts": [
+        "Английское название: Brown Dye",
+        "Категория: «материал»",
+        "Цвет: brown (коричневый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "brown_wool",
+      "name": "Коричневая шерсть",
+      "aliases": [
+        "brown_wool",
+        "коричневая шерсть"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Brown_Wool.png",
+      "facts": [
+        "Английское название: Brown Wool",
+        "Категория: «материал»",
+        "Цвет: brown (коричневый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "brown_carpet",
+      "name": "Коричневый ковёр",
+      "aliases": [
+        "brown_carpet",
+        "коричневый ковёр"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Brown_Carpet.png",
+      "facts": [
+        "Английское название: Brown Carpet",
+        "Категория: «декор»",
+        "Цвет: brown (коричневый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "brown_bed",
+      "name": "Коричневая кровать",
+      "aliases": [
+        "brown_bed",
+        "коричневая кровать"
+      ],
+      "category": "мебель",
+      "icon": "https://minecraft.wiki/images/Invicon_Brown_Bed.png",
+      "facts": [
+        "Английское название: Brown Bed",
+        "Категория: «мебель»",
+        "Цвет: brown (коричневый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "brown_stained_glass",
+      "name": "Коричневое стекло",
+      "aliases": [
+        "brown_stained_glass",
+        "коричневое стекло"
+      ],
+      "category": "стекло",
+      "icon": "https://minecraft.wiki/images/Invicon_Brown_Stained_Glass.png",
+      "facts": [
+        "Английское название: Brown Stained Glass",
+        "Категория: «стекло»",
+        "Цвет: brown (коричневый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "brown_concrete",
+      "name": "Коричневый бетон",
+      "aliases": [
+        "brown_concrete",
+        "коричневый бетон"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Brown_Concrete.png",
+      "facts": [
+        "Английское название: Brown Concrete",
+        "Категория: «строительный»",
+        "Цвет: brown (коричневый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "brown_concrete_powder",
+      "name": "Коричневый порошок бетона",
+      "aliases": [
+        "brown_concrete_powder",
+        "коричневый порошок бетона"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Brown_Concrete_Powder.png",
+      "facts": [
+        "Английское название: Brown Concrete Powder",
+        "Категория: «строительный»",
+        "Цвет: brown (коричневый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "brown_terracotta",
+      "name": "Коричневая терракота",
+      "aliases": [
+        "brown_terracotta",
+        "коричневая терракота"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Brown_Terracotta.png",
+      "facts": [
+        "Английское название: Brown Terracotta",
+        "Категория: «строительный»",
+        "Цвет: brown (коричневый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "brown_glazed_terracotta",
+      "name": "Коричневая глазурованная терракота",
+      "aliases": [
+        "brown_glazed_terracotta",
+        "коричневая глазурованная терракота"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Brown_Glazed_Terracotta.png",
+      "facts": [
+        "Английское название: Brown Glazed Terracotta",
+        "Категория: «декор»",
+        "Цвет: brown (коричневый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "brown_shulker_box",
+      "name": "Коричневый шалкер-бокс",
+      "aliases": [
+        "brown_shulker_box",
+        "коричневый шалкер-бокс"
+      ],
+      "category": "хранение",
+      "icon": "https://minecraft.wiki/images/Invicon_Brown_Shulker_Box.png",
+      "facts": [
+        "Английское название: Brown Shulker Box",
+        "Категория: «хранение»",
+        "Цвет: brown (коричневый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "brown_banner",
+      "name": "Коричневый флаг",
+      "aliases": [
+        "brown_banner",
+        "коричневый флаг"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Brown_Banner.png",
+      "facts": [
+        "Английское название: Brown Banner",
+        "Категория: «декор»",
+        "Цвет: brown (коричневый).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "green_dye",
+      "name": "Зелёный краситель",
+      "aliases": [
+        "green_dye",
+        "зелёный краситель"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Green_Dye.png",
+      "facts": [
+        "Английское название: Green Dye",
+        "Категория: «материал»",
+        "Цвет: green (зелёный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "green_wool",
+      "name": "Зелёная шерсть",
+      "aliases": [
+        "green_wool",
+        "зелёная шерсть"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Green_Wool.png",
+      "facts": [
+        "Английское название: Green Wool",
+        "Категория: «материал»",
+        "Цвет: green (зелёный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "green_carpet",
+      "name": "Зелёный ковёр",
+      "aliases": [
+        "green_carpet",
+        "зелёный ковёр"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Green_Carpet.png",
+      "facts": [
+        "Английское название: Green Carpet",
+        "Категория: «декор»",
+        "Цвет: green (зелёный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "green_bed",
+      "name": "Зелёная кровать",
+      "aliases": [
+        "green_bed",
+        "зелёная кровать"
+      ],
+      "category": "мебель",
+      "icon": "https://minecraft.wiki/images/Invicon_Green_Bed.png",
+      "facts": [
+        "Английское название: Green Bed",
+        "Категория: «мебель»",
+        "Цвет: green (зелёный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "green_stained_glass",
+      "name": "Зелёное стекло",
+      "aliases": [
+        "green_stained_glass",
+        "зелёное стекло"
+      ],
+      "category": "стекло",
+      "icon": "https://minecraft.wiki/images/Invicon_Green_Stained_Glass.png",
+      "facts": [
+        "Английское название: Green Stained Glass",
+        "Категория: «стекло»",
+        "Цвет: green (зелёный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "green_concrete",
+      "name": "Зелёный бетон",
+      "aliases": [
+        "green_concrete",
+        "зелёный бетон"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Green_Concrete.png",
+      "facts": [
+        "Английское название: Green Concrete",
+        "Категория: «строительный»",
+        "Цвет: green (зелёный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "green_concrete_powder",
+      "name": "Зелёный порошок бетона",
+      "aliases": [
+        "green_concrete_powder",
+        "зелёный порошок бетона"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Green_Concrete_Powder.png",
+      "facts": [
+        "Английское название: Green Concrete Powder",
+        "Категория: «строительный»",
+        "Цвет: green (зелёный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "green_terracotta",
+      "name": "Зелёная терракота",
+      "aliases": [
+        "green_terracotta",
+        "зелёная терракота"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Green_Terracotta.png",
+      "facts": [
+        "Английское название: Green Terracotta",
+        "Категория: «строительный»",
+        "Цвет: green (зелёный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "green_glazed_terracotta",
+      "name": "Зелёная глазурованная терракота",
+      "aliases": [
+        "green_glazed_terracotta",
+        "зелёная глазурованная терракота"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Green_Glazed_Terracotta.png",
+      "facts": [
+        "Английское название: Green Glazed Terracotta",
+        "Категория: «декор»",
+        "Цвет: green (зелёный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "green_shulker_box",
+      "name": "Зелёный шалкер-бокс",
+      "aliases": [
+        "green_shulker_box",
+        "зелёный шалкер-бокс"
+      ],
+      "category": "хранение",
+      "icon": "https://minecraft.wiki/images/Invicon_Green_Shulker_Box.png",
+      "facts": [
+        "Английское название: Green Shulker Box",
+        "Категория: «хранение»",
+        "Цвет: green (зелёный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "green_banner",
+      "name": "Зелёный флаг",
+      "aliases": [
+        "green_banner",
+        "зелёный флаг"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Green_Banner.png",
+      "facts": [
+        "Английское название: Green Banner",
+        "Категория: «декор»",
+        "Цвет: green (зелёный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "red_dye",
+      "name": "Красный краситель",
+      "aliases": [
+        "red_dye",
+        "красный краситель"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Red_Dye.png",
+      "facts": [
+        "Английское название: Red Dye",
+        "Категория: «материал»",
+        "Цвет: red (красный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "red_wool",
+      "name": "Красная шерсть",
+      "aliases": [
+        "red_wool",
+        "красная шерсть"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Red_Wool.png",
+      "facts": [
+        "Английское название: Red Wool",
+        "Категория: «материал»",
+        "Цвет: red (красный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "red_carpet",
+      "name": "Красный ковёр",
+      "aliases": [
+        "red_carpet",
+        "красный ковёр"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Red_Carpet.png",
+      "facts": [
+        "Английское название: Red Carpet",
+        "Категория: «декор»",
+        "Цвет: red (красный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "red_bed",
+      "name": "Красная кровать",
+      "aliases": [
+        "red_bed",
+        "красная кровать"
+      ],
+      "category": "мебель",
+      "icon": "https://minecraft.wiki/images/Invicon_Red_Bed.png",
+      "facts": [
+        "Английское название: Red Bed",
+        "Категория: «мебель»",
+        "Цвет: red (красный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "red_stained_glass",
+      "name": "Красное стекло",
+      "aliases": [
+        "red_stained_glass",
+        "красное стекло"
+      ],
+      "category": "стекло",
+      "icon": "https://minecraft.wiki/images/Invicon_Red_Stained_Glass.png",
+      "facts": [
+        "Английское название: Red Stained Glass",
+        "Категория: «стекло»",
+        "Цвет: red (красный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "red_concrete",
+      "name": "Красный бетон",
+      "aliases": [
+        "red_concrete",
+        "красный бетон"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Red_Concrete.png",
+      "facts": [
+        "Английское название: Red Concrete",
+        "Категория: «строительный»",
+        "Цвет: red (красный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "red_concrete_powder",
+      "name": "Красный порошок бетона",
+      "aliases": [
+        "red_concrete_powder",
+        "красный порошок бетона"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Red_Concrete_Powder.png",
+      "facts": [
+        "Английское название: Red Concrete Powder",
+        "Категория: «строительный»",
+        "Цвет: red (красный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "red_terracotta",
+      "name": "Красная терракота",
+      "aliases": [
+        "red_terracotta",
+        "красная терракота"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Red_Terracotta.png",
+      "facts": [
+        "Английское название: Red Terracotta",
+        "Категория: «строительный»",
+        "Цвет: red (красный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "red_glazed_terracotta",
+      "name": "Красная глазурованная терракота",
+      "aliases": [
+        "red_glazed_terracotta",
+        "красная глазурованная терракота"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Red_Glazed_Terracotta.png",
+      "facts": [
+        "Английское название: Red Glazed Terracotta",
+        "Категория: «декор»",
+        "Цвет: red (красный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "red_shulker_box",
+      "name": "Красный шалкер-бокс",
+      "aliases": [
+        "red_shulker_box",
+        "красный шалкер-бокс"
+      ],
+      "category": "хранение",
+      "icon": "https://minecraft.wiki/images/Invicon_Red_Shulker_Box.png",
+      "facts": [
+        "Английское название: Red Shulker Box",
+        "Категория: «хранение»",
+        "Цвет: red (красный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "red_banner",
+      "name": "Красный флаг",
+      "aliases": [
+        "red_banner",
+        "красный флаг"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Red_Banner.png",
+      "facts": [
+        "Английское название: Red Banner",
+        "Категория: «декор»",
+        "Цвет: red (красный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "black_dye",
+      "name": "Чёрный краситель",
+      "aliases": [
+        "black_dye",
+        "чёрный краситель"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Black_Dye.png",
+      "facts": [
+        "Английское название: Black Dye",
+        "Категория: «материал»",
+        "Цвет: black (чёрный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "black_wool",
+      "name": "Чёрная шерсть",
+      "aliases": [
+        "black_wool",
+        "чёрная шерсть"
+      ],
+      "category": "материал",
+      "icon": "https://minecraft.wiki/images/Invicon_Black_Wool.png",
+      "facts": [
+        "Английское название: Black Wool",
+        "Категория: «материал»",
+        "Цвет: black (чёрный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "black_carpet",
+      "name": "Чёрный ковёр",
+      "aliases": [
+        "black_carpet",
+        "чёрный ковёр"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Black_Carpet.png",
+      "facts": [
+        "Английское название: Black Carpet",
+        "Категория: «декор»",
+        "Цвет: black (чёрный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "black_bed",
+      "name": "Чёрная кровать",
+      "aliases": [
+        "black_bed",
+        "чёрная кровать"
+      ],
+      "category": "мебель",
+      "icon": "https://minecraft.wiki/images/Invicon_Black_Bed.png",
+      "facts": [
+        "Английское название: Black Bed",
+        "Категория: «мебель»",
+        "Цвет: black (чёрный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "black_stained_glass",
+      "name": "Чёрное стекло",
+      "aliases": [
+        "black_stained_glass",
+        "чёрное стекло"
+      ],
+      "category": "стекло",
+      "icon": "https://minecraft.wiki/images/Invicon_Black_Stained_Glass.png",
+      "facts": [
+        "Английское название: Black Stained Glass",
+        "Категория: «стекло»",
+        "Цвет: black (чёрный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "black_concrete",
+      "name": "Чёрный бетон",
+      "aliases": [
+        "black_concrete",
+        "чёрный бетон"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Black_Concrete.png",
+      "facts": [
+        "Английское название: Black Concrete",
+        "Категория: «строительный»",
+        "Цвет: black (чёрный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "black_concrete_powder",
+      "name": "Чёрный порошок бетона",
+      "aliases": [
+        "black_concrete_powder",
+        "чёрный порошок бетона"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Black_Concrete_Powder.png",
+      "facts": [
+        "Английское название: Black Concrete Powder",
+        "Категория: «строительный»",
+        "Цвет: black (чёрный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "black_terracotta",
+      "name": "Чёрная терракота",
+      "aliases": [
+        "black_terracotta",
+        "чёрная терракота"
+      ],
+      "category": "строительный",
+      "icon": "https://minecraft.wiki/images/Invicon_Black_Terracotta.png",
+      "facts": [
+        "Английское название: Black Terracotta",
+        "Категория: «строительный»",
+        "Цвет: black (чёрный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "black_glazed_terracotta",
+      "name": "Чёрная глазурованная терракота",
+      "aliases": [
+        "black_glazed_terracotta",
+        "чёрная глазурованная терракота"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Black_Glazed_Terracotta.png",
+      "facts": [
+        "Английское название: Black Glazed Terracotta",
+        "Категория: «декор»",
+        "Цвет: black (чёрный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "black_shulker_box",
+      "name": "Чёрный шалкер-бокс",
+      "aliases": [
+        "black_shulker_box",
+        "чёрный шалкер-бокс"
+      ],
+      "category": "хранение",
+      "icon": "https://minecraft.wiki/images/Invicon_Black_Shulker_Box.png",
+      "facts": [
+        "Английское название: Black Shulker Box",
+        "Категория: «хранение»",
+        "Цвет: black (чёрный).",
+        "Добавляет разнообразия в постройки и инвентарь."
+      ]
+    },
+    {
+      "id": "black_banner",
+      "name": "Чёрный флаг",
+      "aliases": [
+        "black_banner",
+        "чёрный флаг"
+      ],
+      "category": "декор",
+      "icon": "https://minecraft.wiki/images/Invicon_Black_Banner.png",
+      "facts": [
+        "Английское название: Black Banner",
+        "Категория: «декор»",
+        "Цвет: black (чёрный).",
+        "Добавляет разнообразия в постройки и инвентарь."
       ]
     }
   ],
@@ -7021,6 +13281,2106 @@ export default {
       "hardness": "низкая",
       "tool": "кирка",
       "trait": "Белый минерал в пещерах"
+    },
+    {
+      "id": "stripped_oak_log",
+      "name": "Обтёсанное дубовое бревно",
+      "aliases": [
+        "stripped_oak_log",
+        "обтёсанное дубовое бревно"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства oak; добывается топором."
+    },
+    {
+      "id": "oak_wood",
+      "name": "Дубовый блок",
+      "aliases": [
+        "oak_wood",
+        "дубовый блок"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства oak; добывается топором."
+    },
+    {
+      "id": "stripped_oak_wood",
+      "name": "Обтёсанный дубовый блок",
+      "aliases": [
+        "stripped_oak_wood",
+        "обтёсанный дубовый блок"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства oak; добывается топором."
+    },
+    {
+      "id": "oak_button",
+      "name": "Дубовая кнопка",
+      "aliases": [
+        "oak_button",
+        "дубовая кнопка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства oak; добывается топором."
+    },
+    {
+      "id": "oak_pressure_plate",
+      "name": "Дубовая плита давления",
+      "aliases": [
+        "oak_pressure_plate",
+        "дубовая плита давления"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства oak; добывается топором."
+    },
+    {
+      "id": "oak_sign",
+      "name": "Дубовая табличка",
+      "aliases": [
+        "oak_sign",
+        "дубовая табличка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства oak; добывается топором."
+    },
+    {
+      "id": "oak_hanging_sign",
+      "name": "Дубовая висячая табличка",
+      "aliases": [
+        "oak_hanging_sign",
+        "дубовая висячая табличка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства oak; добывается топором."
+    },
+    {
+      "id": "oak_boat",
+      "name": "Дубовая лодка",
+      "aliases": [
+        "oak_boat",
+        "дубовая лодка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства oak; добывается топором."
+    },
+    {
+      "id": "oak_sapling",
+      "name": "Дубовый саженец",
+      "aliases": [
+        "oak_sapling",
+        "дубовый саженец"
+      ],
+      "category": "растение",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства oak; добывается топором."
+    },
+    {
+      "id": "stripped_spruce_log",
+      "name": "Обтёсанное еловое бревно",
+      "aliases": [
+        "stripped_spruce_log",
+        "обтёсанное еловое бревно"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства spruce; добывается топором."
+    },
+    {
+      "id": "spruce_wood",
+      "name": "Еловый блок",
+      "aliases": [
+        "spruce_wood",
+        "еловый блок"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства spruce; добывается топором."
+    },
+    {
+      "id": "stripped_spruce_wood",
+      "name": "Обтёсанный еловый блок",
+      "aliases": [
+        "stripped_spruce_wood",
+        "обтёсанный еловый блок"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства spruce; добывается топором."
+    },
+    {
+      "id": "spruce_button",
+      "name": "Еловая кнопка",
+      "aliases": [
+        "spruce_button",
+        "еловая кнопка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства spruce; добывается топором."
+    },
+    {
+      "id": "spruce_pressure_plate",
+      "name": "Еловая плита давления",
+      "aliases": [
+        "spruce_pressure_plate",
+        "еловая плита давления"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства spruce; добывается топором."
+    },
+    {
+      "id": "spruce_sign",
+      "name": "Еловая табличка",
+      "aliases": [
+        "spruce_sign",
+        "еловая табличка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства spruce; добывается топором."
+    },
+    {
+      "id": "spruce_hanging_sign",
+      "name": "Еловая висячая табличка",
+      "aliases": [
+        "spruce_hanging_sign",
+        "еловая висячая табличка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства spruce; добывается топором."
+    },
+    {
+      "id": "spruce_boat",
+      "name": "Еловая лодка",
+      "aliases": [
+        "spruce_boat",
+        "еловая лодка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства spruce; добывается топором."
+    },
+    {
+      "id": "spruce_sapling",
+      "name": "Еловый саженец",
+      "aliases": [
+        "spruce_sapling",
+        "еловый саженец"
+      ],
+      "category": "растение",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства spruce; добывается топором."
+    },
+    {
+      "id": "stripped_birch_log",
+      "name": "Обтёсанное берёзовое бревно",
+      "aliases": [
+        "stripped_birch_log",
+        "обтёсанное берёзовое бревно"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства birch; добывается топором."
+    },
+    {
+      "id": "birch_wood",
+      "name": "Берёзовый блок",
+      "aliases": [
+        "birch_wood",
+        "берёзовый блок"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства birch; добывается топором."
+    },
+    {
+      "id": "stripped_birch_wood",
+      "name": "Обтёсанный берёзовый блок",
+      "aliases": [
+        "stripped_birch_wood",
+        "обтёсанный берёзовый блок"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства birch; добывается топором."
+    },
+    {
+      "id": "birch_button",
+      "name": "Берёзовая кнопка",
+      "aliases": [
+        "birch_button",
+        "берёзовая кнопка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства birch; добывается топором."
+    },
+    {
+      "id": "birch_pressure_plate",
+      "name": "Берёзовая плита давления",
+      "aliases": [
+        "birch_pressure_plate",
+        "берёзовая плита давления"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства birch; добывается топором."
+    },
+    {
+      "id": "birch_sign",
+      "name": "Берёзовая табличка",
+      "aliases": [
+        "birch_sign",
+        "берёзовая табличка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства birch; добывается топором."
+    },
+    {
+      "id": "birch_hanging_sign",
+      "name": "Берёзовая висячая табличка",
+      "aliases": [
+        "birch_hanging_sign",
+        "берёзовая висячая табличка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства birch; добывается топором."
+    },
+    {
+      "id": "birch_boat",
+      "name": "Берёзовая лодка",
+      "aliases": [
+        "birch_boat",
+        "берёзовая лодка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства birch; добывается топором."
+    },
+    {
+      "id": "birch_sapling",
+      "name": "Берёзовый саженец",
+      "aliases": [
+        "birch_sapling",
+        "берёзовый саженец"
+      ],
+      "category": "растение",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства birch; добывается топором."
+    },
+    {
+      "id": "stripped_jungle_log",
+      "name": "Обтёсанное тропическое бревно",
+      "aliases": [
+        "stripped_jungle_log",
+        "обтёсанное тропическое бревно"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства jungle; добывается топором."
+    },
+    {
+      "id": "jungle_wood",
+      "name": "Тропический блок",
+      "aliases": [
+        "jungle_wood",
+        "тропический блок"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства jungle; добывается топором."
+    },
+    {
+      "id": "stripped_jungle_wood",
+      "name": "Обтёсанный тропический блок",
+      "aliases": [
+        "stripped_jungle_wood",
+        "обтёсанный тропический блок"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства jungle; добывается топором."
+    },
+    {
+      "id": "jungle_button",
+      "name": "Тропическая кнопка",
+      "aliases": [
+        "jungle_button",
+        "тропическая кнопка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства jungle; добывается топором."
+    },
+    {
+      "id": "jungle_pressure_plate",
+      "name": "Тропическая плита давления",
+      "aliases": [
+        "jungle_pressure_plate",
+        "тропическая плита давления"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства jungle; добывается топором."
+    },
+    {
+      "id": "jungle_sign",
+      "name": "Тропическая табличка",
+      "aliases": [
+        "jungle_sign",
+        "тропическая табличка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства jungle; добывается топором."
+    },
+    {
+      "id": "jungle_hanging_sign",
+      "name": "Тропическая висячая табличка",
+      "aliases": [
+        "jungle_hanging_sign",
+        "тропическая висячая табличка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства jungle; добывается топором."
+    },
+    {
+      "id": "jungle_boat",
+      "name": "Тропическая лодка",
+      "aliases": [
+        "jungle_boat",
+        "тропическая лодка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства jungle; добывается топором."
+    },
+    {
+      "id": "jungle_sapling",
+      "name": "Тропический саженец",
+      "aliases": [
+        "jungle_sapling",
+        "тропический саженец"
+      ],
+      "category": "растение",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства jungle; добывается топором."
+    },
+    {
+      "id": "stripped_acacia_log",
+      "name": "Обтёсанное акациевое бревно",
+      "aliases": [
+        "stripped_acacia_log",
+        "обтёсанное акациевое бревно"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства acacia; добывается топором."
+    },
+    {
+      "id": "acacia_wood",
+      "name": "Акациевый блок",
+      "aliases": [
+        "acacia_wood",
+        "акациевый блок"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства acacia; добывается топором."
+    },
+    {
+      "id": "stripped_acacia_wood",
+      "name": "Обтёсанный акациевый блок",
+      "aliases": [
+        "stripped_acacia_wood",
+        "обтёсанный акациевый блок"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства acacia; добывается топором."
+    },
+    {
+      "id": "acacia_button",
+      "name": "Акациевая кнопка",
+      "aliases": [
+        "acacia_button",
+        "акациевая кнопка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства acacia; добывается топором."
+    },
+    {
+      "id": "acacia_pressure_plate",
+      "name": "Акациевая плита давления",
+      "aliases": [
+        "acacia_pressure_plate",
+        "акациевая плита давления"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства acacia; добывается топором."
+    },
+    {
+      "id": "acacia_sign",
+      "name": "Акациевая табличка",
+      "aliases": [
+        "acacia_sign",
+        "акациевая табличка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства acacia; добывается топором."
+    },
+    {
+      "id": "acacia_hanging_sign",
+      "name": "Акациевая висячая табличка",
+      "aliases": [
+        "acacia_hanging_sign",
+        "акациевая висячая табличка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства acacia; добывается топором."
+    },
+    {
+      "id": "acacia_boat",
+      "name": "Акациевая лодка",
+      "aliases": [
+        "acacia_boat",
+        "акациевая лодка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства acacia; добывается топором."
+    },
+    {
+      "id": "acacia_sapling",
+      "name": "Акациевый саженец",
+      "aliases": [
+        "acacia_sapling",
+        "акациевый саженец"
+      ],
+      "category": "растение",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства acacia; добывается топором."
+    },
+    {
+      "id": "stripped_dark_oak_log",
+      "name": "Обтёсанное тёмно-дубовое бревно",
+      "aliases": [
+        "stripped_dark_oak_log",
+        "обтёсанное тёмно-дубовое бревно"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства dark oak; добывается топором."
+    },
+    {
+      "id": "dark_oak_wood",
+      "name": "Тёмно-дубовый блок",
+      "aliases": [
+        "dark_oak_wood",
+        "тёмно-дубовый блок"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства dark oak; добывается топором."
+    },
+    {
+      "id": "stripped_dark_oak_wood",
+      "name": "Обтёсанный тёмно-дубовый блок",
+      "aliases": [
+        "stripped_dark_oak_wood",
+        "обтёсанный тёмно-дубовый блок"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства dark oak; добывается топором."
+    },
+    {
+      "id": "dark_oak_button",
+      "name": "Тёмно-дубовая кнопка",
+      "aliases": [
+        "dark_oak_button",
+        "тёмно-дубовая кнопка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства dark oak; добывается топором."
+    },
+    {
+      "id": "dark_oak_pressure_plate",
+      "name": "Тёмно-дубовая плита давления",
+      "aliases": [
+        "dark_oak_pressure_plate",
+        "тёмно-дубовая плита давления"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства dark oak; добывается топором."
+    },
+    {
+      "id": "dark_oak_sign",
+      "name": "Тёмно-дубовая табличка",
+      "aliases": [
+        "dark_oak_sign",
+        "тёмно-дубовая табличка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства dark oak; добывается топором."
+    },
+    {
+      "id": "dark_oak_hanging_sign",
+      "name": "Тёмно-дубовая висячая табличка",
+      "aliases": [
+        "dark_oak_hanging_sign",
+        "тёмно-дубовая висячая табличка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства dark oak; добывается топором."
+    },
+    {
+      "id": "dark_oak_boat",
+      "name": "Тёмно-дубовая лодка",
+      "aliases": [
+        "dark_oak_boat",
+        "тёмно-дубовая лодка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства dark oak; добывается топором."
+    },
+    {
+      "id": "dark_oak_sapling",
+      "name": "Тёмно-дубовый саженец",
+      "aliases": [
+        "dark_oak_sapling",
+        "тёмно-дубовый саженец"
+      ],
+      "category": "растение",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства dark oak; добывается топором."
+    },
+    {
+      "id": "stripped_mangrove_log",
+      "name": "Обтёсанное мангровое бревно",
+      "aliases": [
+        "stripped_mangrove_log",
+        "обтёсанное мангровое бревно"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства mangrove; добывается топором."
+    },
+    {
+      "id": "mangrove_wood",
+      "name": "Мангровый блок",
+      "aliases": [
+        "mangrove_wood",
+        "мангровый блок"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства mangrove; добывается топором."
+    },
+    {
+      "id": "stripped_mangrove_wood",
+      "name": "Обтёсанный мангровый блок",
+      "aliases": [
+        "stripped_mangrove_wood",
+        "обтёсанный мангровый блок"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства mangrove; добывается топором."
+    },
+    {
+      "id": "mangrove_button",
+      "name": "Мангровая кнопка",
+      "aliases": [
+        "mangrove_button",
+        "мангровая кнопка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства mangrove; добывается топором."
+    },
+    {
+      "id": "mangrove_pressure_plate",
+      "name": "Мангровая плита давления",
+      "aliases": [
+        "mangrove_pressure_plate",
+        "мангровая плита давления"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства mangrove; добывается топором."
+    },
+    {
+      "id": "mangrove_sign",
+      "name": "Мангровая табличка",
+      "aliases": [
+        "mangrove_sign",
+        "мангровая табличка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства mangrove; добывается топором."
+    },
+    {
+      "id": "mangrove_hanging_sign",
+      "name": "Мангровая висячая табличка",
+      "aliases": [
+        "mangrove_hanging_sign",
+        "мангровая висячая табличка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства mangrove; добывается топором."
+    },
+    {
+      "id": "mangrove_boat",
+      "name": "Мангровая лодка",
+      "aliases": [
+        "mangrove_boat",
+        "мангровая лодка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства mangrove; добывается топором."
+    },
+    {
+      "id": "mangrove_sapling",
+      "name": "Мангровый саженец",
+      "aliases": [
+        "mangrove_sapling",
+        "мангровый саженец"
+      ],
+      "category": "растение",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства mangrove; добывается топором."
+    },
+    {
+      "id": "stripped_cherry_log",
+      "name": "Обтёсанное вишнёвое бревно",
+      "aliases": [
+        "stripped_cherry_log",
+        "обтёсанное вишнёвое бревно"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства cherry; добывается топором."
+    },
+    {
+      "id": "cherry_wood",
+      "name": "Вишнёвый блок",
+      "aliases": [
+        "cherry_wood",
+        "вишнёвый блок"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства cherry; добывается топором."
+    },
+    {
+      "id": "stripped_cherry_wood",
+      "name": "Обтёсанный вишнёвый блок",
+      "aliases": [
+        "stripped_cherry_wood",
+        "обтёсанный вишнёвый блок"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства cherry; добывается топором."
+    },
+    {
+      "id": "cherry_button",
+      "name": "Вишнёвая кнопка",
+      "aliases": [
+        "cherry_button",
+        "вишнёвая кнопка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства cherry; добывается топором."
+    },
+    {
+      "id": "cherry_pressure_plate",
+      "name": "Вишнёвая плита давления",
+      "aliases": [
+        "cherry_pressure_plate",
+        "вишнёвая плита давления"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства cherry; добывается топором."
+    },
+    {
+      "id": "cherry_sign",
+      "name": "Вишнёвая табличка",
+      "aliases": [
+        "cherry_sign",
+        "вишнёвая табличка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства cherry; добывается топором."
+    },
+    {
+      "id": "cherry_hanging_sign",
+      "name": "Вишнёвая висячая табличка",
+      "aliases": [
+        "cherry_hanging_sign",
+        "вишнёвая висячая табличка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства cherry; добывается топором."
+    },
+    {
+      "id": "cherry_boat",
+      "name": "Вишнёвая лодка",
+      "aliases": [
+        "cherry_boat",
+        "вишнёвая лодка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства cherry; добывается топором."
+    },
+    {
+      "id": "cherry_sapling",
+      "name": "Вишнёвый саженец",
+      "aliases": [
+        "cherry_sapling",
+        "вишнёвый саженец"
+      ],
+      "category": "растение",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства cherry; добывается топором."
+    },
+    {
+      "id": "stripped_pale_oak_log",
+      "name": "Обтёсанное бледно-дубовое бревно",
+      "aliases": [
+        "stripped_pale_oak_log",
+        "обтёсанное бледно-дубовое бревно"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства pale oak; добывается топором."
+    },
+    {
+      "id": "pale_oak_wood",
+      "name": "Бледно-дубовый блок",
+      "aliases": [
+        "pale_oak_wood",
+        "бледно-дубовый блок"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства pale oak; добывается топором."
+    },
+    {
+      "id": "stripped_pale_oak_wood",
+      "name": "Обтёсанный бледно-дубовый блок",
+      "aliases": [
+        "stripped_pale_oak_wood",
+        "обтёсанный бледно-дубовый блок"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства pale oak; добывается топором."
+    },
+    {
+      "id": "pale_oak_button",
+      "name": "Бледно-дубовая кнопка",
+      "aliases": [
+        "pale_oak_button",
+        "бледно-дубовая кнопка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства pale oak; добывается топором."
+    },
+    {
+      "id": "pale_oak_pressure_plate",
+      "name": "Бледно-дубовая плита давления",
+      "aliases": [
+        "pale_oak_pressure_plate",
+        "бледно-дубовая плита давления"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства pale oak; добывается топором."
+    },
+    {
+      "id": "pale_oak_sign",
+      "name": "Бледно-дубовая табличка",
+      "aliases": [
+        "pale_oak_sign",
+        "бледно-дубовая табличка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства pale oak; добывается топором."
+    },
+    {
+      "id": "pale_oak_hanging_sign",
+      "name": "Бледно-дубовая висячая табличка",
+      "aliases": [
+        "pale_oak_hanging_sign",
+        "бледно-дубовая висячая табличка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства pale oak; добывается топором."
+    },
+    {
+      "id": "pale_oak_boat",
+      "name": "Бледно-дубовая лодка",
+      "aliases": [
+        "pale_oak_boat",
+        "бледно-дубовая лодка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства pale oak; добывается топором."
+    },
+    {
+      "id": "pale_oak_sapling",
+      "name": "Бледно-дубовый саженец",
+      "aliases": [
+        "pale_oak_sapling",
+        "бледно-дубовый саженец"
+      ],
+      "category": "растение",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства pale oak; добывается топором."
+    },
+    {
+      "id": "crimson_planks",
+      "name": "Багровые доски",
+      "aliases": [
+        "crimson_planks",
+        "багровые доски"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства crimson; добывается топором."
+    },
+    {
+      "id": "crimson_stem",
+      "name": "Багровый стебель",
+      "aliases": [
+        "crimson_stem",
+        "багровый стебель"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства crimson; добывается топором."
+    },
+    {
+      "id": "stripped_crimson_stem",
+      "name": "Обтёсанный багровый стебель",
+      "aliases": [
+        "stripped_crimson_stem",
+        "обтёсанный багровый стебель"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства crimson; добывается топором."
+    },
+    {
+      "id": "crimson_hyphae",
+      "name": "Багровые гифы",
+      "aliases": [
+        "crimson_hyphae",
+        "багровые гифы"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства crimson; добывается топором."
+    },
+    {
+      "id": "stripped_crimson_hyphae",
+      "name": "Обтёсанные багровые гифы",
+      "aliases": [
+        "stripped_crimson_hyphae",
+        "обтёсанные багровые гифы"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства crimson; добывается топором."
+    },
+    {
+      "id": "crimson_slab",
+      "name": "Багровая плита",
+      "aliases": [
+        "crimson_slab",
+        "багровая плита"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства crimson; добывается топором."
+    },
+    {
+      "id": "crimson_stairs",
+      "name": "Багровые ступеньки",
+      "aliases": [
+        "crimson_stairs",
+        "багровые ступеньки"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства crimson; добывается топором."
+    },
+    {
+      "id": "crimson_fence",
+      "name": "Багровый забор",
+      "aliases": [
+        "crimson_fence",
+        "багровый забор"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства crimson; добывается топором."
+    },
+    {
+      "id": "crimson_fence_gate",
+      "name": "Багровые ворота",
+      "aliases": [
+        "crimson_fence_gate",
+        "багровые ворота"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства crimson; добывается топором."
+    },
+    {
+      "id": "crimson_door",
+      "name": "Багровая дверь",
+      "aliases": [
+        "crimson_door",
+        "багровая дверь"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства crimson; добывается топором."
+    },
+    {
+      "id": "crimson_trapdoor",
+      "name": "Багровый люк",
+      "aliases": [
+        "crimson_trapdoor",
+        "багровый люк"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства crimson; добывается топором."
+    },
+    {
+      "id": "crimson_button",
+      "name": "Багровая кнопка",
+      "aliases": [
+        "crimson_button",
+        "багровая кнопка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства crimson; добывается топором."
+    },
+    {
+      "id": "crimson_pressure_plate",
+      "name": "Багровая плита давления",
+      "aliases": [
+        "crimson_pressure_plate",
+        "багровая плита давления"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства crimson; добывается топором."
+    },
+    {
+      "id": "crimson_sign",
+      "name": "Багровая табличка",
+      "aliases": [
+        "crimson_sign",
+        "багровая табличка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства crimson; добывается топором."
+    },
+    {
+      "id": "crimson_hanging_sign",
+      "name": "Багровая висячая табличка",
+      "aliases": [
+        "crimson_hanging_sign",
+        "багровая висячая табличка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства crimson; добывается топором."
+    },
+    {
+      "id": "warped_planks",
+      "name": "Искажённые доски",
+      "aliases": [
+        "warped_planks",
+        "искажённые доски"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства warped; добывается топором."
+    },
+    {
+      "id": "warped_stem",
+      "name": "Искажённый стебель",
+      "aliases": [
+        "warped_stem",
+        "искажённый стебель"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства warped; добывается топором."
+    },
+    {
+      "id": "stripped_warped_stem",
+      "name": "Обтёсанный искажённый стебель",
+      "aliases": [
+        "stripped_warped_stem",
+        "обтёсанный искажённый стебель"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства warped; добывается топором."
+    },
+    {
+      "id": "warped_hyphae",
+      "name": "Искажённые гифы",
+      "aliases": [
+        "warped_hyphae",
+        "искажённые гифы"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства warped; добывается топором."
+    },
+    {
+      "id": "stripped_warped_hyphae",
+      "name": "Обтёсанные искажённые гифы",
+      "aliases": [
+        "stripped_warped_hyphae",
+        "обтёсанные искажённые гифы"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства warped; добывается топором."
+    },
+    {
+      "id": "warped_slab",
+      "name": "Искажённая плита",
+      "aliases": [
+        "warped_slab",
+        "искажённая плита"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства warped; добывается топором."
+    },
+    {
+      "id": "warped_stairs",
+      "name": "Искажённые ступеньки",
+      "aliases": [
+        "warped_stairs",
+        "искажённые ступеньки"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства warped; добывается топором."
+    },
+    {
+      "id": "warped_fence",
+      "name": "Искажённый забор",
+      "aliases": [
+        "warped_fence",
+        "искажённый забор"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства warped; добывается топором."
+    },
+    {
+      "id": "warped_fence_gate",
+      "name": "Искажённые ворота",
+      "aliases": [
+        "warped_fence_gate",
+        "искажённые ворота"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства warped; добывается топором."
+    },
+    {
+      "id": "warped_door",
+      "name": "Искажённая дверь",
+      "aliases": [
+        "warped_door",
+        "искажённая дверь"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства warped; добывается топором."
+    },
+    {
+      "id": "warped_trapdoor",
+      "name": "Искажённый люк",
+      "aliases": [
+        "warped_trapdoor",
+        "искажённый люк"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства warped; добывается топором."
+    },
+    {
+      "id": "warped_button",
+      "name": "Искажённая кнопка",
+      "aliases": [
+        "warped_button",
+        "искажённая кнопка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства warped; добывается топором."
+    },
+    {
+      "id": "warped_pressure_plate",
+      "name": "Искажённая плита давления",
+      "aliases": [
+        "warped_pressure_plate",
+        "искажённая плита давления"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства warped; добывается топором."
+    },
+    {
+      "id": "warped_sign",
+      "name": "Искажённая табличка",
+      "aliases": [
+        "warped_sign",
+        "искажённая табличка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства warped; добывается топором."
+    },
+    {
+      "id": "warped_hanging_sign",
+      "name": "Искажённая висячая табличка",
+      "aliases": [
+        "warped_hanging_sign",
+        "искажённая висячая табличка"
+      ],
+      "category": "древесный",
+      "hardness": "низкая",
+      "tool": "топор",
+      "trait": "Часть семейства warped; добывается топором."
+    },
+    {
+      "id": "white_concrete_powder",
+      "name": "Белый порошок бетона",
+      "aliases": [
+        "white_concrete_powder",
+        "белый порошок бетона"
+      ],
+      "category": "строительный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета белый."
+    },
+    {
+      "id": "white_glazed_terracotta",
+      "name": "Белая глазурованная терракота",
+      "aliases": [
+        "white_glazed_terracotta",
+        "белая глазурованная терракота"
+      ],
+      "category": "декор",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета белый."
+    },
+    {
+      "id": "white_shulker_box",
+      "name": "Белый шалкер-бокс",
+      "aliases": [
+        "white_shulker_box",
+        "белый шалкер-бокс"
+      ],
+      "category": "хранение",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета белый."
+    },
+    {
+      "id": "white_banner",
+      "name": "Белый флаг",
+      "aliases": [
+        "white_banner",
+        "белый флаг"
+      ],
+      "category": "декор",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета белый."
+    },
+    {
+      "id": "orange_concrete_powder",
+      "name": "Оранжевый порошок бетона",
+      "aliases": [
+        "orange_concrete_powder",
+        "оранжевый порошок бетона"
+      ],
+      "category": "строительный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета оранжевый."
+    },
+    {
+      "id": "orange_glazed_terracotta",
+      "name": "Оранжевая глазурованная терракота",
+      "aliases": [
+        "orange_glazed_terracotta",
+        "оранжевая глазурованная терракота"
+      ],
+      "category": "декор",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета оранжевый."
+    },
+    {
+      "id": "orange_shulker_box",
+      "name": "Оранжевый шалкер-бокс",
+      "aliases": [
+        "orange_shulker_box",
+        "оранжевый шалкер-бокс"
+      ],
+      "category": "хранение",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета оранжевый."
+    },
+    {
+      "id": "orange_banner",
+      "name": "Оранжевый флаг",
+      "aliases": [
+        "orange_banner",
+        "оранжевый флаг"
+      ],
+      "category": "декор",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета оранжевый."
+    },
+    {
+      "id": "magenta_concrete_powder",
+      "name": "Пурпурный порошок бетона",
+      "aliases": [
+        "magenta_concrete_powder",
+        "пурпурный порошок бетона"
+      ],
+      "category": "строительный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета пурпурный."
+    },
+    {
+      "id": "magenta_glazed_terracotta",
+      "name": "Пурпурная глазурованная терракота",
+      "aliases": [
+        "magenta_glazed_terracotta",
+        "пурпурная глазурованная терракота"
+      ],
+      "category": "декор",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета пурпурный."
+    },
+    {
+      "id": "magenta_shulker_box",
+      "name": "Пурпурный шалкер-бокс",
+      "aliases": [
+        "magenta_shulker_box",
+        "пурпурный шалкер-бокс"
+      ],
+      "category": "хранение",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета пурпурный."
+    },
+    {
+      "id": "magenta_banner",
+      "name": "Пурпурный флаг",
+      "aliases": [
+        "magenta_banner",
+        "пурпурный флаг"
+      ],
+      "category": "декор",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета пурпурный."
+    },
+    {
+      "id": "light_blue_concrete_powder",
+      "name": "Светло-голубой порошок бетона",
+      "aliases": [
+        "light_blue_concrete_powder",
+        "светло-голубой порошок бетона"
+      ],
+      "category": "строительный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета светло-голубой."
+    },
+    {
+      "id": "light_blue_glazed_terracotta",
+      "name": "Светло-голубая глазурованная терракота",
+      "aliases": [
+        "light_blue_glazed_terracotta",
+        "светло-голубая глазурованная терракота"
+      ],
+      "category": "декор",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета светло-голубой."
+    },
+    {
+      "id": "light_blue_shulker_box",
+      "name": "Светло-голубой шалкер-бокс",
+      "aliases": [
+        "light_blue_shulker_box",
+        "светло-голубой шалкер-бокс"
+      ],
+      "category": "хранение",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета светло-голубой."
+    },
+    {
+      "id": "light_blue_banner",
+      "name": "Светло-голубой флаг",
+      "aliases": [
+        "light_blue_banner",
+        "светло-голубой флаг"
+      ],
+      "category": "декор",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета светло-голубой."
+    },
+    {
+      "id": "yellow_concrete_powder",
+      "name": "Жёлтый порошок бетона",
+      "aliases": [
+        "yellow_concrete_powder",
+        "жёлтый порошок бетона"
+      ],
+      "category": "строительный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета жёлтый."
+    },
+    {
+      "id": "yellow_glazed_terracotta",
+      "name": "Жёлтая глазурованная терракота",
+      "aliases": [
+        "yellow_glazed_terracotta",
+        "жёлтая глазурованная терракота"
+      ],
+      "category": "декор",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета жёлтый."
+    },
+    {
+      "id": "yellow_shulker_box",
+      "name": "Жёлтый шалкер-бокс",
+      "aliases": [
+        "yellow_shulker_box",
+        "жёлтый шалкер-бокс"
+      ],
+      "category": "хранение",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета жёлтый."
+    },
+    {
+      "id": "yellow_banner",
+      "name": "Жёлтый флаг",
+      "aliases": [
+        "yellow_banner",
+        "жёлтый флаг"
+      ],
+      "category": "декор",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета жёлтый."
+    },
+    {
+      "id": "lime_concrete_powder",
+      "name": "Лаймовый порошок бетона",
+      "aliases": [
+        "lime_concrete_powder",
+        "лаймовый порошок бетона"
+      ],
+      "category": "строительный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета лаймовый."
+    },
+    {
+      "id": "lime_glazed_terracotta",
+      "name": "Лаймовая глазурованная терракота",
+      "aliases": [
+        "lime_glazed_terracotta",
+        "лаймовая глазурованная терракота"
+      ],
+      "category": "декор",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета лаймовый."
+    },
+    {
+      "id": "lime_shulker_box",
+      "name": "Лаймовый шалкер-бокс",
+      "aliases": [
+        "lime_shulker_box",
+        "лаймовый шалкер-бокс"
+      ],
+      "category": "хранение",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета лаймовый."
+    },
+    {
+      "id": "lime_banner",
+      "name": "Лаймовый флаг",
+      "aliases": [
+        "lime_banner",
+        "лаймовый флаг"
+      ],
+      "category": "декор",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета лаймовый."
+    },
+    {
+      "id": "pink_concrete_powder",
+      "name": "Розовый порошок бетона",
+      "aliases": [
+        "pink_concrete_powder",
+        "розовый порошок бетона"
+      ],
+      "category": "строительный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета розовый."
+    },
+    {
+      "id": "pink_glazed_terracotta",
+      "name": "Розовая глазурованная терракота",
+      "aliases": [
+        "pink_glazed_terracotta",
+        "розовая глазурованная терракота"
+      ],
+      "category": "декор",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета розовый."
+    },
+    {
+      "id": "pink_shulker_box",
+      "name": "Розовый шалкер-бокс",
+      "aliases": [
+        "pink_shulker_box",
+        "розовый шалкер-бокс"
+      ],
+      "category": "хранение",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета розовый."
+    },
+    {
+      "id": "pink_banner",
+      "name": "Розовый флаг",
+      "aliases": [
+        "pink_banner",
+        "розовый флаг"
+      ],
+      "category": "декор",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета розовый."
+    },
+    {
+      "id": "gray_concrete_powder",
+      "name": "Серый порошок бетона",
+      "aliases": [
+        "gray_concrete_powder",
+        "серый порошок бетона"
+      ],
+      "category": "строительный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета серый."
+    },
+    {
+      "id": "gray_glazed_terracotta",
+      "name": "Серая глазурованная терракота",
+      "aliases": [
+        "gray_glazed_terracotta",
+        "серая глазурованная терракота"
+      ],
+      "category": "декор",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета серый."
+    },
+    {
+      "id": "gray_shulker_box",
+      "name": "Серый шалкер-бокс",
+      "aliases": [
+        "gray_shulker_box",
+        "серый шалкер-бокс"
+      ],
+      "category": "хранение",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета серый."
+    },
+    {
+      "id": "gray_banner",
+      "name": "Серый флаг",
+      "aliases": [
+        "gray_banner",
+        "серый флаг"
+      ],
+      "category": "декор",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета серый."
+    },
+    {
+      "id": "light_gray_concrete_powder",
+      "name": "Светло-серый порошок бетона",
+      "aliases": [
+        "light_gray_concrete_powder",
+        "светло-серый порошок бетона"
+      ],
+      "category": "строительный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета светло-серый."
+    },
+    {
+      "id": "light_gray_glazed_terracotta",
+      "name": "Светло-серая глазурованная терракота",
+      "aliases": [
+        "light_gray_glazed_terracotta",
+        "светло-серая глазурованная терракота"
+      ],
+      "category": "декор",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета светло-серый."
+    },
+    {
+      "id": "light_gray_shulker_box",
+      "name": "Светло-серый шалкер-бокс",
+      "aliases": [
+        "light_gray_shulker_box",
+        "светло-серый шалкер-бокс"
+      ],
+      "category": "хранение",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета светло-серый."
+    },
+    {
+      "id": "light_gray_banner",
+      "name": "Светло-серый флаг",
+      "aliases": [
+        "light_gray_banner",
+        "светло-серый флаг"
+      ],
+      "category": "декор",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета светло-серый."
+    },
+    {
+      "id": "cyan_concrete_powder",
+      "name": "Бирюзовый порошок бетона",
+      "aliases": [
+        "cyan_concrete_powder",
+        "бирюзовый порошок бетона"
+      ],
+      "category": "строительный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета бирюзовый."
+    },
+    {
+      "id": "cyan_glazed_terracotta",
+      "name": "Бирюзовая глазурованная терракота",
+      "aliases": [
+        "cyan_glazed_terracotta",
+        "бирюзовая глазурованная терракота"
+      ],
+      "category": "декор",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета бирюзовый."
+    },
+    {
+      "id": "cyan_shulker_box",
+      "name": "Бирюзовый шалкер-бокс",
+      "aliases": [
+        "cyan_shulker_box",
+        "бирюзовый шалкер-бокс"
+      ],
+      "category": "хранение",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета бирюзовый."
+    },
+    {
+      "id": "cyan_banner",
+      "name": "Бирюзовый флаг",
+      "aliases": [
+        "cyan_banner",
+        "бирюзовый флаг"
+      ],
+      "category": "декор",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета бирюзовый."
+    },
+    {
+      "id": "purple_concrete_powder",
+      "name": "Фиолетовый порошок бетона",
+      "aliases": [
+        "purple_concrete_powder",
+        "фиолетовый порошок бетона"
+      ],
+      "category": "строительный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета фиолетовый."
+    },
+    {
+      "id": "purple_glazed_terracotta",
+      "name": "Фиолетовая глазурованная терракота",
+      "aliases": [
+        "purple_glazed_terracotta",
+        "фиолетовая глазурованная терракота"
+      ],
+      "category": "декор",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета фиолетовый."
+    },
+    {
+      "id": "purple_shulker_box",
+      "name": "Фиолетовый шалкер-бокс",
+      "aliases": [
+        "purple_shulker_box",
+        "фиолетовый шалкер-бокс"
+      ],
+      "category": "хранение",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета фиолетовый."
+    },
+    {
+      "id": "purple_banner",
+      "name": "Фиолетовый флаг",
+      "aliases": [
+        "purple_banner",
+        "фиолетовый флаг"
+      ],
+      "category": "декор",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета фиолетовый."
+    },
+    {
+      "id": "blue_concrete_powder",
+      "name": "Синий порошок бетона",
+      "aliases": [
+        "blue_concrete_powder",
+        "синий порошок бетона"
+      ],
+      "category": "строительный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета синий."
+    },
+    {
+      "id": "blue_glazed_terracotta",
+      "name": "Синяя глазурованная терракота",
+      "aliases": [
+        "blue_glazed_terracotta",
+        "синяя глазурованная терракота"
+      ],
+      "category": "декор",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета синий."
+    },
+    {
+      "id": "blue_shulker_box",
+      "name": "Синий шалкер-бокс",
+      "aliases": [
+        "blue_shulker_box",
+        "синий шалкер-бокс"
+      ],
+      "category": "хранение",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета синий."
+    },
+    {
+      "id": "blue_banner",
+      "name": "Синий флаг",
+      "aliases": [
+        "blue_banner",
+        "синий флаг"
+      ],
+      "category": "декор",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета синий."
+    },
+    {
+      "id": "brown_concrete_powder",
+      "name": "Коричневый порошок бетона",
+      "aliases": [
+        "brown_concrete_powder",
+        "коричневый порошок бетона"
+      ],
+      "category": "строительный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета коричневый."
+    },
+    {
+      "id": "brown_glazed_terracotta",
+      "name": "Коричневая глазурованная терракота",
+      "aliases": [
+        "brown_glazed_terracotta",
+        "коричневая глазурованная терракота"
+      ],
+      "category": "декор",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета коричневый."
+    },
+    {
+      "id": "brown_shulker_box",
+      "name": "Коричневый шалкер-бокс",
+      "aliases": [
+        "brown_shulker_box",
+        "коричневый шалкер-бокс"
+      ],
+      "category": "хранение",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета коричневый."
+    },
+    {
+      "id": "brown_banner",
+      "name": "Коричневый флаг",
+      "aliases": [
+        "brown_banner",
+        "коричневый флаг"
+      ],
+      "category": "декор",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета коричневый."
+    },
+    {
+      "id": "green_concrete_powder",
+      "name": "Зелёный порошок бетона",
+      "aliases": [
+        "green_concrete_powder",
+        "зелёный порошок бетона"
+      ],
+      "category": "строительный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета зелёный."
+    },
+    {
+      "id": "green_glazed_terracotta",
+      "name": "Зелёная глазурованная терракота",
+      "aliases": [
+        "green_glazed_terracotta",
+        "зелёная глазурованная терракота"
+      ],
+      "category": "декор",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета зелёный."
+    },
+    {
+      "id": "green_shulker_box",
+      "name": "Зелёный шалкер-бокс",
+      "aliases": [
+        "green_shulker_box",
+        "зелёный шалкер-бокс"
+      ],
+      "category": "хранение",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета зелёный."
+    },
+    {
+      "id": "green_banner",
+      "name": "Зелёный флаг",
+      "aliases": [
+        "green_banner",
+        "зелёный флаг"
+      ],
+      "category": "декор",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета зелёный."
+    },
+    {
+      "id": "red_concrete_powder",
+      "name": "Красный порошок бетона",
+      "aliases": [
+        "red_concrete_powder",
+        "красный порошок бетона"
+      ],
+      "category": "строительный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета красный."
+    },
+    {
+      "id": "red_glazed_terracotta",
+      "name": "Красная глазурованная терракота",
+      "aliases": [
+        "red_glazed_terracotta",
+        "красная глазурованная терракота"
+      ],
+      "category": "декор",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета красный."
+    },
+    {
+      "id": "red_shulker_box",
+      "name": "Красный шалкер-бокс",
+      "aliases": [
+        "red_shulker_box",
+        "красный шалкер-бокс"
+      ],
+      "category": "хранение",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета красный."
+    },
+    {
+      "id": "red_banner",
+      "name": "Красный флаг",
+      "aliases": [
+        "red_banner",
+        "красный флаг"
+      ],
+      "category": "декор",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета красный."
+    },
+    {
+      "id": "black_concrete_powder",
+      "name": "Чёрный порошок бетона",
+      "aliases": [
+        "black_concrete_powder",
+        "чёрный порошок бетона"
+      ],
+      "category": "строительный",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета чёрный."
+    },
+    {
+      "id": "black_glazed_terracotta",
+      "name": "Чёрная глазурованная терракота",
+      "aliases": [
+        "black_glazed_terracotta",
+        "чёрная глазурованная терракота"
+      ],
+      "category": "декор",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета чёрный."
+    },
+    {
+      "id": "black_shulker_box",
+      "name": "Чёрный шалкер-бокс",
+      "aliases": [
+        "black_shulker_box",
+        "чёрный шалкер-бокс"
+      ],
+      "category": "хранение",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета чёрный."
+    },
+    {
+      "id": "black_banner",
+      "name": "Чёрный флаг",
+      "aliases": [
+        "black_banner",
+        "чёрный флаг"
+      ],
+      "category": "декор",
+      "hardness": "низкая",
+      "tool": "кирка",
+      "trait": "Окрашенный блок цвета чёрный."
     }
   ],
   "recipes": [
@@ -10615,6 +18975,2356 @@ export default {
         "Бумага",
         "Железный слиток"
       ]
+    },
+    {
+      "id": "oak_fence_gate_recipe",
+      "name": "Дубовые ворота",
+      "aliases": [
+        "oak_fence_gate",
+        "дубовые ворота",
+        "дубовые_ворота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Oak_Fence_Gate.png",
+      "ingredients": [
+        "Дубовые доски",
+        "Палка",
+        "Дубовые доски"
+      ]
+    },
+    {
+      "id": "oak_trapdoor_recipe",
+      "name": "Дубовый люк",
+      "aliases": [
+        "oak_trapdoor",
+        "дубовый люк",
+        "дубовый_люк"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Oak_Trapdoor.png",
+      "ingredients": [
+        "Дубовые доски",
+        "Дубовые доски",
+        "Дубовые доски",
+        "Дубовые доски",
+        "Дубовые доски",
+        "Дубовые доски"
+      ]
+    },
+    {
+      "id": "oak_button_recipe",
+      "name": "Дубовая кнопка",
+      "aliases": [
+        "oak_button",
+        "дубовая кнопка",
+        "дубовая_кнопка"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Oak_Button.png",
+      "ingredients": [
+        "Дубовые доски"
+      ]
+    },
+    {
+      "id": "oak_pressure_plate_recipe",
+      "name": "Дубовая плита давления",
+      "aliases": [
+        "oak_pressure_plate",
+        "дубовая плита давления",
+        "дубовая_плита_давления"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Oak_Pressure_Plate.png",
+      "ingredients": [
+        "Дубовые доски",
+        "Дубовые доски"
+      ]
+    },
+    {
+      "id": "oak_sign_recipe",
+      "name": "Дубовая табличка",
+      "aliases": [
+        "oak_sign",
+        "дубовая табличка",
+        "дубовая_табличка"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Oak_Sign.png",
+      "ingredients": [
+        "Дубовые доски",
+        "Палка"
+      ]
+    },
+    {
+      "id": "spruce_fence_gate_recipe",
+      "name": "Еловые ворота",
+      "aliases": [
+        "spruce_fence_gate",
+        "еловые ворота",
+        "еловые_ворота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Spruce_Fence_Gate.png",
+      "ingredients": [
+        "Еловые доски",
+        "Палка",
+        "Еловые доски"
+      ]
+    },
+    {
+      "id": "spruce_trapdoor_recipe",
+      "name": "Еловый люк",
+      "aliases": [
+        "spruce_trapdoor",
+        "еловый люк",
+        "еловый_люк"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Spruce_Trapdoor.png",
+      "ingredients": [
+        "Еловые доски",
+        "Еловые доски",
+        "Еловые доски",
+        "Еловые доски",
+        "Еловые доски",
+        "Еловые доски"
+      ]
+    },
+    {
+      "id": "spruce_button_recipe",
+      "name": "Еловая кнопка",
+      "aliases": [
+        "spruce_button",
+        "еловая кнопка",
+        "еловая_кнопка"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Spruce_Button.png",
+      "ingredients": [
+        "Еловые доски"
+      ]
+    },
+    {
+      "id": "spruce_pressure_plate_recipe",
+      "name": "Еловая плита давления",
+      "aliases": [
+        "spruce_pressure_plate",
+        "еловая плита давления",
+        "еловая_плита_давления"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Spruce_Pressure_Plate.png",
+      "ingredients": [
+        "Еловые доски",
+        "Еловые доски"
+      ]
+    },
+    {
+      "id": "spruce_sign_recipe",
+      "name": "Еловая табличка",
+      "aliases": [
+        "spruce_sign",
+        "еловая табличка",
+        "еловая_табличка"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Spruce_Sign.png",
+      "ingredients": [
+        "Еловые доски",
+        "Палка"
+      ]
+    },
+    {
+      "id": "birch_fence_gate_recipe",
+      "name": "Берёзовые ворота",
+      "aliases": [
+        "birch_fence_gate",
+        "берёзовые ворота",
+        "берёзовые_ворота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Birch_Fence_Gate.png",
+      "ingredients": [
+        "Берёзовые доски",
+        "Палка",
+        "Берёзовые доски"
+      ]
+    },
+    {
+      "id": "birch_trapdoor_recipe",
+      "name": "Берёзовый люк",
+      "aliases": [
+        "birch_trapdoor",
+        "берёзовый люк",
+        "берёзовый_люк"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Birch_Trapdoor.png",
+      "ingredients": [
+        "Берёзовые доски",
+        "Берёзовые доски",
+        "Берёзовые доски",
+        "Берёзовые доски",
+        "Берёзовые доски",
+        "Берёзовые доски"
+      ]
+    },
+    {
+      "id": "birch_button_recipe",
+      "name": "Берёзовая кнопка",
+      "aliases": [
+        "birch_button",
+        "берёзовая кнопка",
+        "берёзовая_кнопка"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Birch_Button.png",
+      "ingredients": [
+        "Берёзовые доски"
+      ]
+    },
+    {
+      "id": "birch_pressure_plate_recipe",
+      "name": "Берёзовая плита давления",
+      "aliases": [
+        "birch_pressure_plate",
+        "берёзовая плита давления",
+        "берёзовая_плита_давления"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Birch_Pressure_Plate.png",
+      "ingredients": [
+        "Берёзовые доски",
+        "Берёзовые доски"
+      ]
+    },
+    {
+      "id": "birch_sign_recipe",
+      "name": "Берёзовая табличка",
+      "aliases": [
+        "birch_sign",
+        "берёзовая табличка",
+        "берёзовая_табличка"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Birch_Sign.png",
+      "ingredients": [
+        "Берёзовые доски",
+        "Палка"
+      ]
+    },
+    {
+      "id": "jungle_fence_gate_recipe",
+      "name": "Тропические ворота",
+      "aliases": [
+        "jungle_fence_gate",
+        "тропические ворота",
+        "тропические_ворота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Jungle_Fence_Gate.png",
+      "ingredients": [
+        "Тропические доски",
+        "Палка",
+        "Тропические доски"
+      ]
+    },
+    {
+      "id": "jungle_trapdoor_recipe",
+      "name": "Тропический люк",
+      "aliases": [
+        "jungle_trapdoor",
+        "тропический люк",
+        "тропический_люк"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Jungle_Trapdoor.png",
+      "ingredients": [
+        "Тропические доски",
+        "Тропические доски",
+        "Тропические доски",
+        "Тропические доски",
+        "Тропические доски",
+        "Тропические доски"
+      ]
+    },
+    {
+      "id": "jungle_button_recipe",
+      "name": "Тропическая кнопка",
+      "aliases": [
+        "jungle_button",
+        "тропическая кнопка",
+        "тропическая_кнопка"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Jungle_Button.png",
+      "ingredients": [
+        "Тропические доски"
+      ]
+    },
+    {
+      "id": "jungle_pressure_plate_recipe",
+      "name": "Тропическая плита давления",
+      "aliases": [
+        "jungle_pressure_plate",
+        "тропическая плита давления",
+        "тропическая_плита_давления"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Jungle_Pressure_Plate.png",
+      "ingredients": [
+        "Тропические доски",
+        "Тропические доски"
+      ]
+    },
+    {
+      "id": "jungle_sign_recipe",
+      "name": "Тропическая табличка",
+      "aliases": [
+        "jungle_sign",
+        "тропическая табличка",
+        "тропическая_табличка"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Jungle_Sign.png",
+      "ingredients": [
+        "Тропические доски",
+        "Палка"
+      ]
+    },
+    {
+      "id": "acacia_fence_gate_recipe",
+      "name": "Акациевые ворота",
+      "aliases": [
+        "acacia_fence_gate",
+        "акациевые ворота",
+        "акациевые_ворота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Acacia_Fence_Gate.png",
+      "ingredients": [
+        "Акациевые доски",
+        "Палка",
+        "Акациевые доски"
+      ]
+    },
+    {
+      "id": "acacia_trapdoor_recipe",
+      "name": "Акациевый люк",
+      "aliases": [
+        "acacia_trapdoor",
+        "акациевый люк",
+        "акациевый_люк"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Acacia_Trapdoor.png",
+      "ingredients": [
+        "Акациевые доски",
+        "Акациевые доски",
+        "Акациевые доски",
+        "Акациевые доски",
+        "Акациевые доски",
+        "Акациевые доски"
+      ]
+    },
+    {
+      "id": "acacia_button_recipe",
+      "name": "Акациевая кнопка",
+      "aliases": [
+        "acacia_button",
+        "акациевая кнопка",
+        "акациевая_кнопка"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Acacia_Button.png",
+      "ingredients": [
+        "Акациевые доски"
+      ]
+    },
+    {
+      "id": "acacia_pressure_plate_recipe",
+      "name": "Акациевая плита давления",
+      "aliases": [
+        "acacia_pressure_plate",
+        "акациевая плита давления",
+        "акациевая_плита_давления"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Acacia_Pressure_Plate.png",
+      "ingredients": [
+        "Акациевые доски",
+        "Акациевые доски"
+      ]
+    },
+    {
+      "id": "acacia_sign_recipe",
+      "name": "Акациевая табличка",
+      "aliases": [
+        "acacia_sign",
+        "акациевая табличка",
+        "акациевая_табличка"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Acacia_Sign.png",
+      "ingredients": [
+        "Акациевые доски",
+        "Палка"
+      ]
+    },
+    {
+      "id": "dark_oak_fence_gate_recipe",
+      "name": "Тёмно-дубовые ворота",
+      "aliases": [
+        "dark_oak_fence_gate",
+        "тёмно-дубовые ворота",
+        "тёмно-дубовые_ворота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Dark_Oak_Fence_Gate.png",
+      "ingredients": [
+        "Тёмно-дубовые доски",
+        "Палка",
+        "Тёмно-дубовые доски"
+      ]
+    },
+    {
+      "id": "dark_oak_trapdoor_recipe",
+      "name": "Тёмно-дубовый люк",
+      "aliases": [
+        "dark_oak_trapdoor",
+        "тёмно-дубовый люк",
+        "тёмно-дубовый_люк"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Dark_Oak_Trapdoor.png",
+      "ingredients": [
+        "Тёмно-дубовые доски",
+        "Тёмно-дубовые доски",
+        "Тёмно-дубовые доски",
+        "Тёмно-дубовые доски",
+        "Тёмно-дубовые доски",
+        "Тёмно-дубовые доски"
+      ]
+    },
+    {
+      "id": "dark_oak_button_recipe",
+      "name": "Тёмно-дубовая кнопка",
+      "aliases": [
+        "dark_oak_button",
+        "тёмно-дубовая кнопка",
+        "тёмно-дубовая_кнопка"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Dark_Oak_Button.png",
+      "ingredients": [
+        "Тёмно-дубовые доски"
+      ]
+    },
+    {
+      "id": "dark_oak_pressure_plate_recipe",
+      "name": "Тёмно-дубовая плита давления",
+      "aliases": [
+        "dark_oak_pressure_plate",
+        "тёмно-дубовая плита давления",
+        "тёмно-дубовая_плита_давления"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Dark_Oak_Pressure_Plate.png",
+      "ingredients": [
+        "Тёмно-дубовые доски",
+        "Тёмно-дубовые доски"
+      ]
+    },
+    {
+      "id": "dark_oak_sign_recipe",
+      "name": "Тёмно-дубовая табличка",
+      "aliases": [
+        "dark_oak_sign",
+        "тёмно-дубовая табличка",
+        "тёмно-дубовая_табличка"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Dark_Oak_Sign.png",
+      "ingredients": [
+        "Тёмно-дубовые доски",
+        "Палка"
+      ]
+    },
+    {
+      "id": "mangrove_fence_gate_recipe",
+      "name": "Мангровые ворота",
+      "aliases": [
+        "mangrove_fence_gate",
+        "мангровые ворота",
+        "мангровые_ворота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Mangrove_Fence_Gate.png",
+      "ingredients": [
+        "Мангровые доски",
+        "Палка",
+        "Мангровые доски"
+      ]
+    },
+    {
+      "id": "mangrove_trapdoor_recipe",
+      "name": "Мангровый люк",
+      "aliases": [
+        "mangrove_trapdoor",
+        "мангровый люк",
+        "мангровый_люк"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Mangrove_Trapdoor.png",
+      "ingredients": [
+        "Мангровые доски",
+        "Мангровые доски",
+        "Мангровые доски",
+        "Мангровые доски",
+        "Мангровые доски",
+        "Мангровые доски"
+      ]
+    },
+    {
+      "id": "mangrove_button_recipe",
+      "name": "Мангровая кнопка",
+      "aliases": [
+        "mangrove_button",
+        "мангровая кнопка",
+        "мангровая_кнопка"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Mangrove_Button.png",
+      "ingredients": [
+        "Мангровые доски"
+      ]
+    },
+    {
+      "id": "mangrove_pressure_plate_recipe",
+      "name": "Мангровая плита давления",
+      "aliases": [
+        "mangrove_pressure_plate",
+        "мангровая плита давления",
+        "мангровая_плита_давления"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Mangrove_Pressure_Plate.png",
+      "ingredients": [
+        "Мангровые доски",
+        "Мангровые доски"
+      ]
+    },
+    {
+      "id": "mangrove_sign_recipe",
+      "name": "Мангровая табличка",
+      "aliases": [
+        "mangrove_sign",
+        "мангровая табличка",
+        "мангровая_табличка"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Mangrove_Sign.png",
+      "ingredients": [
+        "Мангровые доски",
+        "Палка"
+      ]
+    },
+    {
+      "id": "cherry_fence_gate_recipe",
+      "name": "Вишнёвые ворота",
+      "aliases": [
+        "cherry_fence_gate",
+        "вишнёвые ворота",
+        "вишнёвые_ворота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Cherry_Fence_Gate.png",
+      "ingredients": [
+        "Вишнёвые доски",
+        "Палка",
+        "Вишнёвые доски"
+      ]
+    },
+    {
+      "id": "cherry_trapdoor_recipe",
+      "name": "Вишнёвый люк",
+      "aliases": [
+        "cherry_trapdoor",
+        "вишнёвый люк",
+        "вишнёвый_люк"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Cherry_Trapdoor.png",
+      "ingredients": [
+        "Вишнёвые доски",
+        "Вишнёвые доски",
+        "Вишнёвые доски",
+        "Вишнёвые доски",
+        "Вишнёвые доски",
+        "Вишнёвые доски"
+      ]
+    },
+    {
+      "id": "cherry_button_recipe",
+      "name": "Вишнёвая кнопка",
+      "aliases": [
+        "cherry_button",
+        "вишнёвая кнопка",
+        "вишнёвая_кнопка"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Cherry_Button.png",
+      "ingredients": [
+        "Вишнёвые доски"
+      ]
+    },
+    {
+      "id": "cherry_pressure_plate_recipe",
+      "name": "Вишнёвая плита давления",
+      "aliases": [
+        "cherry_pressure_plate",
+        "вишнёвая плита давления",
+        "вишнёвая_плита_давления"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Cherry_Pressure_Plate.png",
+      "ingredients": [
+        "Вишнёвые доски",
+        "Вишнёвые доски"
+      ]
+    },
+    {
+      "id": "cherry_sign_recipe",
+      "name": "Вишнёвая табличка",
+      "aliases": [
+        "cherry_sign",
+        "вишнёвая табличка",
+        "вишнёвая_табличка"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Cherry_Sign.png",
+      "ingredients": [
+        "Вишнёвые доски",
+        "Палка"
+      ]
+    },
+    {
+      "id": "pale_oak_fence_gate_recipe",
+      "name": "Бледно-дубовые ворота",
+      "aliases": [
+        "pale_oak_fence_gate",
+        "бледно-дубовые ворота",
+        "бледно-дубовые_ворота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Pale_Oak_Fence_Gate.png",
+      "ingredients": [
+        "Бледно-дубовые доски",
+        "Палка",
+        "Бледно-дубовые доски"
+      ]
+    },
+    {
+      "id": "pale_oak_trapdoor_recipe",
+      "name": "Бледно-дубовый люк",
+      "aliases": [
+        "pale_oak_trapdoor",
+        "бледно-дубовый люк",
+        "бледно-дубовый_люк"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Pale_Oak_Trapdoor.png",
+      "ingredients": [
+        "Бледно-дубовые доски",
+        "Бледно-дубовые доски",
+        "Бледно-дубовые доски",
+        "Бледно-дубовые доски",
+        "Бледно-дубовые доски",
+        "Бледно-дубовые доски"
+      ]
+    },
+    {
+      "id": "pale_oak_button_recipe",
+      "name": "Бледно-дубовая кнопка",
+      "aliases": [
+        "pale_oak_button",
+        "бледно-дубовая кнопка",
+        "бледно-дубовая_кнопка"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Pale_Oak_Button.png",
+      "ingredients": [
+        "Бледно-дубовые доски"
+      ]
+    },
+    {
+      "id": "pale_oak_pressure_plate_recipe",
+      "name": "Бледно-дубовая плита давления",
+      "aliases": [
+        "pale_oak_pressure_plate",
+        "бледно-дубовая плита давления",
+        "бледно-дубовая_плита_давления"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Pale_Oak_Pressure_Plate.png",
+      "ingredients": [
+        "Бледно-дубовые доски",
+        "Бледно-дубовые доски"
+      ]
+    },
+    {
+      "id": "pale_oak_sign_recipe",
+      "name": "Бледно-дубовая табличка",
+      "aliases": [
+        "pale_oak_sign",
+        "бледно-дубовая табличка",
+        "бледно-дубовая_табличка"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Pale_Oak_Sign.png",
+      "ingredients": [
+        "Бледно-дубовые доски",
+        "Палка"
+      ]
+    },
+    {
+      "id": "crimson_planks_recipe",
+      "name": "Багровые доски",
+      "aliases": [
+        "crimson_planks",
+        "багровые доски",
+        "багровые_доски"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Crimson_Planks.png",
+      "ingredients": [
+        "Багровый стебель"
+      ]
+    },
+    {
+      "id": "crimson_slab_recipe",
+      "name": "Багровая плита",
+      "aliases": [
+        "crimson_slab",
+        "багровая плита",
+        "багровая_плита"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Crimson_Slab.png",
+      "ingredients": [
+        "Багровые доски",
+        "Багровые доски",
+        "Багровые доски"
+      ]
+    },
+    {
+      "id": "crimson_stairs_recipe",
+      "name": "Багровые ступеньки",
+      "aliases": [
+        "crimson_stairs",
+        "багровые ступеньки",
+        "багровые_ступеньки"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Crimson_Stairs.png",
+      "ingredients": [
+        "Багровые доски",
+        "Багровые доски",
+        "Багровые доски",
+        "Багровые доски",
+        "Багровые доски",
+        "Багровые доски"
+      ]
+    },
+    {
+      "id": "crimson_fence_recipe",
+      "name": "Багровый забор",
+      "aliases": [
+        "crimson_fence",
+        "багровый забор",
+        "багровый_забор"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Crimson_Fence.png",
+      "ingredients": [
+        "Багровые доски",
+        "Палка",
+        "Багровые доски",
+        "Палка"
+      ]
+    },
+    {
+      "id": "crimson_fence_gate_recipe",
+      "name": "Багровые ворота",
+      "aliases": [
+        "crimson_fence_gate",
+        "багровые ворота",
+        "багровые_ворота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Crimson_Fence_Gate.png",
+      "ingredients": [
+        "Багровые доски",
+        "Палка",
+        "Багровые доски"
+      ]
+    },
+    {
+      "id": "crimson_door_recipe",
+      "name": "Багровая дверь",
+      "aliases": [
+        "crimson_door",
+        "багровая дверь",
+        "багровая_дверь"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Crimson_Door.png",
+      "ingredients": [
+        "Багровые доски",
+        "Багровые доски",
+        "Багровые доски",
+        "Багровые доски",
+        "Багровые доски",
+        "Багровые доски"
+      ]
+    },
+    {
+      "id": "crimson_trapdoor_recipe",
+      "name": "Багровый люк",
+      "aliases": [
+        "crimson_trapdoor",
+        "багровый люк",
+        "багровый_люк"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Crimson_Trapdoor.png",
+      "ingredients": [
+        "Багровые доски",
+        "Багровые доски",
+        "Багровые доски",
+        "Багровые доски",
+        "Багровые доски",
+        "Багровые доски"
+      ]
+    },
+    {
+      "id": "crimson_button_recipe",
+      "name": "Багровая кнопка",
+      "aliases": [
+        "crimson_button",
+        "багровая кнопка",
+        "багровая_кнопка"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Crimson_Button.png",
+      "ingredients": [
+        "Багровые доски"
+      ]
+    },
+    {
+      "id": "crimson_pressure_plate_recipe",
+      "name": "Багровая плита давления",
+      "aliases": [
+        "crimson_pressure_plate",
+        "багровая плита давления",
+        "багровая_плита_давления"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Crimson_Pressure_Plate.png",
+      "ingredients": [
+        "Багровые доски",
+        "Багровые доски"
+      ]
+    },
+    {
+      "id": "crimson_sign_recipe",
+      "name": "Багровая табличка",
+      "aliases": [
+        "crimson_sign",
+        "багровая табличка",
+        "багровая_табличка"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Crimson_Sign.png",
+      "ingredients": [
+        "Багровые доски",
+        "Палка"
+      ]
+    },
+    {
+      "id": "warped_planks_recipe",
+      "name": "Искажённые доски",
+      "aliases": [
+        "warped_planks",
+        "искажённые доски",
+        "искажённые_доски"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Warped_Planks.png",
+      "ingredients": [
+        "Искажённый стебель"
+      ]
+    },
+    {
+      "id": "warped_slab_recipe",
+      "name": "Искажённая плита",
+      "aliases": [
+        "warped_slab",
+        "искажённая плита",
+        "искажённая_плита"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Warped_Slab.png",
+      "ingredients": [
+        "Искажённые доски",
+        "Искажённые доски",
+        "Искажённые доски"
+      ]
+    },
+    {
+      "id": "warped_stairs_recipe",
+      "name": "Искажённые ступеньки",
+      "aliases": [
+        "warped_stairs",
+        "искажённые ступеньки",
+        "искажённые_ступеньки"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Warped_Stairs.png",
+      "ingredients": [
+        "Искажённые доски",
+        "Искажённые доски",
+        "Искажённые доски",
+        "Искажённые доски",
+        "Искажённые доски",
+        "Искажённые доски"
+      ]
+    },
+    {
+      "id": "warped_fence_recipe",
+      "name": "Искажённый забор",
+      "aliases": [
+        "warped_fence",
+        "искажённый забор",
+        "искажённый_забор"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Warped_Fence.png",
+      "ingredients": [
+        "Искажённые доски",
+        "Палка",
+        "Искажённые доски",
+        "Палка"
+      ]
+    },
+    {
+      "id": "warped_fence_gate_recipe",
+      "name": "Искажённые ворота",
+      "aliases": [
+        "warped_fence_gate",
+        "искажённые ворота",
+        "искажённые_ворота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Warped_Fence_Gate.png",
+      "ingredients": [
+        "Искажённые доски",
+        "Палка",
+        "Искажённые доски"
+      ]
+    },
+    {
+      "id": "warped_door_recipe",
+      "name": "Искажённая дверь",
+      "aliases": [
+        "warped_door",
+        "искажённая дверь",
+        "искажённая_дверь"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Warped_Door.png",
+      "ingredients": [
+        "Искажённые доски",
+        "Искажённые доски",
+        "Искажённые доски",
+        "Искажённые доски",
+        "Искажённые доски",
+        "Искажённые доски"
+      ]
+    },
+    {
+      "id": "warped_trapdoor_recipe",
+      "name": "Искажённый люк",
+      "aliases": [
+        "warped_trapdoor",
+        "искажённый люк",
+        "искажённый_люк"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Warped_Trapdoor.png",
+      "ingredients": [
+        "Искажённые доски",
+        "Искажённые доски",
+        "Искажённые доски",
+        "Искажённые доски",
+        "Искажённые доски",
+        "Искажённые доски"
+      ]
+    },
+    {
+      "id": "warped_button_recipe",
+      "name": "Искажённая кнопка",
+      "aliases": [
+        "warped_button",
+        "искажённая кнопка",
+        "искажённая_кнопка"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Warped_Button.png",
+      "ingredients": [
+        "Искажённые доски"
+      ]
+    },
+    {
+      "id": "warped_pressure_plate_recipe",
+      "name": "Искажённая плита давления",
+      "aliases": [
+        "warped_pressure_plate",
+        "искажённая плита давления",
+        "искажённая_плита_давления"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Warped_Pressure_Plate.png",
+      "ingredients": [
+        "Искажённые доски",
+        "Искажённые доски"
+      ]
+    },
+    {
+      "id": "warped_sign_recipe",
+      "name": "Искажённая табличка",
+      "aliases": [
+        "warped_sign",
+        "искажённая табличка",
+        "искажённая_табличка"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Warped_Sign.png",
+      "ingredients": [
+        "Искажённые доски",
+        "Палка"
+      ]
+    },
+    {
+      "id": "white_wool_recipe",
+      "name": "Белая шерсть",
+      "aliases": [
+        "white_wool",
+        "белая шерсть",
+        "белая_шерсть"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_White_Wool.png",
+      "ingredients": [
+        "Белый краситель",
+        "Белая шерсть"
+      ]
+    },
+    {
+      "id": "white_concrete_powder_recipe",
+      "name": "Белый порошок бетона",
+      "aliases": [
+        "white_concrete_powder",
+        "белый порошок бетона",
+        "белый_порошок_бетона"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_White_Concrete_Powder.png",
+      "ingredients": [
+        "Белый краситель",
+        "Песок",
+        "Гравий"
+      ]
+    },
+    {
+      "id": "white_concrete_recipe",
+      "name": "Белый бетон",
+      "aliases": [
+        "white_concrete",
+        "белый бетон",
+        "белый_бетон"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_White_Concrete.png",
+      "ingredients": [
+        "Белый порошок бетона",
+        "Вода"
+      ]
+    },
+    {
+      "id": "white_terracotta_recipe",
+      "name": "Белая терракота",
+      "aliases": [
+        "white_terracotta",
+        "белая терракота",
+        "белая_терракота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_White_Terracotta.png",
+      "ingredients": [
+        "Белый краситель",
+        "Терракота"
+      ]
+    },
+    {
+      "id": "white_glazed_terracotta_recipe",
+      "name": "Белая глазурованная терракота",
+      "aliases": [
+        "white_glazed_terracotta",
+        "белая глазурованная терракота",
+        "белая_глазурованная_терракота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_White_Glazed_Terracotta.png",
+      "ingredients": [
+        "Белая терракота",
+        "Белый краситель"
+      ]
+    },
+    {
+      "id": "white_banner_recipe",
+      "name": "Белый флаг",
+      "aliases": [
+        "white_banner",
+        "белый флаг",
+        "белый_флаг"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_White_Banner.png",
+      "ingredients": [
+        "Белый краситель",
+        "Шерсть",
+        "Палка"
+      ]
+    },
+    {
+      "id": "orange_wool_recipe",
+      "name": "Оранжевая шерсть",
+      "aliases": [
+        "orange_wool",
+        "оранжевая шерсть",
+        "оранжевая_шерсть"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Orange_Wool.png",
+      "ingredients": [
+        "Оранжевый краситель",
+        "Белая шерсть"
+      ]
+    },
+    {
+      "id": "orange_concrete_powder_recipe",
+      "name": "Оранжевый порошок бетона",
+      "aliases": [
+        "orange_concrete_powder",
+        "оранжевый порошок бетона",
+        "оранжевый_порошок_бетона"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Orange_Concrete_Powder.png",
+      "ingredients": [
+        "Оранжевый краситель",
+        "Песок",
+        "Гравий"
+      ]
+    },
+    {
+      "id": "orange_concrete_recipe",
+      "name": "Оранжевый бетон",
+      "aliases": [
+        "orange_concrete",
+        "оранжевый бетон",
+        "оранжевый_бетон"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Orange_Concrete.png",
+      "ingredients": [
+        "Оранжевый порошок бетона",
+        "Вода"
+      ]
+    },
+    {
+      "id": "orange_terracotta_recipe",
+      "name": "Оранжевая терракота",
+      "aliases": [
+        "orange_terracotta",
+        "оранжевая терракота",
+        "оранжевая_терракота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Orange_Terracotta.png",
+      "ingredients": [
+        "Оранжевый краситель",
+        "Терракота"
+      ]
+    },
+    {
+      "id": "orange_glazed_terracotta_recipe",
+      "name": "Оранжевая глазурованная терракота",
+      "aliases": [
+        "orange_glazed_terracotta",
+        "оранжевая глазурованная терракота",
+        "оранжевая_глазурованная_терракота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Orange_Glazed_Terracotta.png",
+      "ingredients": [
+        "Оранжевая терракота",
+        "Оранжевый краситель"
+      ]
+    },
+    {
+      "id": "orange_banner_recipe",
+      "name": "Оранжевый флаг",
+      "aliases": [
+        "orange_banner",
+        "оранжевый флаг",
+        "оранжевый_флаг"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Orange_Banner.png",
+      "ingredients": [
+        "Оранжевый краситель",
+        "Шерсть",
+        "Палка"
+      ]
+    },
+    {
+      "id": "magenta_wool_recipe",
+      "name": "Пурпурная шерсть",
+      "aliases": [
+        "magenta_wool",
+        "пурпурная шерсть",
+        "пурпурная_шерсть"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Magenta_Wool.png",
+      "ingredients": [
+        "Пурпурный краситель",
+        "Белая шерсть"
+      ]
+    },
+    {
+      "id": "magenta_concrete_powder_recipe",
+      "name": "Пурпурный порошок бетона",
+      "aliases": [
+        "magenta_concrete_powder",
+        "пурпурный порошок бетона",
+        "пурпурный_порошок_бетона"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Magenta_Concrete_Powder.png",
+      "ingredients": [
+        "Пурпурный краситель",
+        "Песок",
+        "Гравий"
+      ]
+    },
+    {
+      "id": "magenta_concrete_recipe",
+      "name": "Пурпурный бетон",
+      "aliases": [
+        "magenta_concrete",
+        "пурпурный бетон",
+        "пурпурный_бетон"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Magenta_Concrete.png",
+      "ingredients": [
+        "Пурпурный порошок бетона",
+        "Вода"
+      ]
+    },
+    {
+      "id": "magenta_terracotta_recipe",
+      "name": "Пурпурная терракота",
+      "aliases": [
+        "magenta_terracotta",
+        "пурпурная терракота",
+        "пурпурная_терракота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Magenta_Terracotta.png",
+      "ingredients": [
+        "Пурпурный краситель",
+        "Терракота"
+      ]
+    },
+    {
+      "id": "magenta_glazed_terracotta_recipe",
+      "name": "Пурпурная глазурованная терракота",
+      "aliases": [
+        "magenta_glazed_terracotta",
+        "пурпурная глазурованная терракота",
+        "пурпурная_глазурованная_терракота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Magenta_Glazed_Terracotta.png",
+      "ingredients": [
+        "Пурпурная терракота",
+        "Пурпурный краситель"
+      ]
+    },
+    {
+      "id": "magenta_banner_recipe",
+      "name": "Пурпурный флаг",
+      "aliases": [
+        "magenta_banner",
+        "пурпурный флаг",
+        "пурпурный_флаг"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Magenta_Banner.png",
+      "ingredients": [
+        "Пурпурный краситель",
+        "Шерсть",
+        "Палка"
+      ]
+    },
+    {
+      "id": "light_blue_wool_recipe",
+      "name": "Светло-голубая шерсть",
+      "aliases": [
+        "light_blue_wool",
+        "светло-голубая шерсть",
+        "светло-голубая_шерсть"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Blue_Wool.png",
+      "ingredients": [
+        "Светло-голубой краситель",
+        "Белая шерсть"
+      ]
+    },
+    {
+      "id": "light_blue_concrete_powder_recipe",
+      "name": "Светло-голубой порошок бетона",
+      "aliases": [
+        "light_blue_concrete_powder",
+        "светло-голубой порошок бетона",
+        "светло-голубой_порошок_бетона"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Blue_Concrete_Powder.png",
+      "ingredients": [
+        "Светло-голубой краситель",
+        "Песок",
+        "Гравий"
+      ]
+    },
+    {
+      "id": "light_blue_concrete_recipe",
+      "name": "Светло-голубой бетон",
+      "aliases": [
+        "light_blue_concrete",
+        "светло-голубой бетон",
+        "светло-голубой_бетон"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Blue_Concrete.png",
+      "ingredients": [
+        "Светло-голубой порошок бетона",
+        "Вода"
+      ]
+    },
+    {
+      "id": "light_blue_terracotta_recipe",
+      "name": "Светло-голубая терракота",
+      "aliases": [
+        "light_blue_terracotta",
+        "светло-голубая терракота",
+        "светло-голубая_терракота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Blue_Terracotta.png",
+      "ingredients": [
+        "Светло-голубой краситель",
+        "Терракота"
+      ]
+    },
+    {
+      "id": "light_blue_glazed_terracotta_recipe",
+      "name": "Светло-голубая глазурованная терракота",
+      "aliases": [
+        "light_blue_glazed_terracotta",
+        "светло-голубая глазурованная терракота",
+        "светло-голубая_глазурованная_терракота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Blue_Glazed_Terracotta.png",
+      "ingredients": [
+        "Светло-голубая терракота",
+        "Светло-голубой краситель"
+      ]
+    },
+    {
+      "id": "light_blue_banner_recipe",
+      "name": "Светло-голубой флаг",
+      "aliases": [
+        "light_blue_banner",
+        "светло-голубой флаг",
+        "светло-голубой_флаг"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Blue_Banner.png",
+      "ingredients": [
+        "Светло-голубой краситель",
+        "Шерсть",
+        "Палка"
+      ]
+    },
+    {
+      "id": "yellow_wool_recipe",
+      "name": "Жёлтая шерсть",
+      "aliases": [
+        "yellow_wool",
+        "жёлтая шерсть",
+        "жёлтая_шерсть"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Yellow_Wool.png",
+      "ingredients": [
+        "Жёлтый краситель",
+        "Белая шерсть"
+      ]
+    },
+    {
+      "id": "yellow_concrete_powder_recipe",
+      "name": "Жёлтый порошок бетона",
+      "aliases": [
+        "yellow_concrete_powder",
+        "жёлтый порошок бетона",
+        "жёлтый_порошок_бетона"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Yellow_Concrete_Powder.png",
+      "ingredients": [
+        "Жёлтый краситель",
+        "Песок",
+        "Гравий"
+      ]
+    },
+    {
+      "id": "yellow_concrete_recipe",
+      "name": "Жёлтый бетон",
+      "aliases": [
+        "yellow_concrete",
+        "жёлтый бетон",
+        "жёлтый_бетон"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Yellow_Concrete.png",
+      "ingredients": [
+        "Жёлтый порошок бетона",
+        "Вода"
+      ]
+    },
+    {
+      "id": "yellow_terracotta_recipe",
+      "name": "Жёлтая терракота",
+      "aliases": [
+        "yellow_terracotta",
+        "жёлтая терракота",
+        "жёлтая_терракота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Yellow_Terracotta.png",
+      "ingredients": [
+        "Жёлтый краситель",
+        "Терракота"
+      ]
+    },
+    {
+      "id": "yellow_glazed_terracotta_recipe",
+      "name": "Жёлтая глазурованная терракота",
+      "aliases": [
+        "yellow_glazed_terracotta",
+        "жёлтая глазурованная терракота",
+        "жёлтая_глазурованная_терракота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Yellow_Glazed_Terracotta.png",
+      "ingredients": [
+        "Жёлтая терракота",
+        "Жёлтый краситель"
+      ]
+    },
+    {
+      "id": "yellow_banner_recipe",
+      "name": "Жёлтый флаг",
+      "aliases": [
+        "yellow_banner",
+        "жёлтый флаг",
+        "жёлтый_флаг"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Yellow_Banner.png",
+      "ingredients": [
+        "Жёлтый краситель",
+        "Шерсть",
+        "Палка"
+      ]
+    },
+    {
+      "id": "lime_wool_recipe",
+      "name": "Лаймовая шерсть",
+      "aliases": [
+        "lime_wool",
+        "лаймовая шерсть",
+        "лаймовая_шерсть"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Lime_Wool.png",
+      "ingredients": [
+        "Лаймовый краситель",
+        "Белая шерсть"
+      ]
+    },
+    {
+      "id": "lime_concrete_powder_recipe",
+      "name": "Лаймовый порошок бетона",
+      "aliases": [
+        "lime_concrete_powder",
+        "лаймовый порошок бетона",
+        "лаймовый_порошок_бетона"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Lime_Concrete_Powder.png",
+      "ingredients": [
+        "Лаймовый краситель",
+        "Песок",
+        "Гравий"
+      ]
+    },
+    {
+      "id": "lime_concrete_recipe",
+      "name": "Лаймовый бетон",
+      "aliases": [
+        "lime_concrete",
+        "лаймовый бетон",
+        "лаймовый_бетон"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Lime_Concrete.png",
+      "ingredients": [
+        "Лаймовый порошок бетона",
+        "Вода"
+      ]
+    },
+    {
+      "id": "lime_terracotta_recipe",
+      "name": "Лаймовая терракота",
+      "aliases": [
+        "lime_terracotta",
+        "лаймовая терракота",
+        "лаймовая_терракота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Lime_Terracotta.png",
+      "ingredients": [
+        "Лаймовый краситель",
+        "Терракота"
+      ]
+    },
+    {
+      "id": "lime_glazed_terracotta_recipe",
+      "name": "Лаймовая глазурованная терракота",
+      "aliases": [
+        "lime_glazed_terracotta",
+        "лаймовая глазурованная терракота",
+        "лаймовая_глазурованная_терракота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Lime_Glazed_Terracotta.png",
+      "ingredients": [
+        "Лаймовая терракота",
+        "Лаймовый краситель"
+      ]
+    },
+    {
+      "id": "lime_banner_recipe",
+      "name": "Лаймовый флаг",
+      "aliases": [
+        "lime_banner",
+        "лаймовый флаг",
+        "лаймовый_флаг"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Lime_Banner.png",
+      "ingredients": [
+        "Лаймовый краситель",
+        "Шерсть",
+        "Палка"
+      ]
+    },
+    {
+      "id": "pink_wool_recipe",
+      "name": "Розовая шерсть",
+      "aliases": [
+        "pink_wool",
+        "розовая шерсть",
+        "розовая_шерсть"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Pink_Wool.png",
+      "ingredients": [
+        "Розовый краситель",
+        "Белая шерсть"
+      ]
+    },
+    {
+      "id": "pink_concrete_powder_recipe",
+      "name": "Розовый порошок бетона",
+      "aliases": [
+        "pink_concrete_powder",
+        "розовый порошок бетона",
+        "розовый_порошок_бетона"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Pink_Concrete_Powder.png",
+      "ingredients": [
+        "Розовый краситель",
+        "Песок",
+        "Гравий"
+      ]
+    },
+    {
+      "id": "pink_concrete_recipe",
+      "name": "Розовый бетон",
+      "aliases": [
+        "pink_concrete",
+        "розовый бетон",
+        "розовый_бетон"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Pink_Concrete.png",
+      "ingredients": [
+        "Розовый порошок бетона",
+        "Вода"
+      ]
+    },
+    {
+      "id": "pink_terracotta_recipe",
+      "name": "Розовая терракота",
+      "aliases": [
+        "pink_terracotta",
+        "розовая терракота",
+        "розовая_терракота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Pink_Terracotta.png",
+      "ingredients": [
+        "Розовый краситель",
+        "Терракота"
+      ]
+    },
+    {
+      "id": "pink_glazed_terracotta_recipe",
+      "name": "Розовая глазурованная терракота",
+      "aliases": [
+        "pink_glazed_terracotta",
+        "розовая глазурованная терракота",
+        "розовая_глазурованная_терракота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Pink_Glazed_Terracotta.png",
+      "ingredients": [
+        "Розовая терракота",
+        "Розовый краситель"
+      ]
+    },
+    {
+      "id": "pink_banner_recipe",
+      "name": "Розовый флаг",
+      "aliases": [
+        "pink_banner",
+        "розовый флаг",
+        "розовый_флаг"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Pink_Banner.png",
+      "ingredients": [
+        "Розовый краситель",
+        "Шерсть",
+        "Палка"
+      ]
+    },
+    {
+      "id": "gray_wool_recipe",
+      "name": "Серая шерсть",
+      "aliases": [
+        "gray_wool",
+        "серая шерсть",
+        "серая_шерсть"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Gray_Wool.png",
+      "ingredients": [
+        "Серый краситель",
+        "Белая шерсть"
+      ]
+    },
+    {
+      "id": "gray_concrete_powder_recipe",
+      "name": "Серый порошок бетона",
+      "aliases": [
+        "gray_concrete_powder",
+        "серый порошок бетона",
+        "серый_порошок_бетона"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Gray_Concrete_Powder.png",
+      "ingredients": [
+        "Серый краситель",
+        "Песок",
+        "Гравий"
+      ]
+    },
+    {
+      "id": "gray_concrete_recipe",
+      "name": "Серый бетон",
+      "aliases": [
+        "gray_concrete",
+        "серый бетон",
+        "серый_бетон"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Gray_Concrete.png",
+      "ingredients": [
+        "Серый порошок бетона",
+        "Вода"
+      ]
+    },
+    {
+      "id": "gray_terracotta_recipe",
+      "name": "Серая терракота",
+      "aliases": [
+        "gray_terracotta",
+        "серая терракота",
+        "серая_терракота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Gray_Terracotta.png",
+      "ingredients": [
+        "Серый краситель",
+        "Терракота"
+      ]
+    },
+    {
+      "id": "gray_glazed_terracotta_recipe",
+      "name": "Серая глазурованная терракота",
+      "aliases": [
+        "gray_glazed_terracotta",
+        "серая глазурованная терракота",
+        "серая_глазурованная_терракота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Gray_Glazed_Terracotta.png",
+      "ingredients": [
+        "Серая терракота",
+        "Серый краситель"
+      ]
+    },
+    {
+      "id": "gray_banner_recipe",
+      "name": "Серый флаг",
+      "aliases": [
+        "gray_banner",
+        "серый флаг",
+        "серый_флаг"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Gray_Banner.png",
+      "ingredients": [
+        "Серый краситель",
+        "Шерсть",
+        "Палка"
+      ]
+    },
+    {
+      "id": "light_gray_wool_recipe",
+      "name": "Светло-серая шерсть",
+      "aliases": [
+        "light_gray_wool",
+        "светло-серая шерсть",
+        "светло-серая_шерсть"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Gray_Wool.png",
+      "ingredients": [
+        "Светло-серый краситель",
+        "Белая шерсть"
+      ]
+    },
+    {
+      "id": "light_gray_concrete_powder_recipe",
+      "name": "Светло-серый порошок бетона",
+      "aliases": [
+        "light_gray_concrete_powder",
+        "светло-серый порошок бетона",
+        "светло-серый_порошок_бетона"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Gray_Concrete_Powder.png",
+      "ingredients": [
+        "Светло-серый краситель",
+        "Песок",
+        "Гравий"
+      ]
+    },
+    {
+      "id": "light_gray_concrete_recipe",
+      "name": "Светло-серый бетон",
+      "aliases": [
+        "light_gray_concrete",
+        "светло-серый бетон",
+        "светло-серый_бетон"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Gray_Concrete.png",
+      "ingredients": [
+        "Светло-серый порошок бетона",
+        "Вода"
+      ]
+    },
+    {
+      "id": "light_gray_terracotta_recipe",
+      "name": "Светло-серая терракота",
+      "aliases": [
+        "light_gray_terracotta",
+        "светло-серая терракота",
+        "светло-серая_терракота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Gray_Terracotta.png",
+      "ingredients": [
+        "Светло-серый краситель",
+        "Терракота"
+      ]
+    },
+    {
+      "id": "light_gray_glazed_terracotta_recipe",
+      "name": "Светло-серая глазурованная терракота",
+      "aliases": [
+        "light_gray_glazed_terracotta",
+        "светло-серая глазурованная терракота",
+        "светло-серая_глазурованная_терракота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Gray_Glazed_Terracotta.png",
+      "ingredients": [
+        "Светло-серая терракота",
+        "Светло-серый краситель"
+      ]
+    },
+    {
+      "id": "light_gray_banner_recipe",
+      "name": "Светло-серый флаг",
+      "aliases": [
+        "light_gray_banner",
+        "светло-серый флаг",
+        "светло-серый_флаг"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Light_Gray_Banner.png",
+      "ingredients": [
+        "Светло-серый краситель",
+        "Шерсть",
+        "Палка"
+      ]
+    },
+    {
+      "id": "cyan_wool_recipe",
+      "name": "Бирюзовая шерсть",
+      "aliases": [
+        "cyan_wool",
+        "бирюзовая шерсть",
+        "бирюзовая_шерсть"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Cyan_Wool.png",
+      "ingredients": [
+        "Бирюзовый краситель",
+        "Белая шерсть"
+      ]
+    },
+    {
+      "id": "cyan_concrete_powder_recipe",
+      "name": "Бирюзовый порошок бетона",
+      "aliases": [
+        "cyan_concrete_powder",
+        "бирюзовый порошок бетона",
+        "бирюзовый_порошок_бетона"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Cyan_Concrete_Powder.png",
+      "ingredients": [
+        "Бирюзовый краситель",
+        "Песок",
+        "Гравий"
+      ]
+    },
+    {
+      "id": "cyan_concrete_recipe",
+      "name": "Бирюзовый бетон",
+      "aliases": [
+        "cyan_concrete",
+        "бирюзовый бетон",
+        "бирюзовый_бетон"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Cyan_Concrete.png",
+      "ingredients": [
+        "Бирюзовый порошок бетона",
+        "Вода"
+      ]
+    },
+    {
+      "id": "cyan_terracotta_recipe",
+      "name": "Бирюзовая терракота",
+      "aliases": [
+        "cyan_terracotta",
+        "бирюзовая терракота",
+        "бирюзовая_терракота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Cyan_Terracotta.png",
+      "ingredients": [
+        "Бирюзовый краситель",
+        "Терракота"
+      ]
+    },
+    {
+      "id": "cyan_glazed_terracotta_recipe",
+      "name": "Бирюзовая глазурованная терракота",
+      "aliases": [
+        "cyan_glazed_terracotta",
+        "бирюзовая глазурованная терракота",
+        "бирюзовая_глазурованная_терракота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Cyan_Glazed_Terracotta.png",
+      "ingredients": [
+        "Бирюзовая терракота",
+        "Бирюзовый краситель"
+      ]
+    },
+    {
+      "id": "cyan_banner_recipe",
+      "name": "Бирюзовый флаг",
+      "aliases": [
+        "cyan_banner",
+        "бирюзовый флаг",
+        "бирюзовый_флаг"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Cyan_Banner.png",
+      "ingredients": [
+        "Бирюзовый краситель",
+        "Шерсть",
+        "Палка"
+      ]
+    },
+    {
+      "id": "purple_wool_recipe",
+      "name": "Фиолетовая шерсть",
+      "aliases": [
+        "purple_wool",
+        "фиолетовая шерсть",
+        "фиолетовая_шерсть"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Purple_Wool.png",
+      "ingredients": [
+        "Фиолетовый краситель",
+        "Белая шерсть"
+      ]
+    },
+    {
+      "id": "purple_concrete_powder_recipe",
+      "name": "Фиолетовый порошок бетона",
+      "aliases": [
+        "purple_concrete_powder",
+        "фиолетовый порошок бетона",
+        "фиолетовый_порошок_бетона"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Purple_Concrete_Powder.png",
+      "ingredients": [
+        "Фиолетовый краситель",
+        "Песок",
+        "Гравий"
+      ]
+    },
+    {
+      "id": "purple_concrete_recipe",
+      "name": "Фиолетовый бетон",
+      "aliases": [
+        "purple_concrete",
+        "фиолетовый бетон",
+        "фиолетовый_бетон"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Purple_Concrete.png",
+      "ingredients": [
+        "Фиолетовый порошок бетона",
+        "Вода"
+      ]
+    },
+    {
+      "id": "purple_terracotta_recipe",
+      "name": "Фиолетовая терракота",
+      "aliases": [
+        "purple_terracotta",
+        "фиолетовая терракота",
+        "фиолетовая_терракота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Purple_Terracotta.png",
+      "ingredients": [
+        "Фиолетовый краситель",
+        "Терракота"
+      ]
+    },
+    {
+      "id": "purple_glazed_terracotta_recipe",
+      "name": "Фиолетовая глазурованная терракота",
+      "aliases": [
+        "purple_glazed_terracotta",
+        "фиолетовая глазурованная терракота",
+        "фиолетовая_глазурованная_терракота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Purple_Glazed_Terracotta.png",
+      "ingredients": [
+        "Фиолетовая терракота",
+        "Фиолетовый краситель"
+      ]
+    },
+    {
+      "id": "purple_banner_recipe",
+      "name": "Фиолетовый флаг",
+      "aliases": [
+        "purple_banner",
+        "фиолетовый флаг",
+        "фиолетовый_флаг"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Purple_Banner.png",
+      "ingredients": [
+        "Фиолетовый краситель",
+        "Шерсть",
+        "Палка"
+      ]
+    },
+    {
+      "id": "blue_wool_recipe",
+      "name": "Синяя шерсть",
+      "aliases": [
+        "blue_wool",
+        "синяя шерсть",
+        "синяя_шерсть"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Blue_Wool.png",
+      "ingredients": [
+        "Синий краситель",
+        "Белая шерсть"
+      ]
+    },
+    {
+      "id": "blue_concrete_powder_recipe",
+      "name": "Синий порошок бетона",
+      "aliases": [
+        "blue_concrete_powder",
+        "синий порошок бетона",
+        "синий_порошок_бетона"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Blue_Concrete_Powder.png",
+      "ingredients": [
+        "Синий краситель",
+        "Песок",
+        "Гравий"
+      ]
+    },
+    {
+      "id": "blue_concrete_recipe",
+      "name": "Синий бетон",
+      "aliases": [
+        "blue_concrete",
+        "синий бетон",
+        "синий_бетон"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Blue_Concrete.png",
+      "ingredients": [
+        "Синий порошок бетона",
+        "Вода"
+      ]
+    },
+    {
+      "id": "blue_terracotta_recipe",
+      "name": "Синяя терракота",
+      "aliases": [
+        "blue_terracotta",
+        "синяя терракота",
+        "синяя_терракота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Blue_Terracotta.png",
+      "ingredients": [
+        "Синий краситель",
+        "Терракота"
+      ]
+    },
+    {
+      "id": "blue_glazed_terracotta_recipe",
+      "name": "Синяя глазурованная терракота",
+      "aliases": [
+        "blue_glazed_terracotta",
+        "синяя глазурованная терракота",
+        "синяя_глазурованная_терракота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Blue_Glazed_Terracotta.png",
+      "ingredients": [
+        "Синяя терракота",
+        "Синий краситель"
+      ]
+    },
+    {
+      "id": "blue_banner_recipe",
+      "name": "Синий флаг",
+      "aliases": [
+        "blue_banner",
+        "синий флаг",
+        "синий_флаг"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Blue_Banner.png",
+      "ingredients": [
+        "Синий краситель",
+        "Шерсть",
+        "Палка"
+      ]
+    },
+    {
+      "id": "brown_wool_recipe",
+      "name": "Коричневая шерсть",
+      "aliases": [
+        "brown_wool",
+        "коричневая шерсть",
+        "коричневая_шерсть"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Brown_Wool.png",
+      "ingredients": [
+        "Коричневый краситель",
+        "Белая шерсть"
+      ]
+    },
+    {
+      "id": "brown_concrete_powder_recipe",
+      "name": "Коричневый порошок бетона",
+      "aliases": [
+        "brown_concrete_powder",
+        "коричневый порошок бетона",
+        "коричневый_порошок_бетона"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Brown_Concrete_Powder.png",
+      "ingredients": [
+        "Коричневый краситель",
+        "Песок",
+        "Гравий"
+      ]
+    },
+    {
+      "id": "brown_concrete_recipe",
+      "name": "Коричневый бетон",
+      "aliases": [
+        "brown_concrete",
+        "коричневый бетон",
+        "коричневый_бетон"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Brown_Concrete.png",
+      "ingredients": [
+        "Коричневый порошок бетона",
+        "Вода"
+      ]
+    },
+    {
+      "id": "brown_terracotta_recipe",
+      "name": "Коричневая терракота",
+      "aliases": [
+        "brown_terracotta",
+        "коричневая терракота",
+        "коричневая_терракота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Brown_Terracotta.png",
+      "ingredients": [
+        "Коричневый краситель",
+        "Терракота"
+      ]
+    },
+    {
+      "id": "brown_glazed_terracotta_recipe",
+      "name": "Коричневая глазурованная терракота",
+      "aliases": [
+        "brown_glazed_terracotta",
+        "коричневая глазурованная терракота",
+        "коричневая_глазурованная_терракота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Brown_Glazed_Terracotta.png",
+      "ingredients": [
+        "Коричневая терракота",
+        "Коричневый краситель"
+      ]
+    },
+    {
+      "id": "brown_banner_recipe",
+      "name": "Коричневый флаг",
+      "aliases": [
+        "brown_banner",
+        "коричневый флаг",
+        "коричневый_флаг"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Brown_Banner.png",
+      "ingredients": [
+        "Коричневый краситель",
+        "Шерсть",
+        "Палка"
+      ]
+    },
+    {
+      "id": "green_wool_recipe",
+      "name": "Зелёная шерсть",
+      "aliases": [
+        "green_wool",
+        "зелёная шерсть",
+        "зелёная_шерсть"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Green_Wool.png",
+      "ingredients": [
+        "Зелёный краситель",
+        "Белая шерсть"
+      ]
+    },
+    {
+      "id": "green_concrete_powder_recipe",
+      "name": "Зелёный порошок бетона",
+      "aliases": [
+        "green_concrete_powder",
+        "зелёный порошок бетона",
+        "зелёный_порошок_бетона"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Green_Concrete_Powder.png",
+      "ingredients": [
+        "Зелёный краситель",
+        "Песок",
+        "Гравий"
+      ]
+    },
+    {
+      "id": "green_concrete_recipe",
+      "name": "Зелёный бетон",
+      "aliases": [
+        "green_concrete",
+        "зелёный бетон",
+        "зелёный_бетон"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Green_Concrete.png",
+      "ingredients": [
+        "Зелёный порошок бетона",
+        "Вода"
+      ]
+    },
+    {
+      "id": "green_terracotta_recipe",
+      "name": "Зелёная терракота",
+      "aliases": [
+        "green_terracotta",
+        "зелёная терракота",
+        "зелёная_терракота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Green_Terracotta.png",
+      "ingredients": [
+        "Зелёный краситель",
+        "Терракота"
+      ]
+    },
+    {
+      "id": "green_glazed_terracotta_recipe",
+      "name": "Зелёная глазурованная терракота",
+      "aliases": [
+        "green_glazed_terracotta",
+        "зелёная глазурованная терракота",
+        "зелёная_глазурованная_терракота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Green_Glazed_Terracotta.png",
+      "ingredients": [
+        "Зелёная терракота",
+        "Зелёный краситель"
+      ]
+    },
+    {
+      "id": "green_banner_recipe",
+      "name": "Зелёный флаг",
+      "aliases": [
+        "green_banner",
+        "зелёный флаг",
+        "зелёный_флаг"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Green_Banner.png",
+      "ingredients": [
+        "Зелёный краситель",
+        "Шерсть",
+        "Палка"
+      ]
+    },
+    {
+      "id": "red_wool_recipe",
+      "name": "Красная шерсть",
+      "aliases": [
+        "red_wool",
+        "красная шерсть",
+        "красная_шерсть"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Red_Wool.png",
+      "ingredients": [
+        "Красный краситель",
+        "Белая шерсть"
+      ]
+    },
+    {
+      "id": "red_concrete_powder_recipe",
+      "name": "Красный порошок бетона",
+      "aliases": [
+        "red_concrete_powder",
+        "красный порошок бетона",
+        "красный_порошок_бетона"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Red_Concrete_Powder.png",
+      "ingredients": [
+        "Красный краситель",
+        "Песок",
+        "Гравий"
+      ]
+    },
+    {
+      "id": "red_concrete_recipe",
+      "name": "Красный бетон",
+      "aliases": [
+        "red_concrete",
+        "красный бетон",
+        "красный_бетон"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Red_Concrete.png",
+      "ingredients": [
+        "Красный порошок бетона",
+        "Вода"
+      ]
+    },
+    {
+      "id": "red_terracotta_recipe",
+      "name": "Красная терракота",
+      "aliases": [
+        "red_terracotta",
+        "красная терракота",
+        "красная_терракота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Red_Terracotta.png",
+      "ingredients": [
+        "Красный краситель",
+        "Терракота"
+      ]
+    },
+    {
+      "id": "red_glazed_terracotta_recipe",
+      "name": "Красная глазурованная терракота",
+      "aliases": [
+        "red_glazed_terracotta",
+        "красная глазурованная терракота",
+        "красная_глазурованная_терракота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Red_Glazed_Terracotta.png",
+      "ingredients": [
+        "Красная терракота",
+        "Красный краситель"
+      ]
+    },
+    {
+      "id": "red_banner_recipe",
+      "name": "Красный флаг",
+      "aliases": [
+        "red_banner",
+        "красный флаг",
+        "красный_флаг"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Red_Banner.png",
+      "ingredients": [
+        "Красный краситель",
+        "Шерсть",
+        "Палка"
+      ]
+    },
+    {
+      "id": "black_wool_recipe",
+      "name": "Чёрная шерсть",
+      "aliases": [
+        "black_wool",
+        "чёрная шерсть",
+        "чёрная_шерсть"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Black_Wool.png",
+      "ingredients": [
+        "Чёрный краситель",
+        "Белая шерсть"
+      ]
+    },
+    {
+      "id": "black_concrete_powder_recipe",
+      "name": "Чёрный порошок бетона",
+      "aliases": [
+        "black_concrete_powder",
+        "чёрный порошок бетона",
+        "чёрный_порошок_бетона"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Black_Concrete_Powder.png",
+      "ingredients": [
+        "Чёрный краситель",
+        "Песок",
+        "Гравий"
+      ]
+    },
+    {
+      "id": "black_concrete_recipe",
+      "name": "Чёрный бетон",
+      "aliases": [
+        "black_concrete",
+        "чёрный бетон",
+        "чёрный_бетон"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Black_Concrete.png",
+      "ingredients": [
+        "Чёрный порошок бетона",
+        "Вода"
+      ]
+    },
+    {
+      "id": "black_terracotta_recipe",
+      "name": "Чёрная терракота",
+      "aliases": [
+        "black_terracotta",
+        "чёрная терракота",
+        "чёрная_терракота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Black_Terracotta.png",
+      "ingredients": [
+        "Чёрный краситель",
+        "Терракота"
+      ]
+    },
+    {
+      "id": "black_glazed_terracotta_recipe",
+      "name": "Чёрная глазурованная терракота",
+      "aliases": [
+        "black_glazed_terracotta",
+        "чёрная глазурованная терракота",
+        "чёрная_глазурованная_терракота"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Black_Glazed_Terracotta.png",
+      "ingredients": [
+        "Чёрная терракота",
+        "Чёрный краситель"
+      ]
+    },
+    {
+      "id": "black_banner_recipe",
+      "name": "Чёрный флаг",
+      "aliases": [
+        "black_banner",
+        "чёрный флаг",
+        "чёрный_флаг"
+      ],
+      "icon": "https://minecraft.wiki/images/Invicon_Black_Banner.png",
+      "ingredients": [
+        "Чёрный краситель",
+        "Шерсть",
+        "Палка"
+      ]
     }
   ],
   "versions": [
@@ -11337,6 +22047,736 @@ export default {
       ],
       "prompt": "Автокрафтер",
       "explain": "Автоматический крафт"
+    },
+    {
+      "id": "vmore_21",
+      "name": "Когда добавили элитры?",
+      "answer": "1.9",
+      "accepted": [
+        "1.9"
+      ],
+      "prompt": "Когда добавили элитры?",
+      "explain": "End Update: элитры появились в городах Края."
+    },
+    {
+      "id": "vmore_27",
+      "name": "Когда добавили щит?",
+      "answer": "1.9",
+      "accepted": [
+        "1.9"
+      ],
+      "prompt": "Когда добавили щит?",
+      "explain": "Щит появился вместе с боем с визером."
+    },
+    {
+      "id": "vmore_28",
+      "name": "Когда добавили шалкер-бокс?",
+      "answer": "1.11",
+      "accepted": [
+        "1.11"
+      ],
+      "prompt": "Когда добавили шалкер-бокс?",
+      "explain": "Шалкер-боксы пришли с обновлением исследования."
+    },
+    {
+      "id": "vmore_29",
+      "name": "Когда добавили наблюдателя?",
+      "answer": "1.11",
+      "accepted": [
+        "1.11"
+      ],
+      "prompt": "Когда добавили наблюдателя?",
+      "explain": "Observer добавили в 1.11."
+    },
+    {
+      "id": "vmore_30",
+      "name": "Когда добавили тотем бессмертия?",
+      "answer": "1.11",
+      "accepted": [
+        "1.11"
+      ],
+      "prompt": "Когда добавили тотем бессмертия?",
+      "explain": "Тотем спасает от смерти один раз."
+    },
+    {
+      "id": "vmore_34",
+      "name": "Когда добавили лесной особняк?",
+      "answer": "1.11",
+      "accepted": [
+        "1.11"
+      ],
+      "prompt": "Когда добавили лесной особняк?",
+      "explain": "Woodland Mansion появился в 1.11."
+    },
+    {
+      "id": "vmore_40",
+      "name": "Когда добавили трезубец?",
+      "answer": "1.13",
+      "accepted": [
+        "1.13"
+      ],
+      "prompt": "Когда добавили трезубец?",
+      "explain": "Главное оружие Update Aquatic."
+    },
+    {
+      "id": "vmore_42",
+      "name": "Когда добавили кораллы?",
+      "answer": "1.13",
+      "accepted": [
+        "1.13"
+      ],
+      "prompt": "Когда добавили кораллы?",
+      "explain": "Коралловые рифы появились в 1.13."
+    },
+    {
+      "id": "vmore_43",
+      "name": "Когда добавили утопленников?",
+      "answer": "1.13",
+      "accepted": [
+        "1.13"
+      ],
+      "prompt": "Когда добавили утопленников?",
+      "explain": "Водные зомби появились в океанах."
+    },
+    {
+      "id": "vmore_44",
+      "name": "Когда добавили фантомов?",
+      "answer": "1.13",
+      "accepted": [
+        "1.13"
+      ],
+      "prompt": "Когда добавили фантомов?",
+      "explain": "Фантомы нападают на игроков, которые не спали."
+    },
+    {
+      "id": "vmore_45",
+      "name": "Когда добавили арбалет?",
+      "answer": "1.14",
+      "accepted": [
+        "1.14"
+      ],
+      "prompt": "Когда добавили арбалет?",
+      "explain": "Арбалет пришел с обновлением деревень."
+    },
+    {
+      "id": "vmore_46",
+      "name": "Когда добавили разорителя?",
+      "answer": "1.14",
+      "accepted": [
+        "1.14"
+      ],
+      "prompt": "Когда добавили разорителя?",
+      "explain": "Разоритель — осадный моб рейдов."
+    },
+    {
+      "id": "vmore_47",
+      "name": "Когда добавили бамбук?",
+      "answer": "1.14",
+      "accepted": [
+        "1.14"
+      ],
+      "prompt": "Когда добавили бамбук?",
+      "explain": "Бамбук стал доступен в джунглях."
+    },
+    {
+      "id": "vmore_48",
+      "name": "Когда добавили компастер?",
+      "answer": "1.14",
+      "accepted": [
+        "1.14"
+      ],
+      "prompt": "Когда добавили компастер?",
+      "explain": "Компостер превращает органику в удобрения."
+    },
+    {
+      "id": "vmore_49",
+      "name": "Когда добавили бочку (barrel)?",
+      "answer": "1.14",
+      "accepted": [
+        "1.14"
+      ],
+      "prompt": "Когда добавили бочку (barrel)?",
+      "explain": "Бочка — хранилище из обновления деревень."
+    },
+    {
+      "id": "vmore_50",
+      "name": "Когда добавили пчёл?",
+      "answer": "1.15",
+      "accepted": [
+        "1.15"
+      ],
+      "prompt": "Когда добавили пчёл?",
+      "explain": "Обновление Buzzy Bees."
+    },
+    {
+      "id": "vmore_51",
+      "name": "Когда добавили блок мёда?",
+      "answer": "1.15",
+      "accepted": [
+        "1.15"
+      ],
+      "prompt": "Когда добавили блок мёда?",
+      "explain": "Медовые блоки появились вместе с пчёлами."
+    },
+    {
+      "id": "vmore_52",
+      "name": "Когда добавили незерит?",
+      "answer": "1.16",
+      "accepted": [
+        "1.16"
+      ],
+      "prompt": "Когда добавили незерит?",
+      "explain": "Главный материал Nether Update."
+    },
+    {
+      "id": "vmore_53",
+      "name": "Когда добавили древние обломки?",
+      "answer": "1.16",
+      "accepted": [
+        "1.16"
+      ],
+      "prompt": "Когда добавили древние обломки?",
+      "explain": "Из них выплавляют незеритовые слитки."
+    },
+    {
+      "id": "vmore_54",
+      "name": "Когда добавили пиглинов?",
+      "answer": "1.16",
+      "accepted": [
+        "1.16"
+      ],
+      "prompt": "Когда добавили пиглинов?",
+      "explain": "Жители Незера, меняющие предметы."
+    },
+    {
+      "id": "vmore_55",
+      "name": "Когда добавили багровый лес?",
+      "answer": "1.16",
+      "accepted": [
+        "1.16"
+      ],
+      "prompt": "Когда добавили багровый лес?",
+      "explain": "Один из биомов Незера."
+    },
+    {
+      "id": "vmore_56",
+      "name": "Когда добавили медь?",
+      "answer": "1.17",
+      "accepted": [
+        "1.17"
+      ],
+      "prompt": "Когда добавили медь?",
+      "explain": "Медь и её соединения появились в 1.17."
+    },
+    {
+      "id": "vmore_57",
+      "name": "Когда добавили аметист?",
+      "answer": "1.17",
+      "accepted": [
+        "1.17"
+      ],
+      "prompt": "Когда добавили аметист?",
+      "explain": "Аметистовые гнезда появились в пещерах."
+    },
+    {
+      "id": "vmore_58",
+      "name": "Когда добавили аксолотлей?",
+      "answer": "1.17",
+      "accepted": [
+        "1.17"
+      ],
+      "prompt": "Когда добавили аксолотлей?",
+      "explain": "Аксолотли живут в подводных пещерах."
+    },
+    {
+      "id": "vmore_59",
+      "name": "Когда добавили коз?",
+      "answer": "1.17",
+      "accepted": [
+        "1.17"
+      ],
+      "prompt": "Когда добавили коз?",
+      "explain": "Козы появились в горах."
+    },
+    {
+      "id": "vmore_60",
+      "name": "Когда добавили светящегося спрута?",
+      "answer": "1.17",
+      "accepted": [
+        "1.17"
+      ],
+      "prompt": "Когда добавили светящегося спрута?",
+      "explain": "Головоногий моб из пещер."
+    },
+    {
+      "id": "vmore_61",
+      "name": "Когда добавили свечи?",
+      "answer": "1.17",
+      "accepted": [
+        "1.17"
+      ],
+      "prompt": "Когда добавили свечи?",
+      "explain": "Свечи можно ставить на блоки."
+    },
+    {
+      "id": "vmore_62",
+      "name": "Когда добавили вардена?",
+      "answer": "1.19",
+      "accepted": [
+        "1.19"
+      ],
+      "prompt": "Когда добавили вардена?",
+      "explain": "Слепой босс глубинной тьмы."
+    },
+    {
+      "id": "vmore_63",
+      "name": "Когда добавили скалк?",
+      "answer": "1.19",
+      "accepted": [
+        "1.19"
+      ],
+      "prompt": "Когда добавили скалк?",
+      "explain": "Блоки скалка реагируют на звук."
+    },
+    {
+      "id": "vmore_64",
+      "name": "Когда добавили мангровое болото?",
+      "answer": "1.19",
+      "accepted": [
+        "1.19"
+      ],
+      "prompt": "Когда добавили мангровое болото?",
+      "explain": "Новый биом с мангровыми деревьями."
+    },
+    {
+      "id": "vmore_65",
+      "name": "Когда добавили лягушек?",
+      "answer": "1.19",
+      "accepted": [
+        "1.19"
+      ],
+      "prompt": "Когда добавили лягушек?",
+      "explain": "Лягушки и головастики из Wild Update."
+    },
+    {
+      "id": "vmore_66",
+      "name": "Когда добавили тихоню (allay)?",
+      "answer": "1.19",
+      "accepted": [
+        "1.19"
+      ],
+      "prompt": "Когда добавили тихоню (allay)?",
+      "explain": "Тихони собирают предметы."
+    },
+    {
+      "id": "vmore_67",
+      "name": "Когда добавили нюхача?",
+      "answer": "1.20",
+      "accepted": [
+        "1.20"
+      ],
+      "prompt": "Когда добавили нюхача?",
+      "explain": "Нюхач выкапывает древние предметы."
+    },
+    {
+      "id": "vmore_68",
+      "name": "Когда добавили верблюда?",
+      "answer": "1.20",
+      "accepted": [
+        "1.20"
+      ],
+      "prompt": "Когда добавили верблюда?",
+      "explain": "Верблюды появились в пустошах."
+    },
+    {
+      "id": "vmore_69",
+      "name": "Когда добавили кисточку (brush)?",
+      "answer": "1.20",
+      "accepted": [
+        "1.20"
+      ],
+      "prompt": "Когда добавили кисточку (brush)?",
+      "explain": "Инструмент для археологии."
+    },
+    {
+      "id": "vmore_70",
+      "name": "Когда добавили вишнёвую рощу?",
+      "answer": "1.20",
+      "accepted": [
+        "1.20"
+      ],
+      "prompt": "Когда добавили вишнёвую рощу?",
+      "explain": "Розовый биом из Trails & Tales."
+    },
+    {
+      "id": "vmore_71",
+      "name": "Когда добавили триммы брони?",
+      "answer": "1.20",
+      "accepted": [
+        "1.20"
+      ],
+      "prompt": "Когда добавили триммы брони?",
+      "explain": "Украшения на броне появились в 1.20."
+    },
+    {
+      "id": "vmore_72",
+      "name": "Когда добавили камеры испытаний?",
+      "answer": "1.21",
+      "accepted": [
+        "1.21"
+      ],
+      "prompt": "Когда добавили камеры испытаний?",
+      "explain": "Подземелья с испытаниями."
+    },
+    {
+      "id": "vmore_73",
+      "name": "Когда добавили бриза?",
+      "answer": "1.21",
+      "accepted": [
+        "1.21"
+      ],
+      "prompt": "Когда добавили бриза?",
+      "explain": "Враждебный моб камер испытаний."
+    },
+    {
+      "id": "vmore_74",
+      "name": "Когда добавили булаву?",
+      "answer": "1.21",
+      "accepted": [
+        "1.21"
+      ],
+      "prompt": "Когда добавили булаву?",
+      "explain": "Оружие из камер испытаний."
+    },
+    {
+      "id": "vmore_75",
+      "name": "Когда добавили автокрафтер?",
+      "answer": "1.21",
+      "accepted": [
+        "1.21"
+      ],
+      "prompt": "Когда добавили автокрафтер?",
+      "explain": "Блок для автоматического крафта."
+    },
+    {
+      "id": "vmore_76",
+      "name": "Когда добавили блок редстоуна?",
+      "answer": "1.5",
+      "accepted": [
+        "1.5"
+      ],
+      "prompt": "Когда добавили блок редстоуна?",
+      "explain": "Постоянный источник сигнала."
+    },
+    {
+      "id": "vmore_77",
+      "name": "Когда добавили датчик света?",
+      "answer": "1.5",
+      "accepted": [
+        "1.5"
+      ],
+      "prompt": "Когда добавили датчик света?",
+      "explain": "Daylight Detector появился в 1.5."
+    },
+    {
+      "id": "vmore_78",
+      "name": "Когда добавили незер-кварц?",
+      "answer": "1.5",
+      "accepted": [
+        "1.5"
+      ],
+      "prompt": "Когда добавили незер-кварц?",
+      "explain": "Кварц пришел с редстоуном."
+    },
+    {
+      "id": "vmore_79",
+      "name": "Когда добавили поводок (lead)?",
+      "answer": "1.6",
+      "accepted": [
+        "1.6"
+      ],
+      "prompt": "Когда добавили поводок (lead)?",
+      "explain": "Поводки для прирученных животных."
+    },
+    {
+      "id": "vmore_80",
+      "name": "Когда добавили сноп сена?",
+      "answer": "1.6",
+      "accepted": [
+        "1.6"
+      ],
+      "prompt": "Когда добавили сноп сена?",
+      "explain": "Hay Block смягчает падение."
+    },
+    {
+      "id": "vmore_81",
+      "name": "Когда добавили стражей?",
+      "answer": "1.8",
+      "accepted": [
+        "1.8"
+      ],
+      "prompt": "Когда добавили стражей?",
+      "explain": "Стражи охраняют подводные храмы."
+    },
+    {
+      "id": "vmore_82",
+      "name": "Когда добавили кроликов?",
+      "answer": "1.8",
+      "accepted": [
+        "1.8"
+      ],
+      "prompt": "Когда добавили кроликов?",
+      "explain": "Кролики появились в 1.8."
+    },
+    {
+      "id": "vmore_83",
+      "name": "Когда добавили подставку для брони?",
+      "answer": "1.8",
+      "accepted": [
+        "1.8"
+      ],
+      "prompt": "Когда добавили подставку для брони?",
+      "explain": "Armor Stand добавили в 1.8."
+    },
+    {
+      "id": "vmore_84",
+      "name": "Когда добавили диорит и андезит?",
+      "answer": "1.8",
+      "accepted": [
+        "1.8"
+      ],
+      "prompt": "Когда добавили диорит и андезит?",
+      "explain": "Новые типы камня."
+    },
+    {
+      "id": "vmore_85",
+      "name": "Когда добавили железного голема?",
+      "answer": "1.2",
+      "accepted": [
+        "1.2"
+      ],
+      "prompt": "Когда добавили железного голема?",
+      "explain": "Страж деревень."
+    },
+    {
+      "id": "vmore_86",
+      "name": "Когда добавили оцелота?",
+      "answer": "1.2",
+      "accepted": [
+        "1.2"
+      ],
+      "prompt": "Когда добавили оцелота?",
+      "explain": "Кошачий моб из джунглей."
+    },
+    {
+      "id": "vmore_87",
+      "name": "Когда добавили красный камень (redstone lamp)?",
+      "answer": "1.2",
+      "accepted": [
+        "1.2"
+      ],
+      "prompt": "Когда добавили красный камень (redstone lamp)?",
+      "explain": "Лампа из редстоуна."
+    },
+    {
+      "id": "vmore_88",
+      "name": "Когда добавили изумрудную руду?",
+      "answer": "1.3",
+      "accepted": [
+        "1.3"
+      ],
+      "prompt": "Когда добавили изумрудную руду?",
+      "explain": "Валюта торговли с жителями."
+    },
+    {
+      "id": "vmore_89",
+      "name": "Когда добавили командный блок?",
+      "answer": "1.4",
+      "accepted": [
+        "1.4"
+      ],
+      "prompt": "Когда добавили командный блок?",
+      "explain": "Блок для команд."
+    },
+    {
+      "id": "vmore_90",
+      "name": "Когда добавили рамку?",
+      "answer": "1.4",
+      "accepted": [
+        "1.4"
+      ],
+      "prompt": "Когда добавили рамку?",
+      "explain": "Рамки для предметов."
+    },
+    {
+      "id": "vmore_91",
+      "name": "Когда добавили маяк?",
+      "answer": "1.4",
+      "accepted": [
+        "1.4"
+      ],
+      "prompt": "Когда добавили маяк?",
+      "explain": "Beacon даёт эффекты."
+    },
+    {
+      "id": "vmore_92",
+      "name": "Когда добавили подземелья (dungeon)?",
+      "answer": "1.0",
+      "accepted": [
+        "1.0"
+      ],
+      "prompt": "Когда добавили подземелья (dungeon)?",
+      "explain": "Классическая структура с сундуком."
+    },
+    {
+      "id": "vmore_93",
+      "name": "Когда добавили обсидиан?",
+      "answer": "1.0",
+      "accepted": [
+        "1.0"
+      ],
+      "prompt": "Когда добавили обсидиан?",
+      "explain": "Нужен для портала в Незер."
+    },
+    {
+      "id": "vmore_94",
+      "name": "Когда добавили светокамень?",
+      "answer": "1.0",
+      "accepted": [
+        "1.0"
+      ],
+      "prompt": "Когда добавили светокамень?",
+      "explain": "Источник света из Края."
+    },
+    {
+      "id": "vmore_95",
+      "name": "Когда добавили лук и стрелы?",
+      "answer": "1.0",
+      "accepted": [
+        "1.0"
+      ],
+      "prompt": "Когда добавили лук и стрелы?",
+      "explain": "Базовое оружие дальнего боя."
+    },
+    {
+      "id": "vmore_96",
+      "name": "Когда добавили пшеницу?",
+      "answer": "1.0",
+      "accepted": [
+        "1.0"
+      ],
+      "prompt": "Когда добавили пшеницу?",
+      "explain": "Основная культура для хлеба."
+    },
+    {
+      "id": "vmore_97",
+      "name": "Когда добавили арбуз?",
+      "answer": "1.0",
+      "accepted": [
+        "1.0"
+      ],
+      "prompt": "Когда добавили арбуз?",
+      "explain": "Арбуз можно вырастить из семечки."
+    },
+    {
+      "id": "vmore_98",
+      "name": "Когда добавили тыкву?",
+      "answer": "1.0",
+      "accepted": [
+        "1.0"
+      ],
+      "prompt": "Когда добавили тыкву?",
+      "explain": "Из тыквы можно сделать фонарь Джека."
+    },
+    {
+      "id": "vmore_99",
+      "name": "Когда добавили сахарный тростник?",
+      "answer": "1.0",
+      "accepted": [
+        "1.0"
+      ],
+      "prompt": "Когда добавили сахарный тростник?",
+      "explain": "Растёт у воды."
+    },
+    {
+      "id": "vmore_100",
+      "name": "Когда добавили кактус?",
+      "answer": "1.0",
+      "accepted": [
+        "1.0"
+      ],
+      "prompt": "Когда добавили кактус?",
+      "explain": "Растёт в пустыне и колется."
+    },
+    {
+      "id": "vmore_101",
+      "name": "Когда добавили бамбуковые леса?",
+      "answer": "1.14",
+      "accepted": [
+        "1.14"
+      ],
+      "prompt": "Когда добавили бамбуковые леса?",
+      "explain": "Бамбук стал чаще встречаться."
+    },
+    {
+      "id": "vmore_102",
+      "name": "Когда добавили океанские храмы?",
+      "answer": "1.8",
+      "accepted": [
+        "1.8"
+      ],
+      "prompt": "Когда добавили океанские храмы?",
+      "explain": "Подводные крепости стражей."
+    },
+    {
+      "id": "vmore_103",
+      "name": "Когда добавили заброшенные шахты?",
+      "answer": "1.0",
+      "accepted": [
+        "1.0"
+      ],
+      "prompt": "Когда добавили заброшенные шахты?",
+      "explain": "Mineshaft появился в ранних версиях."
+    },
+    {
+      "id": "vmore_104",
+      "name": "Когда добавили храмы пустыни?",
+      "answer": "1.0",
+      "accepted": [
+        "1.0"
+      ],
+      "prompt": "Когда добавили храмы пустыни?",
+      "explain": "Desert Temple — классическая структура."
+    },
+    {
+      "id": "vmore_105",
+      "name": "Когда добавили иглу?",
+      "answer": "1.0",
+      "accepted": [
+        "1.0"
+      ],
+      "prompt": "Когда добавили иглу?",
+      "explain": "Igloo в снежных биомах."
+    },
+    {
+      "id": "vmore_106",
+      "name": "Когда добавили конечный портал?",
+      "answer": "1.0",
+      "accepted": [
+        "1.0"
+      ],
+      "prompt": "Когда добавили конечный портал?",
+      "explain": "Для активации нужны глаза Эндера."
+    },
+    {
+      "id": "vmore_107",
+      "name": "Когда добавили ступеньки?",
+      "answer": "1.0",
+      "accepted": [
+        "1.0"
+      ],
+      "prompt": "Когда добавили ступеньки?",
+      "explain": "Ступеньки были с самого начала."
     }
   ]
 };
