@@ -71,12 +71,14 @@ const games = [
 .eyebrow { margin:0 0 .6rem; color:var(--text-dim); font-weight:700; letter-spacing:.12em; text-transform:uppercase; font-size:.86rem; }
 h1 { margin:0; font-size:clamp(2.8rem, 8vw, 5rem); letter-spacing:-.035em; line-height:1; }
 .tagline { margin:1rem auto 0; font-size:1.05rem; letter-spacing:.04em; }
-.games { display:grid; gap:1.1rem; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); }
+.games { display:grid; gap:1.1rem; grid-template-columns:repeat(auto-fit,minmax(min(100%, 320px),1fr)); }
 .game-card { display:flex; flex-direction:column; align-items:flex-start; gap:.65rem; padding:1.6rem; text-align:left; cursor:pointer; min-height:220px; }
 .game-card::after { display:none; }
 .game-flare { position:absolute; inset:auto -30% -70% -30%; height:120%; background:radial-gradient(closest-side, rgba(200,210,225,.25), transparent 72%); opacity:0; transition:opacity .35s ease, transform .45s ease; transform:translateY(18%) scale(.9); pointer-events:none; }
-.game-card:hover:not(:disabled) { transform:translateY(-4px); box-shadow:0 14px 34px rgba(0,0,0,.45), 0 0 24px rgba(180,190,205,.12); }
-.game-card:hover:not(:disabled) .game-flare { opacity:1; transform:translateY(0) scale(1); }
+@media (hover: hover) {
+  .game-card:hover:not(:disabled) { transform:translateY(-4px); box-shadow:0 14px 34px rgba(0,0,0,.45), 0 0 24px rgba(180,190,205,.12); }
+  .game-card:hover:not(:disabled) .game-flare { opacity:1; transform:translateY(0) scale(1); }
+}
 .game-top { display:flex; align-items:center; justify-content:space-between; width:100%; gap:1rem; }
 .game-icon { font-size:2rem; line-height:1; }
 .game-title { font-size:1.7rem; font-weight:800; position:relative; }
@@ -86,15 +88,27 @@ h1 { margin:0; font-size:clamp(2.8rem, 8vw, 5rem); letter-spacing:-.035em; line-
 /* Game-specific accents inside neutral hub */
 .card-dota { border-color: rgba(255, 122, 24, 0.28); }
 .card-dota .game-flare { background: radial-gradient(closest-side, rgba(255,90,0,.45), transparent 72%); }
-.card-dota:hover:not(:disabled) { border-color: rgba(255,122,24,.55); box-shadow:0 14px 34px rgba(0,0,0,.5), 0 0 30px rgba(255,90,0,.20); }
+@media (hover: hover) {
+  .card-dota:hover:not(:disabled) { border-color: rgba(255,122,24,.55); box-shadow:0 14px 34px rgba(0,0,0,.5), 0 0 30px rgba(255,90,0,.20); }
+}
 .card-dota .game-cta, .card-dota .tag-accent { color:#ffb03a; }
 .card-dota .tag-accent { border-color: rgba(255,122,24,.45); background: rgba(255,122,24,.12); }
 
 .card-minecraft { border-color: rgba(107, 196, 95, 0.28); }
 .card-minecraft .game-flare { background: radial-gradient(closest-side, rgba(90,180,80,.45), transparent 72%); }
-.card-minecraft:hover:not(:disabled) { border-color: rgba(107,196,95,.55); box-shadow:0 14px 34px rgba(0,0,0,.5), 0 0 30px rgba(90,180,80,.18); }
+@media (hover: hover) {
+  .card-minecraft:hover:not(:disabled) { border-color: rgba(107,196,95,.55); box-shadow:0 14px 34px rgba(0,0,0,.5), 0 0 30px rgba(90,180,80,.18); }
+}
 .card-minecraft .game-cta, .card-minecraft .tag-accent { color:#b7f07a; }
 .card-minecraft .tag-accent { border-color: rgba(107,196,95,.45); background: rgba(107,196,95,.12); }
 
 .card-next { opacity: .72; }
+@media (max-width: 640px), (hover: none) {
+  .game-flare { display: none; }
+}
+@media (max-width: 640px) {
+  .hero { padding-top: 1.5rem; }
+  .game-title, .game-desc, .game-cta { overflow-wrap: anywhere; }
+  .game-card { min-height: 0; padding: 1.25rem; }
+}
 </style>

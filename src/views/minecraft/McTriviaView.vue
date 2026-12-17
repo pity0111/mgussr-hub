@@ -72,18 +72,21 @@ function optionClass(option) {
 
 <style scoped>
 .trivia { display:flex; flex-direction:column; gap:1rem; padding-top:1rem; }
-.head { display:flex; align-items:center; justify-content:space-between; gap:.75rem; }
-.head-center { display:flex; align-items:center; gap:.6rem; font-size:.96rem; }
+.head { display:flex; align-items:center; justify-content:space-between; gap:.75rem; flex-wrap:wrap; }
+.head > .btn { flex:0 0 auto; }
+.head-center { display:flex; align-items:center; gap:.6rem; font-size:.96rem; min-width:0; flex-wrap:wrap; }
+.head .tag { overflow-wrap:anywhere; }
 
 .quiz { padding:1.6rem; display:flex; flex-direction:column; gap:1.2rem; }
 .eyebrow { margin:0; color:var(--text-dim); font-size:.86rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; }
 h1 { margin:0; font-size:clamp(1.5rem, 4vw, 2.2rem); line-height:1.25; }
 .options { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.75rem; }
 .option {
-  display:flex; align-items:center; gap:.8rem; width:100%; padding:.95rem 1rem;
+  display:flex; align-items:center; gap:.8rem; width:100%; min-width:0; padding:.95rem 1rem;
   text-align:left; border:1px solid var(--border); border-radius:var(--radius-sm);
   background:rgba(0,0,0,.18); transition:border-color .2s ease, background .2s ease, transform .2s ease;
 }
+.option > span:last-child { min-width:0; overflow-wrap:anywhere; }
 .option:hover:not(:disabled) { border-color:var(--accent); background:var(--accent-dim); transform:translateY(-2px); }
 .option.correct { border-color:var(--good); background:var(--good-dim); }
 .option.wrong { border-color:var(--bad); background:var(--bad-dim); }
@@ -100,8 +103,15 @@ h1 { margin:0; font-size:clamp(1.5rem, 4vw, 2.2rem); line-height:1.25; }
 .result h1.score { margin:0; font-size:clamp(2.6rem, 8vw, 4rem); color:var(--ember); }
 .result-actions { display:flex; flex-wrap:wrap; gap:.75rem; justify-content:center; margin-top:.6rem; }
 
+@media (hover: none) {
+  .option:hover:not(:disabled) { transform:none; }
+}
 @media (max-width:640px) {
-  .head { flex-wrap:wrap; }
+  .quiz { padding:1.15rem; }
   .options { grid-template-columns:1fr; }
+  .option { padding:.8rem .85rem; }
+  .option-key { flex-basis:1.8rem; width:1.8rem; height:1.8rem; }
+  .next-btn { align-self:stretch; width:100%; }
+  .result-actions .btn { flex:1 1 auto; }
 }
 </style>

@@ -151,8 +151,10 @@ function onEnter() {
 
 <style scoped>
 .play { display:flex; flex-direction:column; gap:1rem; padding-top:1rem; }
-.head { display:flex; align-items:center; justify-content:space-between; gap:.75rem; }
-.head-center { display:flex; align-items:center; gap:.6rem; font-size:.96rem; }
+.head { display:flex; align-items:center; justify-content:space-between; gap:.75rem; flex-wrap:wrap; }
+.head > .btn { flex:0 0 auto; }
+.head-center { display:flex; align-items:center; gap:.6rem; font-size:.96rem; min-width:0; flex-wrap:wrap; }
+.head .tag { overflow-wrap:anywhere; }
 .tag-warn { color:var(--close); border-color:var(--close); }
 .clue { padding:1.7rem; min-height:170px; display:flex; flex-direction:column; gap:1rem; align-items:flex-start; }
 .icon-wrap { width:140px; height:140px; display:grid; place-items:center; background:rgba(0,0,0,.25); border-radius:16px; border:1px solid var(--border-strong); }
@@ -160,7 +162,7 @@ function onEnter() {
 .mc-icon { width:96px; height:96px; image-rendering: pixelated; object-fit:contain; transition: filter .3s ease, transform .3s ease; }
 .icon-wrap.small-icon .mc-icon { width:64px; height:64px; }
 .mc-icon.blurred { filter: blur(10px) brightness(.8); transform: scale(1.05); }
-.facts { margin:0; padding-left:1.2rem; display:flex; flex-direction:column; gap:.45rem; font-size:1.05rem; }
+.facts { margin:0; padding-left:1.2rem; display:flex; flex-direction:column; gap:.45rem; font-size:1.05rem; overflow-wrap:anywhere; }
 .fact-label { color: var(--ember); font-weight:700; }
 .hint { margin:0; font-size:1rem; }
 .small { font-size:.92rem; margin:0; }
@@ -181,5 +183,16 @@ function onEnter() {
 .verdict { margin:0 0 .35rem; font-size:1.5rem; }
 .verdict strong { color:var(--ember); }
 .result-actions { display:flex; flex-wrap:wrap; gap:.5rem; margin-top:1rem; }
-@media (max-width:560px){ .result{ flex-direction:column; align-items:center; text-align:center; } .guess{ flex-direction:column; align-items:stretch; } .result-actions{ justify-content:center; } }
+.result-actions .btn { flex:0 1 auto; }
+@media (max-width:560px){
+  .result{ flex-direction:column; align-items:center; text-align:center; }
+  .clue{ padding:1.15rem; }
+  .guess{ flex-direction:column; align-items:stretch; }
+  .give-up{ width:100%; }
+  .result-actions{ justify-content:center; width:100%; }
+  .result-actions .btn{ flex:1 1 auto; }
+  .try-chips li{ max-width:100%; }
+  .try-chips li > span{ white-space:normal; overflow:visible; text-overflow:clip; overflow-wrap:anywhere; }
+  .try-chips li .tag{ white-space:nowrap; }
+}
 </style>

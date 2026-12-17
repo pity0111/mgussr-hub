@@ -72,10 +72,10 @@ const raceTried = computed(() => game.guesses.map((g) => g.entity?.id).filter(Bo
  * button or a keyboard key instead of typing. The text field would be noise.
  */
 const CLICK_MODES = {
-  intruder: 'РљР»РёРєРЅРё РїРѕ РїСЂРµРґРјРµС‚Сѓ, РєРѕС‚РѕСЂС‹Р№ РіРµСЂРѕР№ РЅРµ РїРѕРєСѓРїР°РµС‚.',
-  oddHero: 'РљР»РёРєРЅРё РїРѕ РіРµСЂРѕСЋ, РєРѕС‚РѕСЂС‹Р№ РЅРµ РїРѕРґС…РѕРґРёС‚ РїРѕРґ РѕР±С‰РёР№ РїСЂРёР·РЅР°Рє.',
-  race: 'Р’С‹Р±РµСЂРё СЂР°СЃСѓ РєРЅРѕРїРєРѕР№ РІС‹С€Рµ.',
-  hangman: 'Р’С‹Р±РёСЂР°Р№ Р±СѓРєРІС‹ РЅР° РєР»Р°РІРёР°С‚СѓСЂРµ РІС‹С€Рµ.',
+  intruder: 'Кликни по предмету, который герой не покупает.',
+  oddHero: 'Кликни по герою, который не подходит под общий признак.',
+  race: 'Выбери расу кнопкой выше.',
+  hangman: 'Выбирай буквы на клавиатуре выше.',
 };
 
 const pickHint = computed(() => CLICK_MODES[mode.value.id] ?? '');
@@ -122,7 +122,7 @@ async function share() {
     copied.value = true;
     setTimeout(() => (copied.value = false), 2000);
   } catch {
-    window.prompt('РЎРєРѕРїРёСЂСѓР№ СЂРµР·СѓР»СЊС‚Р°С‚:', text);
+    window.prompt('Скопируй результат:', text);
   }
 }
 
@@ -148,16 +148,16 @@ const resultDetail = computed(() => {
   const a = game.answer;
   if (!a) return '';
   if (mode.value.entity === 'race') {
-    return game.hero ? `Р“РµСЂРѕР№: ${game.hero.name}` : '';
+    return game.hero ? `Герой: ${game.hero.name}` : '';
   }
   if (mode.value.entity === 'item') {
-    return a.hasActive ? 'Р•СЃС‚СЊ Р°РєС‚РёРІРЅР°СЏ СЃРїРѕСЃРѕР±РЅРѕСЃС‚СЊ' : 'РџР°СЃСЃРёРІРЅС‹Р№ РїСЂРµРґРјРµС‚';
+    return a.hasActive ? 'Есть активная способность' : 'Пассивный предмет';
   }
   if (mode.value.entity === 'ability') {
-    const bits = [a.isUltimate ? 'РЈР»СЊС‚Р°' : a.isPassive ? 'РџР°СЃСЃРёРІРЅР°СЏ' : 'РђРєС‚РёРІРЅР°СЏ'];
-    if (a.upgradedByScepter) bits.push('СѓР»СѓС‡С€Р°РµС‚СЃСЏ РђРіР°РЅРёРјРѕРј');
-    bits.push(`РіРµСЂРѕР№: ${a.heroName}`);
-    return bits.join(' В· ');
+    const bits = [a.isUltimate ? 'Ульта' : a.isPassive ? 'Пассивная' : 'Активная'];
+    if (a.upgradedByScepter) bits.push('улучшается Аганимом');
+    bits.push(`герой: ${a.heroName}`);
+    return bits.join(' · ');
   }
   return a.abilities?.length ? a.abilities.slice(0, 3).map((x) => x.name).join(', ') : '';
 });
@@ -169,10 +169,10 @@ const resultDetail = computed(() => {
       <button class="btn btn-sm btn-ghost" @click="router.push('/dota')">← режимы</button>
       <div class="head-center">
         <span class="tag tag-accent">{{ mode.title }}</span>
-        <span class="dim">Р Р°СѓРЅРґ {{ game.round }}</span>
+        <span class="dim">Раунд {{ game.round }}</span>
       </div>
       <span class="tag" :class="game.attemptsLeft <= 2 && !solved ? 'tag-warn' : ''">
-        {{ game.isOver ? 'Р Р°СѓРЅРґ РѕРєРѕРЅС‡РµРЅ' : `РћСЃС‚Р°Р»РѕСЃСЊ ${game.attemptsLeft}` }}
+        {{ game.isOver ? 'Раунд окончен' : `Осталось ${game.attemptsLeft}` }}
       </span>
     </header>
 
@@ -269,7 +269,7 @@ const resultDetail = computed(() => {
           :facts="game.itemTextFacts"
           :revealed="game.revealed"
           :solved="solved"
-          intro="РРіСЂРѕРІРѕРµ РѕРїРёСЃР°РЅРёРµ РїСЂРµРґРјРµС‚Р°, РЅРѕ Р±РµР· РµРіРѕ РЅР°Р·РІР°РЅРёСЏ."
+          intro="Игровое описание предмета, но без его названия."
         />
       </template>
 
@@ -278,7 +278,7 @@ const resultDetail = computed(() => {
           :facts="game.dispatcherHints"
           :revealed="game.revealed"
           :solved="solved"
-          intro="Р§С‚Рѕ РґРµР»Р°РµС‚ СЌС‚Р° СЃРїРѕСЃРѕР±РЅРѕСЃС‚СЊ вЂ” РЅРѕ РЅРё РµС‘ РёРјРµРЅРё, РЅРё РёРјРµРЅРё РіРµСЂРѕСЏ."
+          intro="Что делает эта способность — но ни её имени, ни имени героя."
         />
       </template>
 
@@ -302,7 +302,7 @@ const resultDetail = computed(() => {
           :profile="game.abilityProfile"
           :icon-only-keys="[]"
           :wide-keys="[]"
-          empty-hint="РЎРґРµР»Р°Р№ РїРµСЂРІСѓСЋ РїРѕРїС‹С‚РєСѓ вЂ” Р·РґРµСЃСЊ РїРѕСЏРІСЏС‚СЃСЏ РІС‹РІРµРґРµРЅРЅС‹Рµ Р·РЅР°С‡РµРЅРёСЏ."
+          empty-hint="Сделай первую попытку — здесь появятся выведенные значения."
         />
       </template>
     </section>
@@ -315,7 +315,7 @@ const resultDetail = computed(() => {
       />
       <HeroInput v-else-if="!isCatalog && !isClick" @submit="submit" />
       <p v-else class="dim pick-hint">{{ pickHint }}</p>
-      <button class="btn btn-sm btn-ghost give-up" @click="game.surrender()">РЎРґР°С‚СЊСЃСЏ</button>
+      <button class="btn btn-sm btn-ghost give-up" @click="game.surrender()">Сдаться</button>
     </section>
 
     <section v-if="game.guesses.length" class="tries panel">
@@ -333,7 +333,7 @@ const resultDetail = computed(() => {
         <li v-for="g in game.guesses" :key="g.key">
           <img v-if="g.entity.image || g.entity.icon" :src="g.entity.image ?? g.entity.icon" alt="" loading="lazy" />
           <span>{{ g.entity.name }}</span>
-          <span v-if="g.correct" class="tag tag-good">РІРµСЂРЅРѕ</span>
+          <span v-if="g.correct" class="tag tag-good">верно</span>
         </li>
       </ol>
     </section>
@@ -346,21 +346,21 @@ const resultDetail = computed(() => {
       <div class="result-body">
         <p class="verdict">
           <template v-if="mode.id === 'race'">
-            {{ game.status === 'won' ? 'Р’РµСЂРЅРѕ! Р Р°СЃР°:' : 'Р Р°СЃР°:' }}
+            {{ game.status === 'won' ? 'Верно! Раса:' : 'Раса:' }}
             <strong>{{ answerLabel }}</strong>
           </template>
-          <template v-else-if="game.status === 'won'">Р’РµСЂРЅРѕ вЂ” СЌС‚Рѕ <strong>{{ answerLabel }}</strong></template>
-          <template v-else>Р­С‚Рѕ Р±С‹Р» <strong>{{ answerLabel }}</strong></template>
+          <template v-else-if="game.status === 'won'">Верно — это <strong>{{ answerLabel }}</strong></template>
+          <template v-else>Это был <strong>{{ answerLabel }}</strong></template>
         </p>
         <p class="dim">
-          {{ game.status === 'won' ? 'РЈРіР°РґР°Р»' : 'РџРѕРїС‹С‚РѕРє РёСЃС‡РµСЂРїР°РЅРѕ' }} Р·Р° {{ game.guesses.length }}
+          {{ game.status === 'won' ? 'Угадал' : 'Попыток исчерпано' }} за {{ game.guesses.length }}
         </p>
         <p v-if="resultDetail" class="dim detail">{{ resultDetail }}</p>
 
         <div class="result-actions">
-          <button class="btn btn-primary" @click="again">Р•С‰С‘ СЂР°СѓРЅРґ</button>
+          <button class="btn btn-primary" @click="again">Ещё раунд</button>
           <button class="btn" :class="{ flash: copied }" @click="share">
-            {{ copied ? 'РЎРєРѕРїРёСЂРѕРІР°РЅРѕ' : 'РџРѕРґРµР»РёС‚СЊСЃСЏ' }}
+            {{ copied ? 'Скопировано' : 'Поделиться' }}
           </button>
           <button class="btn btn-ghost" @click="router.push('/dota')">К режимам</button>
         </div>
@@ -384,15 +384,20 @@ const resultDetail = computed(() => {
   align-items: center;
   justify-content: space-between;
   gap: 0.75rem;
+  flex-wrap: wrap;
   animation: riseIn 0.4s ease backwards;
 }
 
+.head > .btn { flex: 0 0 auto; }
 .head-center {
   display: flex;
   align-items: center;
   gap: 0.6rem;
   font-size: 0.96rem;
+  min-width: 0;
+  flex-wrap: wrap;
 }
+.head .tag { overflow-wrap: anywhere; }
 
 .tag-warn {
   color: var(--close);
@@ -420,7 +425,7 @@ const resultDetail = computed(() => {
   animation: riseIn 0.45s cubic-bezier(0.2, 0.9, 0.3, 1) backwards;
 }
 
-/* Heat shimmer at the foot of the clue box вЂ” the panel is "hot" while the
+/* Heat shimmer at the foot of the clue box — the panel is "hot" while the
  * answer is still hidden, and it cools out once the round resolves. */
 .clue-heat {
   position: absolute;
@@ -585,8 +590,8 @@ const resultDetail = computed(() => {
   box-shadow: 0 0 12px #ffb03a;
   /* 'both' matters: backwards hides the shard during its stagger delay, forwards
    * keeps it at the 100% keyframe (opacity 0) afterwards. With only 'backwards'
-   * every shard falls back to its un-animated state вЂ” visible and stacked at the
-   * centre вЂ” which is what left a yellow blob sitting on the card. */
+   * every shard falls back to its un-animated state — visible and stacked at the
+   * centre — which is what left a yellow blob sitting on the card. */
   animation: spark 1s var(--d) cubic-bezier(0.15, 0.7, 0.3, 1) both;
 }
 
@@ -674,6 +679,7 @@ const resultDetail = computed(() => {
 }
 
 @media (max-width: 560px) {
+  .clue { padding: 1.15rem; }
   .result {
     flex-direction: column;
     align-items: center;
@@ -682,12 +688,18 @@ const resultDetail = computed(() => {
 
   .result-actions {
     justify-content: center;
+    width: 100%;
   }
+  .result-actions .btn { flex: 1 1 auto; }
 
   .guess {
     flex-direction: column;
     align-items: stretch;
   }
+  .give-up { width: 100%; }
+  .try-cards { grid-template-columns: minmax(0, 1fr); }
+  .try-chips li { max-width: 100%; }
+  .try-chips li > span { white-space: normal; overflow-wrap: anywhere; }
 }
 </style>
 

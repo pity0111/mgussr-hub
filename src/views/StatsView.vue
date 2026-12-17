@@ -296,4 +296,15 @@ h2 {
   color: var(--bad);
   box-shadow: 0 0 14px rgba(255, 77, 94, 0.3);
 }
+@media (max-width: 640px) {
+  .block { padding: 1.15rem; }
+  .pool { grid-template-columns: repeat(auto-fit, minmax(min(100%, 140px), 1fr)); }
+  .table { display: block; overflow-x: auto; font-size: 0.9rem; }
+  .rate { min-width: 90px; }
+  .bar { width: 48px; }
+  .history li > span { min-width: 0; overflow-wrap: anywhere; }
+}
+@media (hover: none) {
+  .pool > div:hover, .table tbody tr:hover, .history li:hover { transform: none; }
+}
 </style>

@@ -95,14 +95,26 @@ h1 { margin:0; font-size:clamp(2.6rem, 8vw, 4.6rem); font-weight:900; letter-spa
 .sep { color:var(--accent-hot); opacity:.7; }
 .dot { width:8px; height:8px; border-radius:50%; background:var(--ember); box-shadow:0 0 10px var(--accent-hot); animation:blink 1.9s ease-in-out infinite; }
 @keyframes blink { 0%,100%{ transform:scale(.8); opacity:.55;} 50%{ transform:scale(1.25); opacity:1;} }
-.modes { display:grid; gap:1.1rem; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); }
+.modes { display:grid; gap:1.1rem; grid-template-columns:repeat(auto-fit,minmax(min(100%, 300px),1fr)); }
 .mode { display:flex; flex-direction:column; align-items:flex-start; gap:.5rem; padding:1.5rem 1.6rem; text-align:left; cursor:pointer; }
 .mode::after{ display:none; }
 .mode-flare { position:absolute; inset:auto -30% -70% -30%; height:120%; background:radial-gradient(closest-side, color-mix(in srgb, var(--accent) 45%, transparent), transparent 72%); opacity:0; transition:opacity .35s ease, transform .45s ease; transform:translateY(18%) scale(.9); pointer-events:none; }
-.mode:hover { border-color:var(--accent); background:color-mix(in srgb, var(--accent) 14%, transparent); transform:translateY(-4px); box-shadow:0 14px 34px rgba(0,0,0,.5), 0 0 30px color-mix(in srgb, var(--accent) 30%, transparent); }
-.mode:hover .mode-flare { opacity:1; transform:translateY(0) scale(1); }
+@media (hover: hover) {
+  .mode:hover { border-color:var(--accent); background:color-mix(in srgb, var(--accent) 14%, transparent); transform:translateY(-4px); box-shadow:0 14px 34px rgba(0,0,0,.5), 0 0 30px color-mix(in srgb, var(--accent) 30%, transparent); }
+  .mode:hover .mode-flare { opacity:1; transform:translateY(0) scale(1); }
+}
 .mode-title { font-size:1.4rem; font-weight:800; position:relative; }
 .mode-blurb { font-size:1rem; position:relative; }
 .mode .tag { margin-top:.3rem; position:relative; }
 .note { text-align:center; margin:0; }
+@media (max-width: 640px), (hover: none) {
+  .mode-flare { display: none; }
+}
+@media (max-width: 640px) {
+  .hero { padding-top: 1.5rem; }
+  h1 { overflow-wrap: anywhere; }
+  .mode-title, .mode-blurb { overflow-wrap: anywhere; }
+  .mode { padding: 1.25rem; }
+  .note { text-align: left; }
+}
 </style>

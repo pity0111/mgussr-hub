@@ -24,7 +24,7 @@ watchEffect(() => {
   <EmberLayer :theme="theme" />
 
   <header class="topbar">
-    <RouterLink to="/" class="brand">
+    <RouterLink to="/" class="brand" aria-label="Guessr Hub">
       <span class="flame">{{ theme === 'minecraft' ? '⛏️' : theme === 'dota' ? '🔥' : '🎮' }}</span>
       <span class="brand-text">Guessr Hub</span>
     </RouterLink>

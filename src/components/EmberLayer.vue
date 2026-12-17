@@ -18,14 +18,14 @@ const EMBERS = Array.from({ length: 70 }, (_, i) => {
   const a = frac(i + 1, 12.9898);
   const b = frac(i + 1, 78.233);
   const c = frac(i + 1, 39.425);
-  return { id: i, left: (i / 70) * 100 + a * 2.4, size: 1.5 + b * 3.4, dur: 13 + c * 16, delay: -(a * 22), sway: -90 + b * 180, op: 0.12 + c * 0.3 };
+  return { id: i, left: 3 + (i / 70) * 94 + a * 1.5, size: 1.5 + b * 3.4, dur: 13 + c * 16, delay: -(a * 22), sway: -90 + b * 180, op: 0.12 + c * 0.3 };
 });
 
 const DUST = Array.from({ length: 30 }, (_, i) => {
   const a = frac(i + 1, 17.113);
   const b = frac(i + 1, 91.771);
   const c = frac(i + 1, 53.117);
-  return { id: i, left: (i / 30) * 100 + a * 4, size: 14 + b * 34, dur: 40 + c * 45, delay: -(a * 60), sway: -160 + c * 320, op: 0.03 + b * 0.05 };
+  return { id: i, left: 3 + (i / 30) * 94 + a * 2, size: 14 + b * 34, dur: 40 + c * 45, delay: -(a * 60), sway: -160 + c * 320, op: 0.03 + b * 0.05 };
 });
 </script>
 
@@ -54,7 +54,8 @@ const DUST = Array.from({ length: 30 }, (_, i) => {
 .layers {
   position: fixed;
   inset: 0;
-  overflow: hidden;
+  overflow: clip;
+  contain: layout paint style;
   pointer-events: none;
   z-index: 0;
   --particle-a: rgba(255, 154, 31, 0.5);
@@ -106,7 +107,7 @@ const DUST = Array.from({ length: 30 }, (_, i) => {
   0% { opacity: 0; transform: translate3d(0, 0, 0) scale(0.7); }
   12% { opacity: var(--op, 0.7); }
   70% { opacity: calc(var(--op, 0.7) * 0.85); }
-  100% { opacity: 0; transform: translate3d(var(--sway, 40px), -108vh, 0) scale(1.25); }
+  100% { opacity: 0; transform: translate3d(clamp(-12vw, var(--sway, 40px), 12vw), -108vh, 0) scale(1.25); }
 }
 
 .floor-glow,
@@ -138,6 +139,16 @@ const DUST = Array.from({ length: 30 }, (_, i) => {
   0% { opacity: 0; transform: translate3d(0, 0, 0); }
   14% { opacity: var(--op, 0.05); }
   76% { opacity: calc(var(--op, 0.05) * 0.8); }
-  100% { opacity: 0; transform: translate3d(var(--sway, 60px), -120vh, 0); }
+  100% { opacity: 0; transform: translate3d(clamp(-12vw, var(--sway, 60px), 12vw), -120vh, 0); }
+}
+
+/* Phones get a much lighter scene: fewer animated layers, no breathing/flicker
+ * on the floor glow, and horizontal drift capped by clamp() above. */
+@media (max-width: 640px) {
+  .dust:nth-child(n + 13),
+  .ember:nth-child(n + 46) { display: none; }
+  .dust { filter: blur(4px); }
+  .floor-glow { height: 22vh; animation: none; opacity: 0.7; }
+  .floor-flame { height: 10vh; animation: none; opacity: 0.6; }
 }
 </style>

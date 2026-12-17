@@ -110,6 +110,8 @@ h1 {
   margin: 1rem auto 0;
   display: inline-flex;
   align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
   gap: 0.6rem;
   font-size: 1.05rem;
   color: var(--text-dim);
@@ -159,7 +161,7 @@ h1 {
 .modes {
   display: grid;
   gap: 1.1rem;
-  grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr));
 }
 
 .mode {
@@ -193,16 +195,18 @@ h1 {
   background: radial-gradient(closest-side, rgba(255, 45, 0, 0.55), transparent 72%);
 }
 
-.mode:hover {
-  border-color: var(--accent);
-  background: rgba(255, 90, 0, 0.12);
-  transform: translateY(-4px);
-  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.5), 0 0 30px rgba(255, 90, 0, 0.3);
-}
+@media (hover: hover) {
+  .mode:hover {
+    border-color: var(--accent);
+    background: rgba(255, 90, 0, 0.12);
+    transform: translateY(-4px);
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.5), 0 0 30px rgba(255, 90, 0, 0.3);
+  }
 
-.mode:hover .mode-flare {
-  opacity: 1;
-  transform: translateY(0) scale(1);
+  .mode:hover .mode-flare {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
 }
 
 .mode:active {
@@ -225,4 +229,12 @@ h1 {
   position: relative;
 }
 .menu-actions { display:flex; justify-content:center; }
+@media (max-width: 640px), (hover: none) {
+  .mode-flare { display: none; }
+}
+@media (max-width: 640px) {
+  .hero { padding-top: 1.5rem; }
+  .mode-title, .mode-blurb { overflow-wrap: anywhere; }
+  .mode { padding: 1.25rem; }
+}
 </style>
