@@ -1,46 +1,3896 @@
-﻿export default {
-  items: [
-    { id: 'diamond_sword', name: 'Алмазный меч', aliases: ['diamond sword', 'алмазный меч'], icon: 'https://minecraft.wiki/images/ItemSprite_diamond-sword.png', category: 'Оружие' },
-    { id: 'iron_pickaxe', name: 'Железная кирка', aliases: ['iron pickaxe', 'железная кирка'], icon: 'https://minecraft.wiki/images/ItemSprite_iron-pickaxe.png', category: 'Инструмент' },
-    { id: 'bow', name: 'Лук', aliases: ['bow', 'лук'], icon: 'https://minecraft.wiki/images/ItemSprite_bow.png', category: 'Оружие' },
-    { id: 'ender_pearl', name: 'Эндер-жемчуг', aliases: ['ender pearl', 'жемчуг края'], icon: 'https://minecraft.wiki/images/ItemSprite_ender-pearl.png', category: 'Предмет' },
-    { id: 'golden_apple', name: 'Золотое яблоко', aliases: ['golden apple', 'золотое яблоко'], icon: 'https://minecraft.wiki/images/ItemSprite_golden-apple.png', category: 'Еда' },
-    { id: 'shield', name: 'Щит', aliases: ['shield', 'щит'], icon: 'https://minecraft.wiki/images/ItemSprite_shield.png', category: 'Снаряжение' },
-    { id: 'tnt', name: 'Динамит', aliases: ['tnt', 'тнт', 'динамит'], icon: 'https://minecraft.wiki/images/BlockSprite_tnt.png', category: 'Блок' },
-    { id: 'torch', name: 'Факел', aliases: ['torch', 'факел'], icon: 'https://minecraft.wiki/images/BlockSprite_torch.png', category: 'Блок' },
-    { id: 'compass', name: 'Компас', aliases: ['compass', 'компас'], icon: 'https://minecraft.wiki/images/ItemSprite_compass.png', category: 'Предмет' },
-    { id: 'fishing_rod', name: 'Удочка', aliases: ['fishing rod', 'удочка'], icon: 'https://minecraft.wiki/images/ItemSprite_fishing-rod.png', category: 'Инструмент' },
-    { id: 'bucket', name: 'Ведро', aliases: ['bucket', 'ведро'], icon: 'https://minecraft.wiki/images/ItemSprite_bucket.png', category: 'Инструмент' },
-    { id: 'bread', name: 'Хлеб', aliases: ['bread', 'хлеб'], icon: 'https://minecraft.wiki/images/ItemSprite_bread.png', category: 'Еда' },
+export default {
+  "mobs": [
+    {
+      "id": "allay",
+      "name": "Тихоня",
+      "aliases": [
+        "allay",
+        "эллей",
+        "тихоня"
+      ],
+      "type": "Мирный",
+      "hp": 20,
+      "spawn": "Лесной особняк / аванпост разбойников (в клетках)",
+      "trait": "Собирает такие же предметы, как у него в руках"
+    },
+    {
+      "id": "armadillo",
+      "name": "Броненосец",
+      "aliases": [
+        "armadillo",
+        "броненосец"
+      ],
+      "type": "Мирный",
+      "hp": 12,
+      "spawn": "Саванна / пустошь",
+      "trait": "Сворачивается в шар от угрозы, роняет щитки броненосца"
+    },
+    {
+      "id": "axolotl",
+      "name": "Аксолотль",
+      "aliases": [
+        "axolotl",
+        "аксолотль"
+      ],
+      "type": "Мирный (водный)",
+      "hp": 14,
+      "spawn": "Пышные пещеры в воде",
+      "trait": "Атакует подводных враждебных мобов и может притворяться мёртвым"
+    },
+    {
+      "id": "bat",
+      "name": "Летучая мышь",
+      "aliases": [
+        "bat",
+        "летучая мышь"
+      ],
+      "type": "Мирный",
+      "hp": 6,
+      "spawn": "Тёмные пещеры",
+      "trait": "Декоративный моб, висит на потолке"
+    },
+    {
+      "id": "camel",
+      "name": "Верблюд",
+      "aliases": [
+        "camel",
+        "верблюд"
+      ],
+      "type": "Мирный",
+      "hp": 32,
+      "spawn": "Деревни в пустыне",
+      "trait": "На нём могут ехать два игрока, высокие мобы не достают"
+    },
+    {
+      "id": "cat",
+      "name": "Кошка",
+      "aliases": [
+        "cat",
+        "кот",
+        "кошка"
+      ],
+      "type": "Мирный",
+      "hp": 10,
+      "spawn": "Деревни / хижина ведьмы",
+      "trait": "Отпугивает криперов и фантомов"
+    },
+    {
+      "id": "chicken",
+      "name": "Курица",
+      "aliases": [
+        "chicken",
+        "курица"
+      ],
+      "type": "Мирный",
+      "hp": 4,
+      "spawn": "Травяные биомы",
+      "trait": "Несёт яйца и не получает урон от падения"
+    },
+    {
+      "id": "cod",
+      "name": "Треска",
+      "aliases": [
+        "cod",
+        "треска"
+      ],
+      "type": "Мирный (водный)",
+      "hp": 3,
+      "spawn": "Океан",
+      "trait": "Рыба, которую можно поймать ведром"
+    },
+    {
+      "id": "cow",
+      "name": "Корова",
+      "aliases": [
+        "cow",
+        "корова"
+      ],
+      "type": "Мирный",
+      "hp": 10,
+      "spawn": "Травяные биомы",
+      "trait": "Даёт молоко, кожу и говядину"
+    },
+    {
+      "id": "donkey",
+      "name": "Осёл",
+      "aliases": [
+        "donkey",
+        "осел",
+        "осёл"
+      ],
+      "type": "Мирный",
+      "hp": 15,
+      "spawn": "Равнины / саванна",
+      "trait": "Можно оседлать и повесить сундук"
+    },
+    {
+      "id": "frog",
+      "name": "Лягушка",
+      "aliases": [
+        "frog",
+        "лягушка"
+      ],
+      "type": "Мирный",
+      "hp": 10,
+      "spawn": "Болото / мангровое болото",
+      "trait": "Ест маленьких слизней и магмовых кубов, даёт фроглайт"
+    },
+    {
+      "id": "glow_squid",
+      "name": "Светящийся спрут",
+      "aliases": [
+        "glow squid",
+        "светящийся спрут"
+      ],
+      "type": "Мирный (водный)",
+      "hp": 10,
+      "spawn": "Тёмные подводные области",
+      "trait": "Светится и роняет светящиеся чернильные мешки"
+    },
+    {
+      "id": "horse",
+      "name": "Лошадь",
+      "aliases": [
+        "horse",
+        "лошадь"
+      ],
+      "type": "Мирный",
+      "hp": 22,
+      "spawn": "Равнины / саванна",
+      "trait": "Можно оседлать; скорость и прыжок зависят от особи"
+    },
+    {
+      "id": "mooshroom",
+      "name": "Муухомор",
+      "aliases": [
+        "mooshroom",
+        "грибная корова",
+        "муухомор"
+      ],
+      "type": "Мирный",
+      "hp": 10,
+      "spawn": "Грибные поля",
+      "trait": "Можно подоить миской для тушёных грибов"
+    },
+    {
+      "id": "mule",
+      "name": "Мул",
+      "aliases": [
+        "mule",
+        "мул"
+      ],
+      "type": "Мирный",
+      "hp": 20,
+      "spawn": "Скрещивание лошади и осла",
+      "trait": "Может нести сундук, но не размножается"
+    },
+    {
+      "id": "ocelot",
+      "name": "Оцелот",
+      "aliases": [
+        "ocelot",
+        "оцелот"
+      ],
+      "type": "Мирный",
+      "hp": 10,
+      "spawn": "Джунгли",
+      "trait": "Боится игрока, отпугивает криперов"
+    },
+    {
+      "id": "parrot",
+      "name": "Попугай",
+      "aliases": [
+        "parrot",
+        "попугай"
+      ],
+      "type": "Мирный",
+      "hp": 6,
+      "spawn": "Джунгли",
+      "trait": "Может сидеть на плече и имитирует звуки мобов"
+    },
+    {
+      "id": "pig",
+      "name": "Свинья",
+      "aliases": [
+        "pig",
+        "свинья"
+      ],
+      "type": "Мирный",
+      "hp": 10,
+      "spawn": "Травяные биомы",
+      "trait": "Можно ездить с седлом и морковкой на удочке"
+    },
+    {
+      "id": "pufferfish",
+      "name": "Иглобрюх",
+      "aliases": [
+        "pufferfish",
+        "иглобрюх"
+      ],
+      "type": "Мирный (водный)",
+      "hp": 3,
+      "spawn": "Тёплый океан",
+      "trait": "Раздувается и отравляет при приближении"
+    },
+    {
+      "id": "rabbit",
+      "name": "Кролик",
+      "aliases": [
+        "rabbit",
+        "кролик"
+      ],
+      "type": "Мирный",
+      "hp": 3,
+      "spawn": "Пустыня / луга / снежные биомы",
+      "trait": "Быстро прыгает, может уронить кроличью лапку"
+    },
+    {
+      "id": "salmon",
+      "name": "Лосось",
+      "aliases": [
+        "salmon",
+        "лосось"
+      ],
+      "type": "Мирный (водный)",
+      "hp": 3,
+      "spawn": "Реки / холодный океан",
+      "trait": "Рыба, плывёт против течения"
+    },
+    {
+      "id": "sheep",
+      "name": "Овца",
+      "aliases": [
+        "sheep",
+        "овца"
+      ],
+      "type": "Мирный",
+      "hp": 8,
+      "spawn": "Травяные биомы",
+      "trait": "Можно стричь для шерсти и красить"
+    },
+    {
+      "id": "skeleton_horse",
+      "name": "Лошадь-скелет",
+      "aliases": [
+        "skeleton horse",
+        "лошадь скелет"
+      ],
+      "type": "Мирный (нежить)",
+      "hp": 15,
+      "spawn": "Во время скелетной ловушки (гром)",
+      "trait": "Не горит на солнце, может ходить под водой"
+    },
+    {
+      "id": "sniffer",
+      "name": "Нюхач",
+      "aliases": [
+        "sniffer",
+        "нюхач"
+      ],
+      "type": "Мирный",
+      "hp": 14,
+      "spawn": "Из яйца нюхача (археология)",
+      "trait": "Вынюхивает древние семена растений"
+    },
+    {
+      "id": "snow_golem",
+      "name": "Снежный голем",
+      "aliases": [
+        "snow golem",
+        "снежный голем",
+        "снеговик"
+      ],
+      "type": "Создаваемый",
+      "hp": 4,
+      "spawn": "Создаётся игроком (снег + тыква)",
+      "trait": "Бросает снежки и оставляет снег под собой"
+    },
+    {
+      "id": "squid",
+      "name": "Спрут",
+      "aliases": [
+        "squid",
+        "спрут"
+      ],
+      "type": "Мирный (водный)",
+      "hp": 10,
+      "spawn": "Реки / океан",
+      "trait": "Выпускает чернила при уроне"
+    },
+    {
+      "id": "strider",
+      "name": "Лавомерка",
+      "aliases": [
+        "strider",
+        "лавомерка",
+        "страйдер"
+      ],
+      "type": "Мирный",
+      "hp": 20,
+      "spawn": "Лавовые озёра в Незере",
+      "trait": "Ходит по лаве, управляется искажённым грибком на удочке"
+    },
+    {
+      "id": "tadpole",
+      "name": "Головастик",
+      "aliases": [
+        "tadpole",
+        "головастик"
+      ],
+      "type": "Мирный (водный)",
+      "hp": 6,
+      "spawn": "Из икры лягушки",
+      "trait": "Вырастает в лягушку в зависимости от биома"
+    },
+    {
+      "id": "tropical_fish",
+      "name": "Тропическая рыба",
+      "aliases": [
+        "tropical fish",
+        "тропическая рыба"
+      ],
+      "type": "Мирный (водный)",
+      "hp": 3,
+      "spawn": "Тёплый океан / пышные пещеры",
+      "trait": "Имеет множество цветовых вариантов"
+    },
+    {
+      "id": "turtle",
+      "name": "Черепаха",
+      "aliases": [
+        "turtle",
+        "черепаха"
+      ],
+      "type": "Мирный",
+      "hp": 30,
+      "spawn": "Пляжи",
+      "trait": "Откладывает яйца, из щитков растёт панцирь черепахи"
+    },
+    {
+      "id": "villager",
+      "name": "Житель",
+      "aliases": [
+        "villager",
+        "житель"
+      ],
+      "type": "Мирный",
+      "hp": 20,
+      "spawn": "Деревни",
+      "trait": "Торгует предметами по профессиям"
+    },
+    {
+      "id": "wandering_trader",
+      "name": "Странствующий торговец",
+      "aliases": [
+        "wandering trader",
+        "странствующий торговец"
+      ],
+      "type": "Мирный",
+      "hp": 20,
+      "spawn": "Случайно рядом с игроком",
+      "trait": "Продаёт редкие природные предметы, приходит с ламами"
+    },
+    {
+      "id": "bee",
+      "name": "Пчела",
+      "aliases": [
+        "bee",
+        "пчела"
+      ],
+      "type": "Нейтральный",
+      "hp": 10,
+      "spawn": "Поляны / рядом с ульями",
+      "trait": "Собирает пыльцу и делает мёд, злится при атаке улья"
+    },
+    {
+      "id": "dolphin",
+      "name": "Дельфин",
+      "aliases": [
+        "dolphin",
+        "дельфин"
+      ],
+      "type": "Нейтральный (водный)",
+      "hp": 10,
+      "spawn": "Океан (кроме холодного)",
+      "trait": "Ускоряет плавание игрока и ведёт к сокровищам"
+    },
+    {
+      "id": "enderman",
+      "name": "Эндермен",
+      "aliases": [
+        "enderman",
+        "эндермен",
+        "странник края"
+      ],
+      "type": "Нейтральный",
+      "hp": 40,
+      "spawn": "Оверворлд / Незер / Край",
+      "trait": "Телепортируется и злится при взгляде в глаза"
+    },
+    {
+      "id": "fox",
+      "name": "Лиса",
+      "aliases": [
+        "fox",
+        "лиса"
+      ],
+      "type": "Нейтральный",
+      "hp": 10,
+      "spawn": "Тайга",
+      "trait": "Может держать предмет во рту и спит днём"
+    },
+    {
+      "id": "goat",
+      "name": "Коза",
+      "aliases": [
+        "goat",
+        "коза"
+      ],
+      "type": "Нейтральный",
+      "hp": 10,
+      "spawn": "Горы",
+      "trait": "Может таранить и прыгать высоко, роняет козий рог"
+    },
+    {
+      "id": "iron_golem",
+      "name": "Железный голем",
+      "aliases": [
+        "iron golem",
+        "железный голем"
+      ],
+      "type": "Нейтральный",
+      "hp": 100,
+      "spawn": "Деревни / создаётся игроком",
+      "trait": "Защищает жителей, не получает урон от падения"
+    },
+    {
+      "id": "llama",
+      "name": "Лама",
+      "aliases": [
+        "llama",
+        "лама"
+      ],
+      "type": "Нейтральный",
+      "hp": 22,
+      "spawn": "Горы / саванна",
+      "trait": "Плюётся и может носить ковры/сундук в караване"
+    },
+    {
+      "id": "panda",
+      "name": "Панда",
+      "aliases": [
+        "panda",
+        "панда"
+      ],
+      "type": "Нейтральный",
+      "hp": 20,
+      "spawn": "Джунгли",
+      "trait": "Имеет разные характеры (ленивая, агрессивная и т.д.)"
+    },
+    {
+      "id": "piglin",
+      "name": "Пиглин",
+      "aliases": [
+        "piglin",
+        "пиглин"
+      ],
+      "type": "Нейтральный",
+      "hp": 16,
+      "spawn": "Незер",
+      "trait": "Атакует без золотой брони, любит бартер золотом"
+    },
+    {
+      "id": "polar_bear",
+      "name": "Белый медведь",
+      "aliases": [
+        "polar bear",
+        "белый медведь"
+      ],
+      "type": "Нейтральный",
+      "hp": 30,
+      "spawn": "Ледяные биомы",
+      "trait": "Становится агрессивным с детёнышем"
+    },
+    {
+      "id": "spider",
+      "name": "Паук",
+      "aliases": [
+        "spider",
+        "паук"
+      ],
+      "type": "Нейтральный/враждебный",
+      "hp": 16,
+      "spawn": "Тёмные места",
+      "trait": "Лазает по стенам, днём нейтрален"
+    },
+    {
+      "id": "trader_llama",
+      "name": "Лама торговца",
+      "aliases": [
+        "trader llama",
+        "лама торговца"
+      ],
+      "type": "Нейтральный",
+      "hp": 22,
+      "spawn": "Со странствующим торговцем",
+      "trait": "Плюётся в атакующих хозяина"
+    },
+    {
+      "id": "wolf",
+      "name": "Волк",
+      "aliases": [
+        "wolf",
+        "волк"
+      ],
+      "type": "Нейтральный",
+      "hp": 20,
+      "spawn": "Леса / тайга",
+      "trait": "Можно приручить костью, атакует цели хозяина"
+    },
+    {
+      "id": "zombified_piglin",
+      "name": "Зомбифицированный пиглин",
+      "aliases": [
+        "zombified piglin",
+        "зомби пиглин",
+        "свинозомби"
+      ],
+      "type": "Нейтральный",
+      "hp": 20,
+      "spawn": "Незер / портал в Оверворлде",
+      "trait": "Становится агрессивным всей группой"
+    },
+    {
+      "id": "blaze",
+      "name": "Ифрит",
+      "aliases": [
+        "blaze",
+        "блейз",
+        "ифрит"
+      ],
+      "type": "Враждебный",
+      "hp": 20,
+      "spawn": "Крепость Незера",
+      "trait": "Летает и стреляет огненными шарами, роняет огненный стержень"
+    },
+    {
+      "id": "bogged",
+      "name": "Болотник",
+      "aliases": [
+        "bogged",
+        "болотник"
+      ],
+      "type": "Враждебный",
+      "hp": 16,
+      "spawn": "Болото / камеры испытаний",
+      "trait": "Скелет-болотник, стреляет отравленными стрелами"
+    },
+    {
+      "id": "breeze",
+      "name": "Вихрь",
+      "aliases": [
+        "breeze",
+        "бриз",
+        "вихрь"
+      ],
+      "type": "Враждебный",
+      "hp": 30,
+      "spawn": "Камеры испытаний",
+      "trait": "Стреляет зарядами ветра, отражает снаряды"
+    },
+    {
+      "id": "creeper",
+      "name": "Крипер",
+      "aliases": [
+        "creeper",
+        "крипер"
+      ],
+      "type": "Враждебный",
+      "hp": 20,
+      "spawn": "Тёмные места Оверворлда",
+      "trait": "Взрывается рядом с игроком"
+    },
+    {
+      "id": "drowned",
+      "name": "Утопленник",
+      "aliases": [
+        "drowned",
+        "утопленник"
+      ],
+      "type": "Враждебный",
+      "hp": 20,
+      "spawn": "Вода / океаны / реки",
+      "trait": "Зомби-водяной, может бросать трезубец"
+    },
+    {
+      "id": "elder_guardian",
+      "name": "Древний страж",
+      "aliases": [
+        "elder guardian",
+        "древний страж"
+      ],
+      "type": "Враждебный",
+      "hp": 80,
+      "spawn": "Подводная крепость",
+      "trait": "Накладывает усталость добычи"
+    },
+    {
+      "id": "endermite",
+      "name": "Эндермит",
+      "aliases": [
+        "endermite",
+        "эндермит"
+      ],
+      "type": "Враждебный",
+      "hp": 8,
+      "spawn": "Иногда при телепортации эндер-жемчугом",
+      "trait": "Маленький моб, атакует игрока"
+    },
+    {
+      "id": "evoker",
+      "name": "Заклинатель",
+      "aliases": [
+        "evoker",
+        "вызыватель",
+        "заклинатель"
+      ],
+      "type": "Враждебный",
+      "hp": 24,
+      "spawn": "Лесной особняк / рейды",
+      "trait": "Призывает вредин и клыки, роняет тотем бессмертия"
+    },
+    {
+      "id": "ghast",
+      "name": "Гаст",
+      "aliases": [
+        "ghast",
+        "гаст"
+      ],
+      "type": "Враждебный",
+      "hp": 10,
+      "spawn": "Незер",
+      "trait": "Летает и стреляет огненными шарами"
+    },
+    {
+      "id": "guardian",
+      "name": "Страж",
+      "aliases": [
+        "guardian",
+        "страж"
+      ],
+      "type": "Враждебный",
+      "hp": 30,
+      "spawn": "Подводная крепость",
+      "trait": "Атакует лазером под водой"
+    },
+    {
+      "id": "hoglin",
+      "name": "Хоглин",
+      "aliases": [
+        "hoglin",
+        "хоглин"
+      ],
+      "type": "Враждебный",
+      "hp": 40,
+      "spawn": "Багровый лес (Незер)",
+      "trait": "Атакует и отбрасывает, боится искажённых грибов"
+    },
+    {
+      "id": "husk",
+      "name": "Кадавр",
+      "aliases": [
+        "husk",
+        "кадавр",
+        "хаск"
+      ],
+      "type": "Враждебный",
+      "hp": 20,
+      "spawn": "Пустыня",
+      "trait": "Пустынный зомби, накладывает голод"
+    },
+    {
+      "id": "magma_cube",
+      "name": "Магмовый куб",
+      "aliases": [
+        "magma cube",
+        "магмовый куб",
+        "магма куб"
+      ],
+      "type": "Враждебный",
+      "hp": 16,
+      "spawn": "Незер",
+      "trait": "Огненный слизень, делится при смерти"
+    },
+    {
+      "id": "phantom",
+      "name": "Фантом",
+      "aliases": [
+        "phantom",
+        "фантом"
+      ],
+      "type": "Враждебный",
+      "hp": 20,
+      "spawn": "Над игроком, который долго не спал",
+      "trait": "Летает ночами и атакует с неба"
+    },
+    {
+      "id": "piglin_brute",
+      "name": "Брутальный пиглин",
+      "aliases": [
+        "piglin brute",
+        "брутальный пиглин"
+      ],
+      "type": "Враждебный",
+      "hp": 50,
+      "spawn": "Бастион в Незере",
+      "trait": "Всегда агрессивен, не торгует золотом"
+    },
+    {
+      "id": "pillager",
+      "name": "Разбойник",
+      "aliases": [
+        "pillager",
+        "разбойник",
+        "пиллагер"
+      ],
+      "type": "Враждебный",
+      "hp": 24,
+      "spawn": "Аванпосты / рейды / патрули",
+      "trait": "Стреляет из арбалета"
+    },
+    {
+      "id": "ravager",
+      "name": "Разоритель",
+      "aliases": [
+        "ravager",
+        "разоритель"
+      ],
+      "type": "Враждебный",
+      "hp": 100,
+      "spawn": "Рейды",
+      "trait": "Большой моб рейда, ломает листья и посевы"
+    },
+    {
+      "id": "shulker",
+      "name": "Шалкер",
+      "aliases": [
+        "shulker",
+        "шалкер"
+      ],
+      "type": "Враждебный",
+      "hp": 30,
+      "spawn": "Города Края",
+      "trait": "Стреляет снарядами, дающими левитацию"
+    },
+    {
+      "id": "silverfish",
+      "name": "Чешуйница",
+      "aliases": [
+        "silverfish",
+        "чешуйница"
+      ],
+      "type": "Враждебный",
+      "hp": 8,
+      "spawn": "Крепость / заражённые блоки",
+      "trait": "Прячется в блоках и зовёт других при атаке"
+    },
+    {
+      "id": "skeleton",
+      "name": "Скелет",
+      "aliases": [
+        "skeleton",
+        "скелет"
+      ],
+      "type": "Враждебный",
+      "hp": 20,
+      "spawn": "Тёмные места Оверворлда",
+      "trait": "Стреляет из лука"
+    },
+    {
+      "id": "slime",
+      "name": "Слизень",
+      "aliases": [
+        "slime",
+        "слизень"
+      ],
+      "type": "Враждебный",
+      "hp": 16,
+      "spawn": "Болота / слайм-чанки",
+      "trait": "Делится на меньших при смерти"
+    },
+    {
+      "id": "stray",
+      "name": "Зимогор",
+      "aliases": [
+        "stray",
+        "зимогор",
+        "страй"
+      ],
+      "type": "Враждебный",
+      "hp": 20,
+      "spawn": "Снежные биомы",
+      "trait": "Скелет, стреляет стрелами замедления"
+    },
+    {
+      "id": "vex",
+      "name": "Вредина",
+      "aliases": [
+        "vex",
+        "вредина",
+        "векс"
+      ],
+      "type": "Враждебный",
+      "hp": 14,
+      "spawn": "Призывается заклинателем",
+      "trait": "Маленький летающий моб с мечом, проходит сквозь блоки"
+    },
+    {
+      "id": "vindicator",
+      "name": "Поборник",
+      "aliases": [
+        "vindicator",
+        "поборник",
+        "виндикатор"
+      ],
+      "type": "Враждебный",
+      "hp": 24,
+      "spawn": "Лесной особняк / рейды",
+      "trait": "Атакует железным топором"
+    },
+    {
+      "id": "warden",
+      "name": "Хранитель",
+      "aliases": [
+        "warden",
+        "хранитель",
+        "варден"
+      ],
+      "type": "Враждебный",
+      "hp": 500,
+      "spawn": "Глубинная тьма (скалк-крикун)",
+      "trait": "Слепой, ориентируется на звук и вибрации, очень силён"
+    },
+    {
+      "id": "witch",
+      "name": "Ведьма",
+      "aliases": [
+        "witch",
+        "ведьма"
+      ],
+      "type": "Враждебный",
+      "hp": 26,
+      "spawn": "Болото / рейды / удар молнии по жителю",
+      "trait": "Бросает зелья и пьёт зелья лечения"
+    },
+    {
+      "id": "wither_skeleton",
+      "name": "Визер-скелет",
+      "aliases": [
+        "wither skeleton",
+        "визер скелет",
+        "скелет иссушитель"
+      ],
+      "type": "Враждебный",
+      "hp": 20,
+      "spawn": "Крепость Незера",
+      "trait": "Высокий скелет с мечом, накладывает иссушение"
+    },
+    {
+      "id": "zoglin",
+      "name": "Зоглин",
+      "aliases": [
+        "zoglin",
+        "зоглин"
+      ],
+      "type": "Враждебный",
+      "hp": 40,
+      "spawn": "Когда хоглин зомбифицируется в Оверворлде",
+      "trait": "Атакует почти всех мобов"
+    },
+    {
+      "id": "zombie",
+      "name": "Зомби",
+      "aliases": [
+        "zombie",
+        "зомби"
+      ],
+      "type": "Враждебный",
+      "hp": 20,
+      "spawn": "Тёмные места Оверворлда",
+      "trait": "Горит на солнце, атакует жителей"
+    },
+    {
+      "id": "zombie_villager",
+      "name": "Зомби-житель",
+      "aliases": [
+        "zombie villager",
+        "зомби житель"
+      ],
+      "type": "Враждебный",
+      "hp": 20,
+      "spawn": "Тёмные места / заражение жителя",
+      "trait": "Можно вылечить зельем слабости и золотым яблоком"
+    },
+    {
+      "id": "ender_dragon",
+      "name": "Эндер-дракон",
+      "aliases": [
+        "ender dragon",
+        "эндер дракон",
+        "дракон края"
+      ],
+      "type": "Босс",
+      "hp": 200,
+      "spawn": "Край",
+      "trait": "Главный босс Края, разрушает блоки и лечится от кристаллов"
+    },
+    {
+      "id": "wither",
+      "name": "Иссушитель",
+      "aliases": [
+        "wither",
+        "визер",
+        "иссушитель"
+      ],
+      "type": "Босс",
+      "hp": 300,
+      "spawn": "Создаётся игроком (песок душ + 3 черепа визер-скелета)",
+      "trait": "Стреляет черепами иссушения и разрушает блоки"
+    }
   ],
-  mobs: [
-    { id: 'creeper', name: 'Крипер', aliases: ['creeper', 'крипер'], icon: 'https://minecraft.wiki/images/EntitySprite_creeper.png', type: 'Враждебный', hp: 20, spawn: 'Оверворлд, тёмные места', trait: 'Взрывается рядом с игроком' },
-    { id: 'zombie', name: 'Зомби', aliases: ['zombie', 'зомби'], icon: 'https://minecraft.wiki/images/EntitySprite_zombie.png', type: 'Враждебный', hp: 20, spawn: 'Оверворлд, тёмные места', trait: 'Горит на солнце, атакует деревенских жителей' },
-    { id: 'skeleton', name: 'Скелет', aliases: ['skeleton', 'скелет'], icon: 'https://minecraft.wiki/images/EntitySprite_skeleton.png', type: 'Враждебный', hp: 20, spawn: 'Оверворлд, тёмные места', trait: 'Стреляет из лука' },
-    { id: 'enderman', name: 'Эндермен', aliases: ['enderman', 'эндермен', 'странник края'], icon: 'https://minecraft.wiki/images/EntitySprite_enderman.png', type: 'Нейтральный', hp: 40, spawn: 'Оверворлд / Край', trait: 'Телепортируется и злится при взгляде в глаза' },
-    { id: 'cow', name: 'Корова', aliases: ['cow', 'корова'], icon: 'https://minecraft.wiki/images/EntitySprite_cow.png', type: 'Мирный', hp: 10, spawn: 'Оверворлд, травяные биомы', trait: 'Даёт молоко, кожу и говядину' },
-    { id: 'spider', name: 'Паук', aliases: ['spider', 'паук'], icon: 'https://minecraft.wiki/images/EntitySprite_spider.png', type: 'Нейтральный/враждебный', hp: 16, spawn: 'Оверворлд, тёмные места', trait: 'Лазает по стенам' },
-    { id: 'slime', name: 'Слизень', aliases: ['slime', 'слизень'], icon: 'https://minecraft.wiki/images/EntitySprite_slime.png', type: 'Враждебный', hp: 16, spawn: 'Болота / слайм-чанки', trait: 'Делится на меньших при смерти' },
-    { id: 'ghast', name: 'Гаст', aliases: ['ghast', 'гаст'], icon: 'https://minecraft.wiki/images/EntitySprite_ghast.png', type: 'Враждебный', hp: 10, spawn: 'Незер', trait: 'Летает и стреляет огненными шарами' },
+  "items": [
+    {
+      "id": "diamond",
+      "name": "Алмаз",
+      "aliases": [
+        "diamond",
+        "алмаз"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_diamond.png",
+      "category": "Материал",
+      "facts": [
+        "Добывается глубоко под землёй",
+        "Выпадает из алмазной руды",
+        "Из него крафтят броню и инструменты",
+        "Синий драгоценный материал"
+      ]
+    },
+    {
+      "id": "iron_ingot",
+      "name": "Железный слиток",
+      "aliases": [
+        "iron ingot",
+        "железный слиток",
+        "железо"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_iron-ingot.png",
+      "category": "Материал",
+      "facts": [
+        "Выплавляется из железной руды",
+        "Используется для инструментов и механизмов",
+        "Нужен для ведра и ножниц",
+        "Базовый металл прогрессии"
+      ]
+    },
+    {
+      "id": "gold_ingot",
+      "name": "Золотой слиток",
+      "aliases": [
+        "gold ingot",
+        "золотой слиток",
+        "золото"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_gold-ingot.png",
+      "category": "Материал",
+      "facts": [
+        "Выплавляется из золотой руды",
+        "Пиглины любят этот металл",
+        "Нужен для золотой еды и часов",
+        "Быстрые, но ломкие инструменты"
+      ]
+    },
+    {
+      "id": "netherite_ingot",
+      "name": "Незеритовый слиток",
+      "aliases": [
+        "netherite ingot",
+        "незерит",
+        "незеритовый слиток"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_netherite-ingot.png",
+      "category": "Материал",
+      "facts": [
+        "Крафтится из незеритового лома и золота",
+        "Улучшает алмазное снаряжение",
+        "Не сгорает в лаве (как предмет)",
+        "Лучший материал для снаряжения"
+      ]
+    },
+    {
+      "id": "coal",
+      "name": "Уголь",
+      "aliases": [
+        "coal",
+        "уголь"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_coal.png",
+      "category": "Материал",
+      "facts": [
+        "Добывается из угольной руды",
+        "Используется как топливо",
+        "Нужен для факелов",
+        "Есть древесный аналог"
+      ]
+    },
+    {
+      "id": "emerald",
+      "name": "Изумруд",
+      "aliases": [
+        "emerald",
+        "изумруд"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_emerald.png",
+      "category": "Материал",
+      "facts": [
+        "Добывается в горах",
+        "Валюта торговли с жителями",
+        "Зелёный драгоценный камень",
+        "Встречается в сундуках"
+      ]
+    },
+    {
+      "id": "lapis",
+      "name": "Лазурит",
+      "aliases": [
+        "lapis lazuli",
+        "лазурит"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_lapis-lazuli.png",
+      "category": "Материал",
+      "facts": [
+        "Добывается из лазуритовой руды",
+        "Нужен для зачарования",
+        "Синий краситель",
+        "Часто встречается под землёй"
+      ]
+    },
+    {
+      "id": "redstone",
+      "name": "Редстоун",
+      "aliases": [
+        "redstone",
+        "редстоун",
+        "красная пыль"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_redstone-dust.png",
+      "category": "Материал",
+      "facts": [
+        "Добывается из редстоуновой руды",
+        "Используется в механизмах",
+        "Передаёт сигнал",
+        "Нужен для компаса и часов"
+      ]
+    },
+    {
+      "id": "copper_ingot",
+      "name": "Медный слиток",
+      "aliases": [
+        "copper ingot",
+        "медь",
+        "медный слиток"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_copper-ingot.png",
+      "category": "Материал",
+      "facts": [
+        "Выплавляется из медной руды",
+        "Нужен для подзорной трубы и молниеотвода",
+        "Окисляется в блоках",
+        "Добавлен в 1.17"
+      ]
+    },
+    {
+      "id": "amethyst_shard",
+      "name": "Аметистовый осколок",
+      "aliases": [
+        "amethyst shard",
+        "аметист",
+        "аметистовый осколок"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_amethyst-shard.png",
+      "category": "Материал",
+      "facts": [
+        "Добывается в аметистовых жеодах",
+        "Нужен для подзорной трубы",
+        "Фиолетовый кристалл",
+        "Добавлен в 1.17"
+      ]
+    },
+    {
+      "id": "quartz",
+      "name": "Незер-кварц",
+      "aliases": [
+        "quartz",
+        "кварц",
+        "незер кварц"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_nether-quartz.png",
+      "category": "Материал",
+      "facts": [
+        "Добывается в Незере",
+        "Используется для компаратора и датчика",
+        "Белый минерал",
+        "Даёт опыт при добыче"
+      ]
+    },
+    {
+      "id": "stick",
+      "name": "Палка",
+      "aliases": [
+        "stick",
+        "палка"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_stick.png",
+      "category": "Материал",
+      "facts": [
+        "Крафтится из досок",
+        "Нужна для инструментов и оружия",
+        "Используется для факелов",
+        "Очень частый ингредиент"
+      ]
+    },
+    {
+      "id": "string",
+      "name": "Нить",
+      "aliases": [
+        "string",
+        "нить"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_string.png",
+      "category": "Материал",
+      "facts": [
+        "Выпадает из пауков",
+        "Нужна для лука и удочки",
+        "Можно получить из паутины",
+        "Используется для поводка"
+      ]
+    },
+    {
+      "id": "feather",
+      "name": "Перо",
+      "aliases": [
+        "feather",
+        "перо"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_feather.png",
+      "category": "Материал",
+      "facts": [
+        "Выпадает из куриц",
+        "Нужно для стрел",
+        "Также выпадает из попугаев",
+        "Используется в крафте кисти"
+      ]
+    },
+    {
+      "id": "leather",
+      "name": "Кожа",
+      "aliases": [
+        "leather",
+        "кожа"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_leather.png",
+      "category": "Материал",
+      "facts": [
+        "Выпадает из коров и других мобов",
+        "Нужна для книг и брони",
+        "Используется для рамки",
+        "Можно сделать из кроличьей шкуры"
+      ]
+    },
+    {
+      "id": "gunpowder",
+      "name": "Порох",
+      "aliases": [
+        "gunpowder",
+        "порох"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_gunpowder.png",
+      "category": "Материал",
+      "facts": [
+        "Выпадает из криперов",
+        "Нужен для TNT и фейерверков",
+        "Используется для взрывных зелий",
+        "Также падает с ведьм/гастов"
+      ]
+    },
+    {
+      "id": "blaze_rod",
+      "name": "Огненный стержень",
+      "aliases": [
+        "blaze rod",
+        "стержень ифрита",
+        "огненный стержень"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_blaze-rod.png",
+      "category": "Материал",
+      "facts": [
+        "Выпадает из ифритов",
+        "Нужен для зельеварки",
+        "Крафтится в огненный порошок",
+        "Добывается в крепости Незера"
+      ]
+    },
+    {
+      "id": "ender_pearl",
+      "name": "Эндер-жемчуг",
+      "aliases": [
+        "ender pearl",
+        "эндер жемчуг",
+        "жемчуг края"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_ender-pearl.png",
+      "category": "Предмет",
+      "facts": [
+        "Выпадает из эндерменов",
+        "Телепортирует при броске",
+        "Нужен для ока Эндера",
+        "Наносит урон при телепортации"
+      ]
+    },
+    {
+      "id": "eye_of_ender",
+      "name": "Око Эндера",
+      "aliases": [
+        "eye of ender",
+        "око эндера",
+        "око края"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_eye-of-ender.png",
+      "category": "Предмет",
+      "facts": [
+        "Крафтится из жемчуга и огненного порошка",
+        "Ищет крепость",
+        "Активирует портал Края",
+        "Может сломаться"
+      ]
+    },
+    {
+      "id": "nether_star",
+      "name": "Звезда Незера",
+      "aliases": [
+        "nether star",
+        "звезда незера"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_nether-star.png",
+      "category": "Редкий предмет",
+      "facts": [
+        "Выпадает из Иссушителя",
+        "Нужна для маяка",
+        "Очень редкий трофей",
+        "Не крафтится"
+      ]
+    },
+    {
+      "id": "bow",
+      "name": "Лук",
+      "aliases": [
+        "bow",
+        "лук"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_bow.png",
+      "category": "Оружие",
+      "facts": [
+        "Стреляет стрелами",
+        "Крафтится из палок и нитей",
+        "Оружие дальнего боя",
+        "Можно зачаровать"
+      ]
+    },
+    {
+      "id": "crossbow",
+      "name": "Арбалет",
+      "aliases": [
+        "crossbow",
+        "арбалет"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_crossbow.png",
+      "category": "Оружие",
+      "facts": [
+        "Стреляет стрелами и ракетами",
+        "Можно зарядить заранее",
+        "Любим разбойниками",
+        "Крафтится с крюком"
+      ]
+    },
+    {
+      "id": "trident",
+      "name": "Трезубец",
+      "aliases": [
+        "trident",
+        "трезубец"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_trident.png",
+      "category": "Оружие",
+      "facts": [
+        "Редкий дроп утопленника",
+        "Можно метать",
+        "Силен в воде/дожде с чарами",
+        "Не крафтится"
+      ]
+    },
+    {
+      "id": "shield",
+      "name": "Щит",
+      "aliases": [
+        "shield",
+        "щит"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_shield.png",
+      "category": "Снаряжение",
+      "facts": [
+        "Блокирует атаки",
+        "Крафтится из досок и железа",
+        "Можно украсить баннером",
+        "Поднимается ПКМ"
+      ]
+    },
+    {
+      "id": "totem",
+      "name": "Тотем бессмертия",
+      "aliases": [
+        "totem of undying",
+        "тотем бессмертия",
+        "тотем"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_totem-of-undying.png",
+      "category": "Редкий предмет",
+      "facts": [
+        "Выпадает из заклинателя",
+        "Спасает от смерти",
+        "Срабатывает в руке",
+        "Не крафтится"
+      ]
+    },
+    {
+      "id": "elytra",
+      "name": "Элитры",
+      "aliases": [
+        "elytra",
+        "элитры"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_elytra.png",
+      "category": "Снаряжение",
+      "facts": [
+        "Позволяют планировать",
+        "Находятся в городах Края",
+        "Чинятся мембранами",
+        "Надеваются вместо нагрудника"
+      ]
+    },
+    {
+      "id": "diamond_sword",
+      "name": "Алмазный меч",
+      "aliases": [
+        "diamond sword",
+        "алмазный меч"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_diamond-sword.png",
+      "category": "Оружие",
+      "facts": [
+        "Крафтится из алмазов и палки",
+        "Сильный меч ближнего боя",
+        "Улучшается до незеритового",
+        "Можно зачаровать"
+      ]
+    },
+    {
+      "id": "iron_pickaxe",
+      "name": "Железная кирка",
+      "aliases": [
+        "iron pickaxe",
+        "железная кирка"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_iron-pickaxe.png",
+      "category": "Инструмент",
+      "facts": [
+        "Добывает многие ценные руды",
+        "Крафтится из железа и палок",
+        "Средний уровень инструмента",
+        "Популярна в ранней игре"
+      ]
+    },
+    {
+      "id": "diamond_pickaxe",
+      "name": "Алмазная кирка",
+      "aliases": [
+        "diamond pickaxe",
+        "алмазная кирка"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_diamond-pickaxe.png",
+      "category": "Инструмент",
+      "facts": [
+        "Может добывать обсидиан",
+        "Крафтится из алмазов и палок",
+        "Прочная и быстрая",
+        "Улучшается до незеритовой"
+      ]
+    },
+    {
+      "id": "fishing_rod",
+      "name": "Удочка",
+      "aliases": [
+        "fishing rod",
+        "удочка"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_fishing-rod.png",
+      "category": "Инструмент",
+      "facts": [
+        "Ловит рыбу и сокровища",
+        "Крафтится из палок и нитей",
+        "Может притягивать мобов",
+        "Можно зачаровать"
+      ]
+    },
+    {
+      "id": "shears",
+      "name": "Ножницы",
+      "aliases": [
+        "shears",
+        "ножницы"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_shears.png",
+      "category": "Инструмент",
+      "facts": [
+        "Стригут овец",
+        "Крафтятся из двух слитков железа",
+        "Собирают листву и паутину",
+        "Используются на тыквах"
+      ]
+    },
+    {
+      "id": "flint_and_steel",
+      "name": "Огниво",
+      "aliases": [
+        "flint and steel",
+        "огниво"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_flint-and-steel.png",
+      "category": "Инструмент",
+      "facts": [
+        "Поджигает блоки",
+        "Открывает портал в Незер",
+        "Крафтится из железа и кремня",
+        "Может активировать TNT"
+      ]
+    },
+    {
+      "id": "bucket",
+      "name": "Ведро",
+      "aliases": [
+        "bucket",
+        "ведро"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_bucket.png",
+      "category": "Инструмент",
+      "facts": [
+        "Переносит жидкости",
+        "Крафтится из трёх слитков железа",
+        "Ловит рыб и аксолотлей",
+        "Базовый утилитарный предмет"
+      ]
+    },
+    {
+      "id": "compass",
+      "name": "Компас",
+      "aliases": [
+        "compass",
+        "компас"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_compass.png",
+      "category": "Инструмент",
+      "facts": [
+        "Указывает на спавн",
+        "Крафтится из железа и редстоуна",
+        "Можно привязать к магнетиту",
+        "Помогает с навигацией"
+      ]
+    },
+    {
+      "id": "clock",
+      "name": "Часы",
+      "aliases": [
+        "clock",
+        "часы"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_clock.png",
+      "category": "Инструмент",
+      "facts": [
+        "Показывают время суток",
+        "Крафтятся из золота и редстоуна",
+        "Бесполезны в Незере",
+        "Работают в инвентаре"
+      ]
+    },
+    {
+      "id": "spyglass",
+      "name": "Подзорная труба",
+      "aliases": [
+        "spyglass",
+        "подзорная труба"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_spyglass.png",
+      "category": "Инструмент",
+      "facts": [
+        "Приближает изображение",
+        "Крафтится из меди и аметиста",
+        "Замедляет игрока",
+        "Добавлена в 1.17"
+      ]
+    },
+    {
+      "id": "brush",
+      "name": "Кисть",
+      "aliases": [
+        "brush",
+        "кисть"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_brush.png",
+      "category": "Инструмент",
+      "facts": [
+        "Инструмент археологии",
+        "Крафтится из пера, меди и палки",
+        "Раскапывает предметы из песка/гравия",
+        "Добавлена в 1.20"
+      ]
+    },
+    {
+      "id": "mace",
+      "name": "Булава",
+      "aliases": [
+        "mace",
+        "булава"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_mace.png",
+      "category": "Оружие",
+      "facts": [
+        "Урон растёт с высоты падения",
+        "Крафтится из тяжёлого ядра и стержня вихря",
+        "Новое оружие 1.21",
+        "Связана с Breeze"
+      ]
+    },
+    {
+      "id": "wind_charge",
+      "name": "Заряд ветра",
+      "aliases": [
+        "wind charge",
+        "заряд ветра"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_wind-charge.png",
+      "category": "Оружие/утилита",
+      "facts": [
+        "Выпадает из Вихря",
+        "Создаёт порыв ветра",
+        "Подбрасывает сущности",
+        "Появился в 1.21"
+      ]
+    },
+    {
+      "id": "bread",
+      "name": "Хлеб",
+      "aliases": [
+        "bread",
+        "хлеб"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_bread.png",
+      "category": "Еда",
+      "facts": [
+        "Крафтится из пшеницы",
+        "Простая еда",
+        "Часто встречается у жителей",
+        "Удобен в начале игры"
+      ]
+    },
+    {
+      "id": "apple",
+      "name": "Яблоко",
+      "aliases": [
+        "apple",
+        "яблоко"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_apple.png",
+      "category": "Еда",
+      "facts": [
+        "Падает с дубовых листьев",
+        "Съедобный фрукт",
+        "Используется для золотого яблока",
+        "Обычный дроп листвы"
+      ]
+    },
+    {
+      "id": "golden_apple",
+      "name": "Золотое яблоко",
+      "aliases": [
+        "golden apple",
+        "золотое яблоко"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_golden-apple.png",
+      "category": "Еда",
+      "facts": [
+        "Даёт регенерацию и поглощение",
+        "Крафтится из яблока и золота",
+        "Лечит зомби-жителя (с зельем слабости)",
+        "Встречается в луте"
+      ]
+    },
+    {
+      "id": "enchanted_golden_apple",
+      "name": "Зачарованное золотое яблоко",
+      "aliases": [
+        "enchanted golden apple",
+        "зачарованное золотое яблоко",
+        "notch apple",
+        "нотч яблоко"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_enchanted-golden-apple.png",
+      "category": "Еда",
+      "facts": [
+        "Нельзя скрафтить",
+        "Очень редкое",
+        "Даёт мощные эффекты",
+        "Находится в сокровищницах"
+      ]
+    },
+    {
+      "id": "cooked_beef",
+      "name": "Стейк",
+      "aliases": [
+        "steak",
+        "cooked beef",
+        "стейк"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_steak.png",
+      "category": "Еда",
+      "facts": [
+        "Жареная говядина",
+        "Хорошо насыщает",
+        "Получается из коровы",
+        "Одна из лучших обычных ед"
+      ]
+    },
+    {
+      "id": "golden_carrot",
+      "name": "Золотая морковь",
+      "aliases": [
+        "golden carrot",
+        "золотая морковь"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_golden-carrot.png",
+      "category": "Еда",
+      "facts": [
+        "Очень высокая насыщаемость",
+        "Крафтится с золотыми самородками",
+        "Нужна для зелья ночного зрения",
+        "Любима в поздней игре"
+      ]
+    },
+    {
+      "id": "cake",
+      "name": "Торт",
+      "aliases": [
+        "cake",
+        "торт"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_cake.png",
+      "category": "Еда",
+      "facts": [
+        "Ставится как блок",
+        "Едят по кусочкам",
+        "Требует молоко, сахар, яйцо, пшеницу",
+        "Праздничная еда"
+      ]
+    },
+    {
+      "id": "name_tag",
+      "name": "Бирка",
+      "aliases": [
+        "name tag",
+        "бирка"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_name-tag.png",
+      "category": "Предмет",
+      "facts": [
+        "Переименовывает мобов",
+        "Не крафтится",
+        "Работает на наковальне",
+        "Предотвращает деспавн"
+      ]
+    },
+    {
+      "id": "saddle",
+      "name": "Седло",
+      "aliases": [
+        "saddle",
+        "седло"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_saddle.png",
+      "category": "Снаряжение",
+      "facts": [
+        "Позволяет ездить верхом",
+        "Не крафтится (обычно)",
+        "Находится в луте/рыбалке/торговле",
+        "Используется на свинье/лошади/лавомерке"
+      ]
+    },
+    {
+      "id": "lead",
+      "name": "Поводок",
+      "aliases": [
+        "lead",
+        "поводок"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_lead.png",
+      "category": "Предмет",
+      "facts": [
+        "Ведёт мобов за собой",
+        "Крафтится из нитей и слизистого шара",
+        "Можно привязать к забору",
+        "Удобен для фермы"
+      ]
+    },
+    {
+      "id": "firework_rocket",
+      "name": "Фейерверк",
+      "aliases": [
+        "firework rocket",
+        "фейерверк",
+        "ракета"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_firework-rocket.png",
+      "category": "Предмет",
+      "facts": [
+        "Ускоряет полёт на элитрах",
+        "Крафтится из бумаги и пороха",
+        "Запускается арбалетом",
+        "Может иметь взрывную звезду"
+      ]
+    },
+    {
+      "id": "map",
+      "name": "Карта",
+      "aliases": [
+        "map",
+        "карта"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_map.png",
+      "category": "Инструмент",
+      "facts": [
+        "Показывает местность",
+        "Крафтится из бумаги (и компаса)",
+        "Можно увеличивать масштаб",
+        "Помогает в исследованиях"
+      ]
+    },
+    {
+      "id": "arrow",
+      "name": "Стрела",
+      "aliases": [
+        "arrow",
+        "стрела"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_arrow.png",
+      "category": "Боеприпас",
+      "facts": [
+        "Боеприпас для лука/арбалета",
+        "Крафтится из кремня, палки и пера",
+        "Бывает с эффектами зелий",
+        "Выпадает из скелетов"
+      ]
+    },
+    {
+      "id": "bone",
+      "name": "Кость",
+      "aliases": [
+        "bone",
+        "кость"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_bone.png",
+      "category": "Материал",
+      "facts": [
+        "Выпадает из скелетов",
+        "Делается в костную муку",
+        "Приручает волков",
+        "Материал моб-дропа"
+      ]
+    },
+    {
+      "id": "slime_ball",
+      "name": "Сгусток слизи",
+      "aliases": [
+        "slimeball",
+        "слизь",
+        "сгусток слизи"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_slimeball.png",
+      "category": "Материал",
+      "facts": [
+        "Выпадает из слизней",
+        "Нужен для липкого поршня",
+        "Используется для поводка",
+        "Зелёный и липкий (в игре)"
+      ]
+    },
+    {
+      "id": "heart_of_the_sea",
+      "name": "Сердце моря",
+      "aliases": [
+        "heart of the sea",
+        "сердце моря"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_heart-of-the-sea.png",
+      "category": "Редкий предмет",
+      "facts": [
+        "Находится в зарытом кладе",
+        "Нужно для проводника",
+        "Редкий океанский трофей",
+        "Не крафтится"
+      ]
+    },
+    {
+      "id": "echo_shard",
+      "name": "Осколок эха",
+      "aliases": [
+        "echo shard",
+        "осколок эха"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_echo-shard.png",
+      "category": "Материал",
+      "facts": [
+        "Находится в древних городах",
+        "Нужен для компаса восстановления",
+        "Связан с 1.19",
+        "Редкий лут"
+      ]
+    },
+    {
+      "id": "goat_horn",
+      "name": "Козий рог",
+      "aliases": [
+        "goat horn",
+        "козий рог"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_goat-horn.png",
+      "category": "Предмет",
+      "facts": [
+        "Издаёт громкий звук",
+        "Выпадает, когда коза таранит блок",
+        "Есть разные мелодии",
+        "Музыкально-сигнальный предмет"
+      ]
+    },
+    {
+      "id": "honey_bottle",
+      "name": "Бутылочка мёда",
+      "aliases": [
+        "honey bottle",
+        "бутылочка мёда",
+        "мёд",
+        "мед"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_honey-bottle.png",
+      "category": "Еда",
+      "facts": [
+        "Снимает отравление",
+        "Собирается из улья/гнезда",
+        "Можно превратить в сахар",
+        "Связана с пчёлами"
+      ]
+    },
+    {
+      "id": "tnt_minecart",
+      "name": "Вагонетка с TNT",
+      "aliases": [
+        "tnt minecart",
+        "вагонетка с динамитом",
+        "вагонетка с тнт"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_tnt-minecart.png",
+      "category": "Транспорт",
+      "facts": [
+        "Ездит по рельсам",
+        "Взрывается при сильном ударе/активации",
+        "Крафтится из TNT и вагонетки",
+        "Используется в механизмах/ловушках"
+      ]
+    }
   ],
-  blocks: [
-    { id: 'obsidian', name: 'Обсидиан', aliases: ['obsidian', 'обсидиан'], icon: 'https://minecraft.wiki/images/BlockSprite_obsidian.png', category: 'Природный/строительный', hardness: 'Очень высокая (нужна алмазная кирка)', tool: 'Кирка', trait: 'Используется для портала в Незер' },
-    { id: 'diamond_ore', name: 'Алмазная руда', aliases: ['diamond ore', 'алмазная руда'], icon: 'https://minecraft.wiki/images/BlockSprite_diamond-ore.png', category: 'Руда', hardness: 'Средняя', tool: 'Железная+ кирка', trait: 'Выпадает алмаз (или само с Шёлковым касанием)' },
-    { id: 'oak_log', name: 'Дубовое бревно', aliases: ['oak log', 'дубовое бревно', 'бревно'], icon: 'https://minecraft.wiki/images/BlockSprite_oak-log.png', category: 'Дерево', hardness: 'Низкая', tool: 'Топор', trait: 'Базовый ресурс для крафта в начале игры' },
-    { id: 'crafting_table', name: 'Верстак', aliases: ['crafting table', 'верстак'], icon: 'https://minecraft.wiki/images/BlockSprite_crafting-table.png', category: 'Функциональный', hardness: 'Низкая', tool: 'Топор', trait: 'Открывает сетку крафта 3x3' },
-    { id: 'furnace', name: 'Печь', aliases: ['furnace', 'печь', 'печка'], icon: 'https://minecraft.wiki/images/BlockSprite_furnace.png', category: 'Функциональный', hardness: 'Средняя', tool: 'Кирка', trait: 'Плавит руды и готовит еду' },
-    { id: 'chest', name: 'Сундук', aliases: ['chest', 'сундук'], icon: 'https://minecraft.wiki/images/BlockSprite_chest.png', category: 'Функциональный', hardness: 'Низкая', tool: 'Топор', trait: 'Хранит предметы (27 слотов)' },
-    { id: 'sand', name: 'Песок', aliases: ['sand', 'песок'], icon: 'https://minecraft.wiki/images/BlockSprite_sand.png', category: 'Природный', hardness: 'Очень низкая', tool: 'Лопата', trait: 'Падает под действием гравитации' },
-    { id: 'glowstone', name: 'Светокамень', aliases: ['glowstone', 'светокамень', 'светящийся камень'], icon: 'https://minecraft.wiki/images/BlockSprite_glowstone.png', category: 'Природный (Незер)', hardness: 'Низкая', tool: 'Любой', trait: 'Ярко светится и добывается в Незере' },
+  "blocks": [
+    {
+      "id": "stone",
+      "name": "??????",
+      "aliases": [
+        "stone",
+        "??????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_stone.png",
+      "category": "?????????",
+      "hardness": "???????",
+      "tool": "?????",
+      "trait": "??????? ????????? ????, ???????? ??????????"
+    },
+    {
+      "id": "cobblestone",
+      "name": "????????",
+      "aliases": [
+        "cobblestone",
+        "????????",
+        "??????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_cobblestone.png",
+      "category": "????????????",
+      "hardness": "???????",
+      "tool": "?????",
+      "trait": "?????? ????????? ?????? ?????"
+    },
+    {
+      "id": "dirt",
+      "name": "?????",
+      "aliases": [
+        "dirt",
+        "?????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_dirt.png",
+      "category": "?????????",
+      "hardness": "????? ??????",
+      "tool": "??????",
+      "trait": "??????? ???? ???????????"
+    },
+    {
+      "id": "grass_block",
+      "name": "????",
+      "aliases": [
+        "grass block",
+        "????",
+        "????",
+        "?????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_grass-block.png",
+      "category": "?????????",
+      "hardness": "??????",
+      "tool": "??????",
+      "trait": "???????? ??????? ???? ?????"
+    },
+    {
+      "id": "oak_log",
+      "name": "??????? ??????",
+      "aliases": [
+        "oak log",
+        "??????? ??????",
+        "??????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_oak-log.png",
+      "category": "??????",
+      "hardness": "??????",
+      "tool": "?????",
+      "trait": "??????? ????????? ??????"
+    },
+    {
+      "id": "oak_planks",
+      "name": "??????? ?????",
+      "aliases": [
+        "oak planks",
+        "??????? ?????",
+        "?????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_oak-planks.png",
+      "category": "????????????",
+      "hardness": "??????",
+      "tool": "?????",
+      "trait": "????????????? ???????? ??? ??????"
+    },
+    {
+      "id": "sand",
+      "name": "?????",
+      "aliases": [
+        "sand",
+        "?????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_sand.png",
+      "category": "?????????",
+      "hardness": "????? ??????",
+      "tool": "??????",
+      "trait": "??????? ????"
+    },
+    {
+      "id": "gravel",
+      "name": "??????",
+      "aliases": [
+        "gravel",
+        "??????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_gravel.png",
+      "category": "?????????",
+      "hardness": "????? ??????",
+      "tool": "??????",
+      "trait": "???????, ????? ???? ???????"
+    },
+    {
+      "id": "glass",
+      "name": "??????",
+      "aliases": [
+        "glass",
+        "??????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_glass.png",
+      "category": "????????????",
+      "hardness": "????? ??????",
+      "tool": "????? (??? ?????)",
+      "trait": "?????????? ???? ?? ?????"
+    },
+    {
+      "id": "obsidian",
+      "name": "????????",
+      "aliases": [
+        "obsidian",
+        "????????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_obsidian.png",
+      "category": "?????????",
+      "hardness": "????? ???????",
+      "tool": "????????+ ?????",
+      "trait": "???????????? ??? ??????? ? ?????"
+    },
+    {
+      "id": "bedrock",
+      "name": "??????",
+      "aliases": [
+        "bedrock",
+        "??????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_bedrock.png",
+      "category": "?????????",
+      "hardness": "????????????",
+      "tool": "???",
+      "trait": "?????? ??????? ????"
+    },
+    {
+      "id": "diamond_ore",
+      "name": "???????? ????",
+      "aliases": [
+        "diamond ore",
+        "???????? ????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_diamond-ore.png",
+      "category": "????",
+      "hardness": "???????",
+      "tool": "????????+ ?????",
+      "trait": "???????? ???????"
+    },
+    {
+      "id": "iron_ore",
+      "name": "???????? ????",
+      "aliases": [
+        "iron ore",
+        "???????? ????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_iron-ore.png",
+      "category": "????",
+      "hardness": "???????",
+      "tool": "????????+ ?????",
+      "trait": "???????? ??????"
+    },
+    {
+      "id": "gold_ore",
+      "name": "??????? ????",
+      "aliases": [
+        "gold ore",
+        "??????? ????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_gold-ore.png",
+      "category": "????",
+      "hardness": "???????",
+      "tool": "????????+ ?????",
+      "trait": "???????? ??????"
+    },
+    {
+      "id": "coal_ore",
+      "name": "???????? ????",
+      "aliases": [
+        "coal ore",
+        "???????? ????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_coal-ore.png",
+      "category": "????",
+      "hardness": "???????",
+      "tool": "?????",
+      "trait": "???????? ????"
+    },
+    {
+      "id": "redstone_ore",
+      "name": "???????????? ????",
+      "aliases": [
+        "redstone ore",
+        "???????????? ????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_redstone-ore.png",
+      "category": "????",
+      "hardness": "???????",
+      "tool": "????????+ ?????",
+      "trait": "???????? ??? ?????"
+    },
+    {
+      "id": "emerald_ore",
+      "name": "?????????? ????",
+      "aliases": [
+        "emerald ore",
+        "?????????? ????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_emerald-ore.png",
+      "category": "????",
+      "hardness": "???????",
+      "tool": "????????+ ?????",
+      "trait": "?????? ?????? ????"
+    },
+    {
+      "id": "ancient_debris",
+      "name": "??????? ???????",
+      "aliases": [
+        "ancient debris",
+        "??????? ???????",
+        "??????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_ancient-debris.png",
+      "category": "???? (?????)",
+      "hardness": "????? ???????",
+      "tool": "????????+ ?????",
+      "trait": "???????? ????????"
+    },
+    {
+      "id": "netherrack",
+      "name": "???????",
+      "aliases": [
+        "netherrack",
+        "???????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_netherrack.png",
+      "category": "????????? (?????)",
+      "hardness": "??????",
+      "tool": "?????",
+      "trait": "???????? ?????? ??????"
+    },
+    {
+      "id": "glowstone",
+      "name": "???????????",
+      "aliases": [
+        "glowstone",
+        "???????????",
+        "?????????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_glowstone.png",
+      "category": "????????? (?????)",
+      "hardness": "??????",
+      "tool": "?????",
+      "trait": "????? ???????? ?????"
+    },
+    {
+      "id": "soul_sand",
+      "name": "????? ???",
+      "aliases": [
+        "soul sand",
+        "????? ???"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_soul-sand.png",
+      "category": "????????? (?????)",
+      "hardness": "??????",
+      "tool": "??????",
+      "trait": "????????? ? ????? ??? ??????????"
+    },
+    {
+      "id": "end_stone",
+      "name": "????????",
+      "aliases": [
+        "end stone",
+        "????????",
+        "?????? ????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_end-stone.png",
+      "category": "????????? (????)",
+      "hardness": "???????",
+      "tool": "?????",
+      "trait": "???????? ???? ????"
+    },
+    {
+      "id": "crafting_table",
+      "name": "???????",
+      "aliases": [
+        "crafting table",
+        "???????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_crafting-table.png",
+      "category": "??????????????",
+      "hardness": "??????",
+      "tool": "?????",
+      "trait": "????????? ????? 3x3"
+    },
+    {
+      "id": "furnace",
+      "name": "????",
+      "aliases": [
+        "furnace",
+        "????",
+        "?????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_furnace.png",
+      "category": "??????????????",
+      "hardness": "???????",
+      "tool": "?????",
+      "trait": "?????? ? ???????"
+    },
+    {
+      "id": "chest",
+      "name": "??????",
+      "aliases": [
+        "chest",
+        "??????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_chest.png",
+      "category": "??????????????",
+      "hardness": "??????",
+      "tool": "?????",
+      "trait": "?????? ????????"
+    },
+    {
+      "id": "ender_chest",
+      "name": "?????-??????",
+      "aliases": [
+        "ender chest",
+        "????? ??????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_ender-chest.png",
+      "category": "??????????????",
+      "hardness": "????? ???????",
+      "tool": "?????",
+      "trait": "?????? ????????? ??????"
+    },
+    {
+      "id": "anvil",
+      "name": "??????????",
+      "aliases": [
+        "anvil",
+        "??????????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_anvil.png",
+      "category": "??????????????",
+      "hardness": "???????",
+      "tool": "?????",
+      "trait": "????? ? ???????????????"
+    },
+    {
+      "id": "enchanting_table",
+      "name": "??????????? ????",
+      "aliases": [
+        "enchanting table",
+        "??????????? ????",
+        "???? ???????????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_enchanting-table.png",
+      "category": "??????????????",
+      "hardness": "???????",
+      "tool": "?????",
+      "trait": "???????????? ????????"
+    },
+    {
+      "id": "brewing_stand",
+      "name": "??????????",
+      "aliases": [
+        "brewing stand",
+        "??????????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_brewing-stand.png",
+      "category": "??????????????",
+      "hardness": "???????",
+      "tool": "?????",
+      "trait": "????? ?????"
+    },
+    {
+      "id": "smithing_table",
+      "name": "???? ???????",
+      "aliases": [
+        "smithing table",
+        "???? ???????",
+        "????????? ????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_smithing-table.png",
+      "category": "??????????????",
+      "hardness": "??????",
+      "tool": "?????",
+      "trait": "??????? ?????????? ? ???????"
+    },
+    {
+      "id": "bookshelf",
+      "name": "??????? ?????",
+      "aliases": [
+        "bookshelf",
+        "??????? ?????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_bookshelf.png",
+      "category": "????????????",
+      "hardness": "??????",
+      "tool": "?????",
+      "trait": "????????? ??????????? ????"
+    },
+    {
+      "id": "tnt",
+      "name": "TNT",
+      "aliases": [
+        "tnt",
+        "???",
+        "???????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_tnt.png",
+      "category": "????????/??????",
+      "hardness": "????? ??????",
+      "tool": "?????",
+      "trait": "??????????"
+    },
+    {
+      "id": "spawner",
+      "name": "????????? ????????",
+      "aliases": [
+        "spawner",
+        "???????",
+        "?????????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_monster-spawner.png",
+      "category": "??????",
+      "hardness": "???????",
+      "tool": "????? (??? ?????)",
+      "trait": "??????? ?????"
+    },
+    {
+      "id": "beacon",
+      "name": "????",
+      "aliases": [
+        "beacon",
+        "????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_beacon.png",
+      "category": "??????????????",
+      "hardness": "???????",
+      "tool": "?????",
+      "trait": "???? ????? ?? ????????"
+    },
+    {
+      "id": "hopper",
+      "name": "???????",
+      "aliases": [
+        "hopper",
+        "???????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_hopper.png",
+      "category": "????????",
+      "hardness": "???????",
+      "tool": "?????",
+      "trait": "?????????? ????????"
+    },
+    {
+      "id": "piston",
+      "name": "???????",
+      "aliases": [
+        "piston",
+        "???????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_piston.png",
+      "category": "????????",
+      "hardness": "???????",
+      "tool": "?????",
+      "trait": "??????? ?????"
+    },
+    {
+      "id": "slime_block",
+      "name": "???? ?????",
+      "aliases": [
+        "slime block",
+        "???? ?????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_slime-block.png",
+      "category": "????????????",
+      "hardness": "????? ??????",
+      "tool": "?????",
+      "trait": "???????? ? ?????? ? ???????"
+    },
+    {
+      "id": "ice",
+      "name": "???",
+      "aliases": [
+        "ice",
+        "???",
+        "???"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_ice.png",
+      "category": "?????????",
+      "hardness": "??????",
+      "tool": "?????",
+      "trait": "????????? ????"
+    },
+    {
+      "id": "packed_ice",
+      "name": "??????? ???",
+      "aliases": [
+        "packed ice",
+        "??????? ???",
+        "??????? ???"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_packed-ice.png",
+      "category": "?????????",
+      "hardness": "??????",
+      "tool": "?????",
+      "trait": "?? ????, ????? ?????????"
+    },
+    {
+      "id": "cactus",
+      "name": "??????",
+      "aliases": [
+        "cactus",
+        "??????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_cactus.png",
+      "category": "?????????",
+      "hardness": "????? ??????",
+      "tool": "?????",
+      "trait": "????? ????????"
+    },
+    {
+      "id": "sugar_cane",
+      "name": "???????? ????????",
+      "aliases": [
+        "sugar cane",
+        "???????? ????????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_sugar-cane.png",
+      "category": "????????",
+      "hardness": "????? ??????",
+      "tool": "?????",
+      "trait": "?????? ? ????, ????? ??? ??????"
+    },
+    {
+      "id": "water",
+      "name": "????",
+      "aliases": [
+        "water",
+        "????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_water.png",
+      "category": "????????",
+      "hardness": "???",
+      "tool": "?????",
+      "trait": "????? ? ????? ?????"
+    },
+    {
+      "id": "lava",
+      "name": "????",
+      "aliases": [
+        "lava",
+        "????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_lava.png",
+      "category": "????????",
+      "hardness": "???",
+      "tool": "?????",
+      "trait": "??????? ????????, ???????? ?????"
+    },
+    {
+      "id": "magma_block",
+      "name": "?????",
+      "aliases": [
+        "magma block",
+        "?????",
+        "???????? ????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_magma-block.png",
+      "category": "????????? (?????)",
+      "hardness": "??????",
+      "tool": "?????",
+      "trait": "??????? ???? ? ????? ???? ? ????"
+    },
+    {
+      "id": "crying_obsidian",
+      "name": "???????? ????????",
+      "aliases": [
+        "crying obsidian",
+        "???????? ????????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_crying-obsidian.png",
+      "category": "?????????",
+      "hardness": "????? ???????",
+      "tool": "????????+ ?????",
+      "trait": "????????, ????? ??? ????? ???????????"
+    },
+    {
+      "id": "sculk",
+      "name": "?????",
+      "aliases": [
+        "sculk",
+        "?????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_sculk.png",
+      "category": "????????? (????????? ????)",
+      "hardness": "????? ??????",
+      "tool": "??????",
+      "trait": "???????????????? ????? ?? ??????? ?????"
+    },
+    {
+      "id": "amethyst_block",
+      "name": "??????????? ????",
+      "aliases": [
+        "amethyst block",
+        "??????????? ????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite-block-of-amethyst.png",
+      "category": "?????????",
+      "hardness": "???????",
+      "tool": "?????",
+      "trait": "????? ?????, ??????? ????"
+    },
+    {
+      "id": "deepslate",
+      "name": "????????? ??????",
+      "aliases": [
+        "deepslate",
+        "????????? ??????",
+        "????????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_deepslate.png",
+      "category": "?????????",
+      "hardness": "???????",
+      "tool": "?????",
+      "trait": "?????? ?????? ??????"
+    },
+    {
+      "id": "moss_block",
+      "name": "???? ???",
+      "aliases": [
+        "moss block",
+        "???? ???",
+        "???"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_moss-block.png",
+      "category": "?????????",
+      "hardness": "????? ??????",
+      "tool": "??????",
+      "trait": "???????????????? ??????? ?????"
+    },
+    {
+      "id": "bell",
+      "name": "???????",
+      "aliases": [
+        "bell",
+        "???????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_bell.png",
+      "category": "??????????????",
+      "hardness": "???????",
+      "tool": "?????",
+      "trait": "?????? ??????? ??? ???????"
+    },
+    {
+      "id": "campfire",
+      "name": "??????",
+      "aliases": [
+        "campfire",
+        "??????",
+        "??????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_campfire.png",
+      "category": "??????????????",
+      "hardness": "??????",
+      "tool": "?????",
+      "trait": "??????? ??? ? ???? ???"
+    },
+    {
+      "id": "lantern",
+      "name": "??????",
+      "aliases": [
+        "lantern",
+        "??????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_lantern.png",
+      "category": "????????????",
+      "hardness": "???????",
+      "tool": "?????",
+      "trait": "????????? ???????? ?????"
+    },
+    {
+      "id": "sea_lantern",
+      "name": "??????? ??????",
+      "aliases": [
+        "sea lantern",
+        "??????? ??????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_sea-lantern.png",
+      "category": "??????????",
+      "hardness": "??????",
+      "tool": "?????",
+      "trait": "???????? ? ????????? ?????????"
+    },
+    {
+      "id": "prismarine",
+      "name": "?????????",
+      "aliases": [
+        "prismarine",
+        "?????????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_prismarine.png",
+      "category": "????????????",
+      "hardness": "???????",
+      "tool": "?????",
+      "trait": "???? ????????? ????????"
+    },
+    {
+      "id": "purpur_block",
+      "name": "????????? ????",
+      "aliases": [
+        "purpur block",
+        "??????",
+        "????????? ????"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_purpur-block.png",
+      "category": "???????????? (????)",
+      "hardness": "???????",
+      "tool": "?????",
+      "trait": "???????? ??????? ????"
+    }
   ],
-  recipes: [
-    { id: 'wooden_pickaxe', name: 'Деревянная кирка', aliases: ['wooden pickaxe', 'деревянная кирка'], icon: 'https://minecraft.wiki/images/ItemSprite_wooden-pickaxe.png', ingredients: ['Доски x3', 'Палки x2'] },
-    { id: 'torch', name: 'Факел', aliases: ['torch', 'факел'], icon: 'https://minecraft.wiki/images/BlockSprite_torch.png', ingredients: ['Уголь/древесный уголь x1', 'Палка x1'] },
-    { id: 'bed', name: 'Кровать', aliases: ['bed', 'кровать'], icon: 'https://minecraft.wiki/images/ItemSprite_red-bed.png', ingredients: ['Шерсть x3', 'Доски x3'] },
-    { id: 'chest', name: 'Сундук', aliases: ['chest', 'сундук'], icon: 'https://minecraft.wiki/images/BlockSprite_chest.png', ingredients: ['Доски x8'] },
-    { id: 'furnace', name: 'Печь', aliases: ['furnace', 'печь'], icon: 'https://minecraft.wiki/images/BlockSprite_furnace.png', ingredients: ['Булыжник x8'] },
-    { id: 'iron_sword', name: 'Железный меч', aliases: ['iron sword', 'железный меч'], icon: 'https://minecraft.wiki/images/ItemSprite_iron-sword.png', ingredients: ['Железный слиток x2', 'Палка x1'] },
-    { id: 'bucket', name: 'Ведро', aliases: ['bucket', 'ведро'], icon: 'https://minecraft.wiki/images/ItemSprite_bucket.png', ingredients: ['Железный слиток x3'] },
-    { id: 'cake', name: 'Торт', aliases: ['cake', 'торт'], icon: 'https://minecraft.wiki/images/ItemSprite_cake.png', ingredients: ['Молоко x3', 'Сахар x2', 'Яйцо x1', 'Пшеница x3'] },
+  "recipes": [
+    {
+      "id": "stick",
+      "name": "Палка",
+      "aliases": [
+        "stick",
+        "палка"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_stick.png",
+      "ingredients": [
+        "Доски x2"
+      ]
+    },
+    {
+      "id": "torch",
+      "name": "Факел",
+      "aliases": [
+        "torch",
+        "факел"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_torch.png",
+      "ingredients": [
+        "Уголь/древесный уголь x1",
+        "Палка x1"
+      ]
+    },
+    {
+      "id": "crafting_table",
+      "name": "Верстак",
+      "aliases": [
+        "crafting table",
+        "верстак"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_crafting-table.png",
+      "ingredients": [
+        "Доски x4"
+      ]
+    },
+    {
+      "id": "furnace",
+      "name": "Печь",
+      "aliases": [
+        "furnace",
+        "печь",
+        "печка"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_furnace.png",
+      "ingredients": [
+        "Булыжник/чёрный камень x8"
+      ]
+    },
+    {
+      "id": "chest",
+      "name": "Сундук",
+      "aliases": [
+        "chest",
+        "сундук"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_chest.png",
+      "ingredients": [
+        "Доски x8"
+      ]
+    },
+    {
+      "id": "ladder",
+      "name": "Лестница",
+      "aliases": [
+        "ladder",
+        "лестница"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_ladder.png",
+      "ingredients": [
+        "Палки x7"
+      ]
+    },
+    {
+      "id": "fence",
+      "name": "Забор (дубовый)",
+      "aliases": [
+        "fence",
+        "oak fence",
+        "забор"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_oak-fence.png",
+      "ingredients": [
+        "Доски x4",
+        "Палки x2"
+      ]
+    },
+    {
+      "id": "boat",
+      "name": "Лодка",
+      "aliases": [
+        "boat",
+        "лодка"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_oak-boat.png",
+      "ingredients": [
+        "Доски x5"
+      ]
+    },
+    {
+      "id": "wooden_pickaxe",
+      "name": "Деревянная кирка",
+      "aliases": [
+        "wooden pickaxe",
+        "деревянная кирка"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_wooden-pickaxe.png",
+      "ingredients": [
+        "Доски x3",
+        "Палки x2"
+      ]
+    },
+    {
+      "id": "stone_pickaxe",
+      "name": "Каменная кирка",
+      "aliases": [
+        "stone pickaxe",
+        "каменная кирка"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_stone-pickaxe.png",
+      "ingredients": [
+        "Булыжник x3",
+        "Палки x2"
+      ]
+    },
+    {
+      "id": "iron_pickaxe",
+      "name": "Железная кирка",
+      "aliases": [
+        "iron pickaxe",
+        "железная кирка"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_iron-pickaxe.png",
+      "ingredients": [
+        "Железный слиток x3",
+        "Палки x2"
+      ]
+    },
+    {
+      "id": "diamond_pickaxe",
+      "name": "Алмазная кирка",
+      "aliases": [
+        "diamond pickaxe",
+        "алмазная кирка"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_diamond-pickaxe.png",
+      "ingredients": [
+        "Алмаз x3",
+        "Палки x2"
+      ]
+    },
+    {
+      "id": "iron_sword",
+      "name": "Железный меч",
+      "aliases": [
+        "iron sword",
+        "железный меч"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_iron-sword.png",
+      "ingredients": [
+        "Железный слиток x2",
+        "Палка x1"
+      ]
+    },
+    {
+      "id": "diamond_sword",
+      "name": "Алмазный меч",
+      "aliases": [
+        "diamond sword",
+        "алмазный меч"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_diamond-sword.png",
+      "ingredients": [
+        "Алмаз x2",
+        "Палка x1"
+      ]
+    },
+    {
+      "id": "bow",
+      "name": "Лук",
+      "aliases": [
+        "bow",
+        "лук"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_bow.png",
+      "ingredients": [
+        "Палки x3",
+        "Нить x3"
+      ]
+    },
+    {
+      "id": "crossbow",
+      "name": "Арбалет",
+      "aliases": [
+        "crossbow",
+        "арбалет"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_crossbow.png",
+      "ingredients": [
+        "Палки x3",
+        "Железный слиток x2",
+        "Нить x1",
+        "Крюк x1"
+      ]
+    },
+    {
+      "id": "fishing_rod",
+      "name": "Удочка",
+      "aliases": [
+        "fishing rod",
+        "удочка"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_fishing-rod.png",
+      "ingredients": [
+        "Палки x3",
+        "Нить x2"
+      ]
+    },
+    {
+      "id": "shield",
+      "name": "Щит",
+      "aliases": [
+        "shield",
+        "щит"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_shield.png",
+      "ingredients": [
+        "Доски x6",
+        "Железный слиток x1"
+      ]
+    },
+    {
+      "id": "bucket",
+      "name": "Ведро",
+      "aliases": [
+        "bucket",
+        "ведро"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_bucket.png",
+      "ingredients": [
+        "Железный слиток x3"
+      ]
+    },
+    {
+      "id": "shears",
+      "name": "Ножницы",
+      "aliases": [
+        "shears",
+        "ножницы"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_shears.png",
+      "ingredients": [
+        "Железный слиток x2"
+      ]
+    },
+    {
+      "id": "flint_and_steel",
+      "name": "Огниво",
+      "aliases": [
+        "flint and steel",
+        "огниво"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_flint-and-steel.png",
+      "ingredients": [
+        "Железный слиток x1",
+        "Кремень x1"
+      ]
+    },
+    {
+      "id": "bed",
+      "name": "Кровать",
+      "aliases": [
+        "bed",
+        "кровать"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_red-bed.png",
+      "ingredients": [
+        "Шерсть x3",
+        "Доски x3"
+      ]
+    },
+    {
+      "id": "bread",
+      "name": "Хлеб",
+      "aliases": [
+        "bread",
+        "хлеб"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_bread.png",
+      "ingredients": [
+        "Пшеница x3"
+      ]
+    },
+    {
+      "id": "cake",
+      "name": "Торт",
+      "aliases": [
+        "cake",
+        "торт"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_cake.png",
+      "ingredients": [
+        "Молоко x3",
+        "Сахар x2",
+        "Яйцо x1",
+        "Пшеница x3"
+      ]
+    },
+    {
+      "id": "golden_apple",
+      "name": "Золотое яблоко",
+      "aliases": [
+        "golden apple",
+        "золотое яблоко"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_golden-apple.png",
+      "ingredients": [
+        "Золотой слиток x8",
+        "Яблоко x1"
+      ]
+    },
+    {
+      "id": "paper",
+      "name": "Бумага",
+      "aliases": [
+        "paper",
+        "бумага"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_paper.png",
+      "ingredients": [
+        "Сахарный тростник x3"
+      ]
+    },
+    {
+      "id": "book",
+      "name": "Книга",
+      "aliases": [
+        "book",
+        "книга"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_book.png",
+      "ingredients": [
+        "Бумага x3",
+        "Кожа x1"
+      ]
+    },
+    {
+      "id": "bookshelf",
+      "name": "Книжная полка",
+      "aliases": [
+        "bookshelf",
+        "книжная полка"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_bookshelf.png",
+      "ingredients": [
+        "Доски x6",
+        "Книга x3"
+      ]
+    },
+    {
+      "id": "tnt",
+      "name": "TNT",
+      "aliases": [
+        "tnt",
+        "тнт",
+        "динамит"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_tnt.png",
+      "ingredients": [
+        "Порох x5",
+        "Песок/красный песок x4"
+      ]
+    },
+    {
+      "id": "piston",
+      "name": "Поршень",
+      "aliases": [
+        "piston",
+        "поршень"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_piston.png",
+      "ingredients": [
+        "Доски x3",
+        "Булыжник x4",
+        "Железный слиток x1",
+        "Редстоуновая пыль x1"
+      ]
+    },
+    {
+      "id": "compass",
+      "name": "Компас",
+      "aliases": [
+        "compass",
+        "компас"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_compass.png",
+      "ingredients": [
+        "Железный слиток x4",
+        "Редстоуновая пыль x1"
+      ]
+    },
+    {
+      "id": "clock",
+      "name": "Часы",
+      "aliases": [
+        "clock",
+        "часы"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_clock.png",
+      "ingredients": [
+        "Золотой слиток x4",
+        "Редстоуновая пыль x1"
+      ]
+    },
+    {
+      "id": "map",
+      "name": "Пустая карта",
+      "aliases": [
+        "map",
+        "карта",
+        "пустая карта"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_map.png",
+      "ingredients": [
+        "Бумага x8",
+        "Компас x1"
+      ]
+    },
+    {
+      "id": "anvil",
+      "name": "Наковальня",
+      "aliases": [
+        "anvil",
+        "наковальня"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_anvil.png",
+      "ingredients": [
+        "Железный блок x3",
+        "Железный слиток x4"
+      ]
+    },
+    {
+      "id": "enchanting_table",
+      "name": "Чародейский стол",
+      "aliases": [
+        "enchanting table",
+        "чародейский стол",
+        "стол зачарований"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_enchanting-table.png",
+      "ingredients": [
+        "Книга x1",
+        "Алмаз x2",
+        "Обсидиан x4"
+      ]
+    },
+    {
+      "id": "brewing_stand",
+      "name": "Зельеварка",
+      "aliases": [
+        "brewing stand",
+        "зельеварка"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_brewing-stand.png",
+      "ingredients": [
+        "Огненный стержень x1",
+        "Булыжник/чёрный камень x3"
+      ]
+    },
+    {
+      "id": "beacon",
+      "name": "Маяк",
+      "aliases": [
+        "beacon",
+        "маяк"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_beacon.png",
+      "ingredients": [
+        "Стекло x5",
+        "Звезда Незера x1",
+        "Обсидиан x3"
+      ]
+    },
+    {
+      "id": "hopper",
+      "name": "Воронка",
+      "aliases": [
+        "hopper",
+        "воронка"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_hopper.png",
+      "ingredients": [
+        "Железный слиток x5",
+        "Сундук x1"
+      ]
+    },
+    {
+      "id": "ender_chest",
+      "name": "Эндер-сундук",
+      "aliases": [
+        "ender chest",
+        "эндер сундук"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_ender-chest.png",
+      "ingredients": [
+        "Обсидиан x8",
+        "Око Эндера x1"
+      ]
+    },
+    {
+      "id": "jukebox",
+      "name": "Проигрыватель",
+      "aliases": [
+        "jukebox",
+        "проигрыватель"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_jukebox.png",
+      "ingredients": [
+        "Доски x8",
+        "Алмаз x1"
+      ]
+    },
+    {
+      "id": "spyglass",
+      "name": "Подзорная труба",
+      "aliases": [
+        "spyglass",
+        "подзорная труба"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_spyglass.png",
+      "ingredients": [
+        "Аметистовый осколок x1",
+        "Медный слиток x2"
+      ]
+    },
+    {
+      "id": "brush",
+      "name": "Кисть",
+      "aliases": [
+        "brush",
+        "кисть"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_brush.png",
+      "ingredients": [
+        "Перо x1",
+        "Медный слиток x1",
+        "Палка x1"
+      ]
+    },
+    {
+      "id": "mace",
+      "name": "Булава",
+      "aliases": [
+        "mace",
+        "булава"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_mace.png",
+      "ingredients": [
+        "Тяжёлое ядро x1",
+        "Стержень вихря x1"
+      ]
+    },
+    {
+      "id": "campfire",
+      "name": "Костёр",
+      "aliases": [
+        "campfire",
+        "костер",
+        "костёр"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_campfire.png",
+      "ingredients": [
+        "Палки x3",
+        "Уголь/древесный уголь x1",
+        "Брёвна x3"
+      ]
+    },
+    {
+      "id": "firework_rocket",
+      "name": "Фейерверк (ракета)",
+      "aliases": [
+        "firework rocket",
+        "фейерверк",
+        "ракета"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_firework-rocket.png",
+      "ingredients": [
+        "Бумага x1",
+        "Порох x1+"
+      ]
+    },
+    {
+      "id": "item_frame",
+      "name": "Рамка",
+      "aliases": [
+        "item frame",
+        "рамка"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_item-frame.png",
+      "ingredients": [
+        "Палки x8",
+        "Кожа x1"
+      ]
+    },
+    {
+      "id": "lead",
+      "name": "Поводок",
+      "aliases": [
+        "lead",
+        "поводок"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_lead.png",
+      "ingredients": [
+        "Нить x4",
+        "Слизистый шар x1"
+      ]
+    },
+    {
+      "id": "golden_carrot",
+      "name": "Золотая морковь",
+      "aliases": [
+        "golden carrot",
+        "золотая морковь"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_golden-carrot.png",
+      "ingredients": [
+        "Золотой самородок x8",
+        "Морковь x1"
+      ]
+    },
+    {
+      "id": "recovery_compass",
+      "name": "Компас восстановления",
+      "aliases": [
+        "recovery compass",
+        "компас восстановления"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_recovery-compass.png",
+      "ingredients": [
+        "Осколки эха x8",
+        "Компас x1"
+      ]
+    },
+    {
+      "id": "respawn_anchor",
+      "name": "Якорь возрождения",
+      "aliases": [
+        "respawn anchor",
+        "якорь возрождения"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_respawn-anchor.png",
+      "ingredients": [
+        "Плачущий обсидиан x6",
+        "Светокамень x3"
+      ]
+    },
+    {
+      "id": "tnt_minecart",
+      "name": "Вагонетка с TNT",
+      "aliases": [
+        "tnt minecart",
+        "вагонетка с динамитом",
+        "вагонетка с тнт"
+      ],
+      "icon": "https://minecraft.wiki/images/ItemSprite_tnt-minecart.png",
+      "ingredients": [
+        "TNT x1",
+        "Вагонетка x1"
+      ]
+    },
+    {
+      "id": "observer",
+      "name": "Наблюдатель",
+      "aliases": [
+        "observer",
+        "наблюдатель"
+      ],
+      "icon": "https://minecraft.wiki/images/BlockSprite_observer.png",
+      "ingredients": [
+        "Булыжник x6",
+        "Редстоуновая пыль x2",
+        "Кварц Незера x1"
+      ]
+    }
   ],
+  "versions": [
+    {
+      "id": "v1_21_spear",
+      "name": "Копьё",
+      "aliases": [
+        "spear",
+        "копье",
+        "копьё",
+        "spears"
+      ],
+      "prompt": "Копьё (Spear) — в какой версии (major.minor) появилось?",
+      "answer": "1.21",
+      "accepted": [
+        "1.21"
+      ],
+      "explain": "Появилось в линейке 1.21 (1.21.x). Для ответа достаточно 1.21."
+    },
+    {
+      "id": "v1_21_mace",
+      "name": "Булава",
+      "aliases": [
+        "mace",
+        "булава"
+      ],
+      "prompt": "Булава (Mace) — в какой версии появилась?",
+      "answer": "1.21",
+      "accepted": [
+        "1.21"
+      ],
+      "explain": "Добавлена в 1.21 (Tricky Trials)."
+    },
+    {
+      "id": "v1_21_breeze",
+      "name": "Вихрь",
+      "aliases": [
+        "breeze",
+        "бриз",
+        "вихрь"
+      ],
+      "prompt": "Моб Вихрь (Breeze) — в какой версии появился?",
+      "answer": "1.21",
+      "accepted": [
+        "1.21"
+      ],
+      "explain": "Добавлен в 1.21."
+    },
+    {
+      "id": "v1_21_trial",
+      "name": "Камеры испытаний",
+      "aliases": [
+        "trial chambers",
+        "камеры испытаний"
+      ],
+      "prompt": "Камеры испытаний — в какой версии появились?",
+      "answer": "1.21",
+      "accepted": [
+        "1.21"
+      ],
+      "explain": "Добавлены в 1.21."
+    },
+    {
+      "id": "v1_21_bogged",
+      "name": "Болотник",
+      "aliases": [
+        "bogged",
+        "болотник"
+      ],
+      "prompt": "Моб Болотник (Bogged) — в какой версии появился?",
+      "answer": "1.21",
+      "accepted": [
+        "1.21"
+      ],
+      "explain": "Добавлен в 1.21."
+    },
+    {
+      "id": "v1_20_sniffer",
+      "name": "Нюхач",
+      "aliases": [
+        "sniffer",
+        "нюхач"
+      ],
+      "prompt": "Нюхач — в какой версии появился?",
+      "answer": "1.20",
+      "accepted": [
+        "1.20"
+      ],
+      "explain": "Добавлен в 1.20."
+    },
+    {
+      "id": "v1_20_cherry",
+      "name": "Вишнёвая роща",
+      "aliases": [
+        "cherry grove",
+        "вишня",
+        "вишневая роща"
+      ],
+      "prompt": "Вишнёвая роща — в какой версии?",
+      "answer": "1.20",
+      "accepted": [
+        "1.20"
+      ],
+      "explain": "Добавлена в 1.20."
+    },
+    {
+      "id": "v1_20_trim",
+      "name": "Отделка брони",
+      "aliases": [
+        "armor trims",
+        "отделка брони",
+        "тримы"
+      ],
+      "prompt": "Отделка брони (armor trims) — в какой версии?",
+      "answer": "1.20",
+      "accepted": [
+        "1.20"
+      ],
+      "explain": "Добавлена в 1.20."
+    },
+    {
+      "id": "v1_20_arch",
+      "name": "Археология",
+      "aliases": [
+        "archaeology",
+        "археология"
+      ],
+      "prompt": "Археология — в какой версии появилась?",
+      "answer": "1.20",
+      "accepted": [
+        "1.20"
+      ],
+      "explain": "Добавлена в 1.20."
+    },
+    {
+      "id": "v1_20_camel",
+      "name": "Верблюд",
+      "aliases": [
+        "camel",
+        "верблюд"
+      ],
+      "prompt": "Верблюд — в какой версии добавлен?",
+      "answer": "1.20",
+      "accepted": [
+        "1.20"
+      ],
+      "explain": "Добавлен в 1.20."
+    },
+    {
+      "id": "v1_19_warden",
+      "name": "Хранитель",
+      "aliases": [
+        "warden",
+        "варден",
+        "хранитель"
+      ],
+      "prompt": "Хранитель (Warden) — в какой версии?",
+      "answer": "1.19",
+      "accepted": [
+        "1.19"
+      ],
+      "explain": "Добавлен в 1.19."
+    },
+    {
+      "id": "v1_19_deep_dark",
+      "name": "Глубинная тьма",
+      "aliases": [
+        "deep dark",
+        "глубинная тьма"
+      ],
+      "prompt": "Биом Deep Dark — в какой версии?",
+      "answer": "1.19",
+      "accepted": [
+        "1.19"
+      ],
+      "explain": "Добавлен в 1.19."
+    },
+    {
+      "id": "v1_19_frogs",
+      "name": "Лягушки",
+      "aliases": [
+        "frog",
+        "frogs",
+        "лягушки",
+        "лягушка"
+      ],
+      "prompt": "Лягушки — в какой версии добавлены?",
+      "answer": "1.19",
+      "accepted": [
+        "1.19"
+      ],
+      "explain": "Добавлены в 1.19."
+    },
+    {
+      "id": "v1_19_allay",
+      "name": "Тихоня",
+      "aliases": [
+        "allay",
+        "тихоня",
+        "эллей"
+      ],
+      "prompt": "Тихоня (Allay) — в какой версии?",
+      "answer": "1.19",
+      "accepted": [
+        "1.19"
+      ],
+      "explain": "Добавлен в 1.19."
+    },
+    {
+      "id": "v1_19_mangrove",
+      "name": "Мангровые болота",
+      "aliases": [
+        "mangrove",
+        "мангры",
+        "мангровое болото"
+      ],
+      "prompt": "Мангровые болота — в какой версии?",
+      "answer": "1.19",
+      "accepted": [
+        "1.19"
+      ],
+      "explain": "Добавлены в 1.19."
+    },
+    {
+      "id": "v1_18_caves",
+      "name": "Новая генерация мира (Caves & Cliffs II)",
+      "aliases": [
+        "caves and cliffs 2",
+        "пещеры и горы 2"
+      ],
+      "prompt": "Новая генерация пещер/гор (Caves & Cliffs II) — какая версия?",
+      "answer": "1.18",
+      "accepted": [
+        "1.18"
+      ],
+      "explain": "Версия 1.18."
+    },
+    {
+      "id": "v1_17_axolotl",
+      "name": "Аксолотль",
+      "aliases": [
+        "axolotl",
+        "аксолотль"
+      ],
+      "prompt": "Аксолотль — в какой версии?",
+      "answer": "1.17",
+      "accepted": [
+        "1.17"
+      ],
+      "explain": "Добавлен в 1.17."
+    },
+    {
+      "id": "v1_17_amethyst",
+      "name": "Аметист и жеоды",
+      "aliases": [
+        "amethyst",
+        "аметист",
+        "жеоды"
+      ],
+      "prompt": "Аметист и жеоды — в какой версии?",
+      "answer": "1.17",
+      "accepted": [
+        "1.17"
+      ],
+      "explain": "Добавлены в 1.17."
+    },
+    {
+      "id": "v1_17_copper",
+      "name": "Медь",
+      "aliases": [
+        "copper",
+        "медь"
+      ],
+      "prompt": "Медь — в какой версии добавлена?",
+      "answer": "1.17",
+      "accepted": [
+        "1.17"
+      ],
+      "explain": "Добавлена в 1.17."
+    },
+    {
+      "id": "v1_17_goat",
+      "name": "Козы",
+      "aliases": [
+        "goat",
+        "коза",
+        "козы"
+      ],
+      "prompt": "Козы — в какой версии?",
+      "answer": "1.17",
+      "accepted": [
+        "1.17"
+      ],
+      "explain": "Добавлены в 1.17."
+    },
+    {
+      "id": "v1_16_netherite",
+      "name": "Незерит",
+      "aliases": [
+        "netherite",
+        "незерит"
+      ],
+      "prompt": "Незерит — в какой версии добавлен?",
+      "answer": "1.16",
+      "accepted": [
+        "1.16"
+      ],
+      "explain": "Добавлен в 1.16."
+    },
+    {
+      "id": "v1_16_piglin",
+      "name": "Пиглины",
+      "aliases": [
+        "piglin",
+        "пиглин",
+        "пиглины"
+      ],
+      "prompt": "Пиглины — в какой версии добавлены?",
+      "answer": "1.16",
+      "accepted": [
+        "1.16"
+      ],
+      "explain": "Добавлены в 1.16."
+    },
+    {
+      "id": "v1_16_strider",
+      "name": "Лавомерка",
+      "aliases": [
+        "strider",
+        "лавомерка"
+      ],
+      "prompt": "Лавомерка (Strider) — в какой версии?",
+      "answer": "1.16",
+      "accepted": [
+        "1.16"
+      ],
+      "explain": "Добавлена в 1.16."
+    },
+    {
+      "id": "v1_16_ancient_debris",
+      "name": "Древние обломки",
+      "aliases": [
+        "ancient debris",
+        "древние обломки",
+        "дебрис"
+      ],
+      "prompt": "Древние обломки — в какой версии появились?",
+      "answer": "1.16",
+      "accepted": [
+        "1.16"
+      ],
+      "explain": "Появились в 1.16."
+    },
+    {
+      "id": "v1_15_bees",
+      "name": "Пчёлы",
+      "aliases": [
+        "bees",
+        "пчелы",
+        "пчёлы",
+        "bee"
+      ],
+      "prompt": "Пчёлы и ульи — в какой версии?",
+      "answer": "1.15",
+      "accepted": [
+        "1.15"
+      ],
+      "explain": "Добавлены в 1.15."
+    },
+    {
+      "id": "v1_14_villagers",
+      "name": "Village & Pillage (рейды)",
+      "aliases": [
+        "village and pillage",
+        "рейды",
+        "pillager"
+      ],
+      "prompt": "Обновление Village & Pillage (рейды, разбойники) — какая версия?",
+      "answer": "1.14",
+      "accepted": [
+        "1.14"
+      ],
+      "explain": "Версия 1.14."
+    },
+    {
+      "id": "v1_13_trident",
+      "name": "Трезубец",
+      "aliases": [
+        "trident",
+        "трезубец"
+      ],
+      "prompt": "Трезубец — в какой версии добавлен?",
+      "answer": "1.13",
+      "accepted": [
+        "1.13"
+      ],
+      "explain": "Добавлен в 1.13."
+    },
+    {
+      "id": "v1_13_turtles",
+      "name": "Черепахи",
+      "aliases": [
+        "turtle",
+        "черепаха",
+        "черепахи"
+      ],
+      "prompt": "Черепахи — в какой версии добавлены?",
+      "answer": "1.13",
+      "accepted": [
+        "1.13"
+      ],
+      "explain": "Добавлены в 1.13."
+    },
+    {
+      "id": "v1_13_phantoms",
+      "name": "Фантомы",
+      "aliases": [
+        "phantom",
+        "фантом",
+        "phantoms"
+      ],
+      "prompt": "Фантомы — в какой версии?",
+      "answer": "1.13",
+      "accepted": [
+        "1.13"
+      ],
+      "explain": "Добавлены в 1.13."
+    },
+    {
+      "id": "v1_12_concrete",
+      "name": "Бетон",
+      "aliases": [
+        "concrete",
+        "бетон"
+      ],
+      "prompt": "Бетон — в какой версии добавлен?",
+      "answer": "1.12",
+      "accepted": [
+        "1.12"
+      ],
+      "explain": "Добавлен в 1.12."
+    },
+    {
+      "id": "v1_11_totem",
+      "name": "Тотем бессмертия",
+      "aliases": [
+        "totem of undying",
+        "тотем бессмертия"
+      ],
+      "prompt": "Тотем бессмертия — в какой версии?",
+      "answer": "1.11",
+      "accepted": [
+        "1.11"
+      ],
+      "explain": "Добавлен в 1.11."
+    },
+    {
+      "id": "v1_9_elytra",
+      "name": "Элитры",
+      "aliases": [
+        "elytra",
+        "элитры"
+      ],
+      "prompt": "Элитры — в какой версии добавлены?",
+      "answer": "1.9",
+      "accepted": [
+        "1.9"
+      ],
+      "explain": "Добавлены в 1.9."
+    },
+    {
+      "id": "v1_8_monument",
+      "name": "Подводная крепость",
+      "aliases": [
+        "ocean monument",
+        "подводная крепость",
+        "monument"
+      ],
+      "prompt": "Подводная крепость — в какой версии появилась?",
+      "answer": "1.8",
+      "accepted": [
+        "1.8"
+      ],
+      "explain": "Добавлена в 1.8."
+    },
+    {
+      "id": "v1_6_horses",
+      "name": "Лошади",
+      "aliases": [
+        "horse",
+        "лошадь",
+        "лошади"
+      ],
+      "prompt": "Лошади — в какой версии добавлены?",
+      "answer": "1.6",
+      "accepted": [
+        "1.6"
+      ],
+      "explain": "Добавлены в 1.6."
+    },
+    {
+      "id": "v1_5_redstone",
+      "name": "Редстоун-обновление",
+      "aliases": [
+        "redstone update",
+        "компаратор",
+        "воронка",
+        "quartz"
+      ],
+      "prompt": "Редстоун-обновление (воронки, компаратор, кварц) — какая версия?",
+      "answer": "1.5",
+      "accepted": [
+        "1.5"
+      ],
+      "explain": "Версия 1.5."
+    },
+    {
+      "id": "v1_4_wither",
+      "name": "Иссушитель",
+      "aliases": [
+        "wither",
+        "иссушитель",
+        "визер"
+      ],
+      "prompt": "Иссушитель — в какой версии добавлен?",
+      "answer": "1.4",
+      "accepted": [
+        "1.4"
+      ],
+      "explain": "Добавлен в 1.4.2."
+    },
+    {
+      "id": "v1_0_end",
+      "name": "Край и Эндер-дракон",
+      "aliases": [
+        "ender dragon",
+        "end",
+        "край",
+        "эндер дракон"
+      ],
+      "prompt": "Край и Эндер-дракон — в какой версии (релиз)?",
+      "answer": "1.0",
+      "accepted": [
+        "1.0"
+      ],
+      "explain": "Релиз 1.0.0."
+    }
+  ]
 };

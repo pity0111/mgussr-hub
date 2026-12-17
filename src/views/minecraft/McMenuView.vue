@@ -5,10 +5,12 @@ import mcData from '../../data/minecraft/items.js';
 
 const router = useRouter();
 const counts = {
-  item: mcData.items.length,
+  item: mcData.items.filter((i) => i.icon).length,
+  'item-facts': mcData.items.filter((i) => (i.facts || []).length >= 3).length,
   mob: mcData.mobs.length,
-  craft: mcData.recipes.length,
+  craft: mcData.recipes.filter((r) => r.icon && (r.ingredients || []).length).length,
   block: mcData.blocks.length,
+  version: (mcData.versions || []).length,
 };
 </script>
 
@@ -39,7 +41,7 @@ const counts = {
       </button>
     </div>
 
-    <p class="dim note">MVP: данные и режимы можно расширять (больше предметов, рецептов, звуки, достижения и т.д.).</p>
+    <p class="dim note">Режимы с подсказками открывают новую подсказку после каждой ошибки. В режиме версий достаточно указать major.minor (например 1.21).</p>
   </div>
 </template>
 
@@ -57,8 +59,8 @@ h1 { margin:0; font-size:clamp(2.6rem, 8vw, 4.6rem); font-weight:900; letter-spa
 .modes { display:grid; gap:1.1rem; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); }
 .mode { display:flex; flex-direction:column; align-items:flex-start; gap:.5rem; padding:1.5rem 1.6rem; text-align:left; cursor:pointer; }
 .mode::after{ display:none; }
-.mode-flare { position:absolute; inset:auto -30% -70% -30%; height:120%; background:radial-gradient(closest-side, rgba(255,90,0,.45), transparent 72%); opacity:0; transition:opacity .35s ease, transform .45s ease; transform:translateY(18%) scale(.9); pointer-events:none; }
-.mode:hover { border-color:var(--accent); background:rgba(255,90,0,.12); transform:translateY(-4px); box-shadow:0 14px 34px rgba(0,0,0,.5), 0 0 30px rgba(255,90,0,.3); }
+.mode-flare { position:absolute; inset:auto -30% -70% -30%; height:120%; background:radial-gradient(closest-side, color-mix(in srgb, var(--accent) 45%, transparent), transparent 72%); opacity:0; transition:opacity .35s ease, transform .45s ease; transform:translateY(18%) scale(.9); pointer-events:none; }
+.mode:hover { border-color:var(--accent); background:color-mix(in srgb, var(--accent) 14%, transparent); transform:translateY(-4px); box-shadow:0 14px 34px rgba(0,0,0,.5), 0 0 30px color-mix(in srgb, var(--accent) 30%, transparent); }
 .mode:hover .mode-flare { opacity:1; transform:translateY(0) scale(1); }
 .mode-title { font-size:1.4rem; font-weight:800; position:relative; }
 .mode-blurb { font-size:1rem; position:relative; }

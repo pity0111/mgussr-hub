@@ -23,7 +23,7 @@ const router = createRouter({
 
     // Minecraft
     { path: '/minecraft', name: 'mc-menu', component: McMenuView },
-    { path: '/minecraft/play/:mode(item|mob|craft|block)', name: 'mc-play', component: McPlayView },
+    { path: '/minecraft/play/:mode(item|item-facts|mob|craft|block|version)', name: 'mc-play', component: McPlayView },
 
     // Legacy Dota links
     {
