@@ -16,7 +16,7 @@ const games = [
     id: 'minecraft',
     name: 'Minecraft Guesser',
     desc: 'Угадай предмет, блок или моба Minecraft по картинке, крафту и фактам.',
-    tag: '4 режима',
+    tag: '6 режимов',
     to: '/minecraft',
     ready: true,
   },
