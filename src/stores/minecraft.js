@@ -20,9 +20,10 @@ function norm(s) {
 function normVersion(s) {
   const m = String(s || '').trim().match(/(\d+)\.(\d+)(?:\.(\d+))?/);
   if (!m) return norm(s);
-  // accept major.minor (ignore patch) per user request
+  // Accept major.minor (ignore patch) per request.
   return `${m[1]}.${m[2]}`;
 }
+
 function pick(arr, recent = []) {
   const banned = new Set(recent);
   const fresh = arr.filter((x) => !banned.has(x.id));
@@ -112,7 +113,6 @@ export const useMinecraftStore = defineStore('minecraft', {
         if (/^\d+\.\d+$/.test(vq)) {
           return { id: `ver:${vq}`, name: vq, answer: vq, isVersionInput: true };
         }
-        // allow picking a named entry suggestion (maps to its version)
         const byName = this.pool.find((e) => [e.name, e.id, ...(e.aliases || []), e.prompt || ''].some((n) => norm(n) === q));
         if (byName) return { id: `ver:${normVersion(byName.answer)}`, name: normVersion(byName.answer), answer: byName.answer, isVersionInput: true };
         return null;
@@ -126,14 +126,10 @@ export const useMinecraftStore = defineStore('minecraft', {
       const q = norm(query);
       if (!q) return [];
       if (this.mode === 'version') {
-        // Version mode: accept typed version; suggest known version labels/names only when text matches.
         const vq = normVersion(query);
-        const seen = new Set();
         const out = [];
-        // suggest exact typed version as a virtual pick if it looks like a version
         if (/^\d+\.\d+(?:\.\d+)?$/.test(String(query).trim())) {
           out.push({ id: `ver:${vq}`, name: vq, answer: vq, isVersionInput: true });
-          seen.add(vq);
         }
         for (const e of this.pool) {
           const hay = [e.name, e.prompt, ...(e.aliases || [])];
@@ -145,9 +141,6 @@ export const useMinecraftStore = defineStore('minecraft', {
             return best;
           }, -1);
           if (score < 0) continue;
-          const key = normVersion(e.answer);
-          if (seen.has(`name:${e.id}`)) continue;
-          seen.add(`name:${e.id}`);
           out.push({ ...e, _score: score });
         }
         return out
@@ -173,7 +166,6 @@ export const useMinecraftStore = defineStore('minecraft', {
       if (!entity && this.mode === 'version') {
         const vq = normVersion(raw.name ?? raw.answer ?? raw);
         if (/^\d+\.\d+$/.test(vq)) {
-          // wrong version attempt; keep as a synthetic guess entity for feedback
           entity = { id: `ver:${vq}`, name: vq, answer: vq };
         }
       }
@@ -211,11 +203,10 @@ export const useMinecraftStore = defineStore('minecraft', {
       this.record(false);
     },
     record(won) {
-      this.history.unshift({ mode: this.mode, answer: this.answer?.name ?? '?', won, guesses: this.guesses.length, at: Date.now() });
+      this.history.unshift({ mode: this.mode, answer: this.answer?.name ?? this.answer?.answer ?? '?', won, guesses: this.guesses.length, at: Date.now() });
       this.history = this.history.slice(0, 50);
       save('mc-history', this.history);
     },
     resetHistory() { this.history = []; wipe('mc-history'); },
   },
 });
-

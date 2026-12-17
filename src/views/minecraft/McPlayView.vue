@@ -22,8 +22,8 @@ function choose(item) { picked.value = item; input.value = item.name || item.ans
 function submit() {
   const value = picked.value || input.value;
   const res = game.guess(value);
-  if (res.duplicate) message.value = '??? ????????.';
-  else if (!res.entity) message.value = '?? ?????. ?????? ?? ?????????.';
+  if (res.duplicate) message.value = 'Уже пробовал.';
+  else if (!res.entity) message.value = 'Не нашёл. Выбери из подсказок.';
   else message.value = '';
   input.value = '';
   picked.value = null;
@@ -37,76 +37,76 @@ function onEnter() {
 <template>
   <div class="play">
     <header class="head">
-      <button class="btn btn-sm btn-ghost" @click="router.push('/minecraft')">? ??????</button>
+      <button class="btn btn-sm btn-ghost" @click="router.push('/minecraft')">← Режимы</button>
       <div class="head-center">
         <span class="tag tag-accent">{{ game.modeDef.title }}</span>
-        <span class="dim">????? {{ game.round }}</span>
+        <span class="dim">Раунд {{ game.round }}</span>
       </div>
       <span class="tag" :class="game.attemptsLeft <= 2 && !game.isOver ? 'tag-warn' : ''">
-        {{ game.isOver ? '????? ???????' : `???????? ${game.attemptsLeft}` }}
+        {{ game.isOver ? 'Раунд окончен' : `Осталось ${game.attemptsLeft}` }}
       </span>
     </header>
 
     <section class="clue panel">
       <template v-if="game.mode === 'item' && game.answer">
-        <p class="dim">??? ??? ?? ????????</p>
+        <p class="dim">Что это за предмет?</p>
         <div class="icon-wrap">
-          <img :src="game.answer.icon" :alt="game.isOver ? game.answer.name : '???????'" class="mc-icon" :class="{ blurred: !game.isOver && game.revealed <= 1 }" />
+          <img :src="game.answer.icon" :alt="game.isOver ? game.answer.name : 'Предмет'" class="mc-icon" :class="{ blurred: !game.isOver && game.revealed <= 1 }" />
         </div>
-        <p v-if="game.revealed >= 2" class="hint">?????????: <strong>{{ game.answer.category }}</strong></p>
+        <p v-if="game.revealed >= 2" class="hint">Категория: <strong>{{ game.answer.category }}</strong></p>
       </template>
 
       <template v-else-if="game.mode === 'craft' && game.answer">
-        <p class="dim">??? ????????? ?? ???? ????????????? (??????????? ??????????? ?? ??????)</p>
+        <p class="dim">Что крафтится из этих ингредиентов? (ингредиенты открываются по одному)</p>
         <ul class="facts">
           <li v-for="(ing, i) in game.craftFacts" :key="i">{{ ing }}</li>
         </ul>
-        <p v-if="game.revealed < (game.answer.ingredients?.length || 0) && !game.isOver" class="dim small">????????? ?????????? ????????? ????? ??????.</p>
-        <p v-if="game.isOver" class="hint">?????: <strong>{{ game.answer.name }}</strong></p>
+        <p v-if="game.revealed < (game.answer.ingredients?.length || 0) && !game.isOver" class="dim small">Следующий ингредиент откроется после ошибки.</p>
+        <p v-if="game.isOver" class="hint">Ответ: <strong>{{ game.answer.name }}</strong></p>
       </template>
 
       <template v-else-if="game.mode === 'mob' && game.answer">
-        <p class="dim">????? ??? ????</p>
+        <p class="dim">Какой это моб?</p>
         <ul class="facts">
           <li v-for="(f, i) in game.mobFacts" :key="i"><span class="fact-label">{{ f.label }}:</span> {{ f.text }}</li>
         </ul>
-        <p v-if="game.revealed < 4 && !game.isOver" class="dim small">????????? ????????? ????????? ????? ??????.</p>
+        <p v-if="game.revealed < 4 && !game.isOver" class="dim small">Следующая подсказка откроется после ошибки.</p>
       </template>
 
       <template v-else-if="game.mode === 'block' && game.answer">
-        <p class="dim">????? ??? ?????</p>
+        <p class="dim">Какой это блок?</p>
         <ul class="facts">
           <li v-for="(f, i) in game.blockFacts" :key="i"><span class="fact-label">{{ f.label }}:</span> {{ f.text }}</li>
         </ul>
-        <p v-if="game.revealed < 4 && !game.isOver" class="dim small">????????? ????????? ????????? ????? ??????.</p>
+        <p v-if="game.revealed < 4 && !game.isOver" class="dim small">Следующая подсказка откроется после ошибки.</p>
       </template>
 
       <template v-else-if="game.mode === 'item-facts' && game.answer">
-        <p class="dim">?????? ??????? ?? ?????? (????? ??????????? ?? ??????)</p>
+        <p class="dim">Угадай предмет по фактам (факты открываются по одному)</p>
         <div class="icon-wrap small-icon" v-if="game.isOver">
           <img :src="game.answer.icon" :alt="game.answer.name" class="mc-icon" />
         </div>
         <ul class="facts">
           <li v-for="(f, i) in game.itemFacts" :key="i">{{ f }}</li>
         </ul>
-        <p v-if="game.revealed < (game.answer.facts?.length || 0) && !game.isOver" class="dim small">????????? ???? ????????? ????? ??????.</p>
+        <p v-if="game.revealed < (game.answer.facts?.length || 0) && !game.isOver" class="dim small">Следующий факт откроется после ошибки.</p>
       </template>
 
       <template v-else-if="game.mode === 'version' && game.answer">
-        <p class="dim">? ????? ?????? (major.minor) ??? ??????????</p>
+        <p class="dim">В какой версии (major.minor) это появилось?</p>
         <div class="version-prompt">
           <span class="version-name">{{ game.answer.prompt || game.answer.name }}</span>
         </div>
-        <p class="dim small">????? ? ??????? <strong>1.21</strong> (?????????? major.minor, ???? ???? ??? ???? ? 1.21.1).</p>
-        <p v-if="game.isOver" class="hint">??????: <strong>{{ game.answer.answer }}</strong><span v-if="game.answer.explain" class="dim"> ? {{ game.answer.explain }}</span></p>
+        <p class="dim small">Ответ в формате <strong>1.21</strong> (достаточно major.minor, даже если это было в 1.21.1).</p>
+        <p v-if="game.isOver" class="hint">Версия: <strong>{{ game.answer.answer }}</strong><span v-if="game.answer.explain" class="dim"> — {{ game.answer.explain }}</span></p>
       </template>
     </section>
 
     <section v-if="!game.isOver" class="guess">
       <div class="guess-box">
         <form @submit.prevent="onEnter">
-          <input v-model="input" class="input" type="text" :placeholder="game.mode === 'version' ? '????????: 1.21' : '????? ????????...'" autocomplete="off" spellcheck="false" />
-          <button class="btn btn-primary" type="submit" :disabled="!input.trim()">????????</button>
+          <input v-model="input" class="input" type="text" :placeholder="game.mode === 'version' ? 'Например: 1.21' : 'Введи название...'" autocomplete="off" spellcheck="false" />
+          <button class="btn btn-primary" type="submit" :disabled="!input.trim()">Ответить</button>
         </form>
         <ul v-if="suggestions.length" class="suggestions panel">
           <li v-for="s in suggestions" :key="s.id">
@@ -118,7 +118,7 @@ function onEnter() {
         </ul>
         <p v-if="message" class="dim no-match">{{ message }}</p>
       </div>
-      <button class="btn btn-sm btn-ghost give-up" @click="game.giveUp()">???????</button>
+      <button class="btn btn-sm btn-ghost give-up" @click="game.giveUp()">Сдаться</button>
     </section>
 
     <section v-if="game.guesses.length" class="tries panel">
@@ -126,7 +126,7 @@ function onEnter() {
         <li v-for="(g, i) in game.guesses" :key="g.id + '-' + i">
           <img v-if="g.icon" :src="g.icon" alt="" loading="lazy" />
           <span>{{ g.name }}</span>
-          <span v-if="g.correct" class="tag tag-good">?????</span>
+          <span v-if="g.correct" class="tag tag-good">Верно</span>
         </li>
       </ul>
     </section>
@@ -135,14 +135,14 @@ function onEnter() {
       <img v-if="game.answer.icon" :src="game.answer.icon" :alt="game.answer.name" class="result-portrait" />
       <div class="result-body">
         <p class="verdict">
-          <template v-if="game.status === 'won'">????? ? ??? <strong>{{ game.answer.name || game.answer.answer }}</strong></template>
-          <template v-else>??? ? ??? <strong>{{ game.answer.name || game.answer.answer }}</strong></template>
+          <template v-if="game.status === 'won'">Верно — это <strong>{{ game.answer.name || game.answer.answer }}</strong></template>
+          <template v-else>Нет — это <strong>{{ game.answer.name || game.answer.answer }}</strong></template>
         </p>
         <p class="dim" v-if="game.answer.explain && game.mode === 'version'">{{ game.answer.explain }}</p>
-        <p class="dim">{{ game.status === 'won' ? '???????' : '??????? ???????????' }}: {{ game.guesses.length }}.</p>
+        <p class="dim">{{ game.status === 'won' ? 'Попыток' : 'Попытки закончились' }}: {{ game.guesses.length }}.</p>
         <div class="result-actions">
-          <button class="btn btn-primary" @click="game.start(game.mode)">??? ?????</button>
-          <button class="btn btn-ghost" @click="router.push('/minecraft')">? ???????</button>
+          <button class="btn btn-primary" @click="game.start(game.mode)">Ещё раунд</button>
+          <button class="btn btn-ghost" @click="router.push('/minecraft')">К режимам</button>
         </div>
       </div>
     </section>
