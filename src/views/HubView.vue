@@ -20,6 +20,14 @@ const games = [
     to: '/minecraft',
     ready: true,
   },
+  {
+    id: 'next',
+    name: 'Следующая игра',
+    desc: 'Слот для ещё одной угадайки (CS2 / Valorant / LoL и т.д.). Добавляется по тому же шаблону.',
+    tag: 'скоро',
+    to: '/',
+    ready: false,
+  },
 ];
 </script>
 
@@ -46,7 +54,7 @@ const games = [
       >
         <span class="game-flare" aria-hidden="true" />
         <div class="game-top">
-          <span class="game-icon" aria-hidden="true">{{ game.id === 'dota' ? '🔥' : '⛏️' }}</span>
+          <span class="game-icon" aria-hidden="true">{{ game.id === 'dota' ? '🔥' : game.id === 'minecraft' ? '⛏️' : '🎮' }}</span>
           <span class="tag" :class="game.ready ? 'tag-accent' : ''">{{ game.tag }}</span>
         </div>
         <span class="game-title">{{ game.name }}</span>

@@ -76,6 +76,9 @@ function play(mode) {
       </button>
     </div>
 
+    <div class="menu-actions">
+      <RouterLink class="btn btn-sm btn-ghost" to="/dota/stats">Статистика</RouterLink>
+    </div>
     <HeroGallery />
   </div>
 </template>
@@ -221,4 +224,5 @@ h1 {
   margin-top: 0.3rem;
   position: relative;
 }
+.menu-actions { display:flex; justify-content:center; }
 </style>

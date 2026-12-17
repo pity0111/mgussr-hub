@@ -166,7 +166,7 @@ const resultDetail = computed(() => {
 <template>
   <div class="play">
     <header class="head">
-      <button class="btn btn-sm btn-ghost" @click="router.push('/dota')">в†ђ РњРµРЅСЋ</button>
+      <button class="btn btn-sm btn-ghost" @click="router.push('/dota')">← режимы</button>
       <div class="head-center">
         <span class="tag tag-accent">{{ mode.title }}</span>
         <span class="dim">Р Р°СѓРЅРґ {{ game.round }}</span>
@@ -362,7 +362,7 @@ const resultDetail = computed(() => {
           <button class="btn" :class="{ flash: copied }" @click="share">
             {{ copied ? 'РЎРєРѕРїРёСЂРѕРІР°РЅРѕ' : 'РџРѕРґРµР»РёС‚СЊСЃСЏ' }}
           </button>
-          <button class="btn btn-ghost" @click="router.push('/dota')">Р’ РјРµРЅСЋ</button>
+          <button class="btn btn-ghost" @click="router.push('/dota')">К режимам</button>
         </div>
       </div>
     </section>
