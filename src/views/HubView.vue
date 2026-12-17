@@ -1,7 +1,10 @@
 ﻿<script setup>
 import { useRouter } from 'vue-router';
+import { MC_MODE_LIST } from '../stores/minecraft.js';
+import { TRIVIA } from '../data/minecraft/trivia.js';
 
 const router = useRouter();
+const mcModeCount = MC_MODE_LIST.length + Object.keys(TRIVIA).length;
 
 const games = [
   {
@@ -15,8 +18,8 @@ const games = [
   {
     id: 'minecraft',
     name: 'Minecraft Guesser',
-    desc: 'Угадай предмет, блок или моба Minecraft по картинке, крафту и фактам.',
-    tag: '6 режимов',
+    desc: 'Угадай предмет, блок или моба и проверь знания механик Minecraft.',
+    tag: `${mcModeCount} режимов`,
     to: '/minecraft',
     ready: true,
   },

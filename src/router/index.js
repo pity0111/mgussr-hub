@@ -5,6 +5,8 @@ import PlayView from '../views/PlayView.vue';
 import StatsView from '../views/StatsView.vue';
 import McMenuView from '../views/minecraft/McMenuView.vue';
 import McPlayView from '../views/minecraft/McPlayView.vue';
+import McTriviaView from '../views/minecraft/McTriviaView.vue';
+import { TRIVIA } from '../data/minecraft/trivia.js';
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -24,6 +26,7 @@ const router = createRouter({
     // Minecraft
     { path: '/minecraft', name: 'mc-menu', component: McMenuView },
     { path: '/minecraft/play/:mode(item|item-facts|mob|craft|block|version)', name: 'mc-play', component: McPlayView },
+    { path: `/minecraft/trivia/:mode(${Object.keys(TRIVIA).join('|')})`, name: 'mc-trivia', component: McTriviaView },
 
     // Legacy Dota links
     {

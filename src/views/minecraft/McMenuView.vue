@@ -1,16 +1,20 @@
 ﻿<script setup>
 import { useRouter } from 'vue-router';
 import { MC_MODE_LIST } from '../../stores/minecraft.js';
+import { TRIVIA, TRIVIA_MODE_LIST } from '../../data/minecraft/trivia.js';
 import mcData from '../../data/minecraft/items.js';
 
 const router = useRouter();
-function variantWord(n) {
+function plural(n, one, few, many) {
   const mod10 = n % 10;
   const mod100 = n % 100;
-  if (mod10 === 1 && mod100 !== 11) return 'вариант';
-  if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) return 'варианта';
-  return 'вариантов';
+  if (mod10 === 1 && mod100 !== 11) return one;
+  if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) return few;
+  return many;
 }
+const variantWord = (n) => plural(n, 'вариант', 'варианта', 'вариантов');
+const questionWord = (n) => plural(n, 'вопрос', 'вопроса', 'вопросов');
+
 const counts = {
   item: mcData.items.filter((i) => i.icon).length,
   'item-facts': mcData.items.filter((i) => (i.facts || []).length >= 3).length,
@@ -19,6 +23,10 @@ const counts = {
   block: mcData.blocks.length,
   version: (mcData.versions || []).length,
 };
+const triviaCounts = Object.fromEntries(
+  TRIVIA_MODE_LIST.map((mode) => [mode.id, (TRIVIA[mode.id] || []).length]),
+);
+const totalModes = MC_MODE_LIST.length + TRIVIA_MODE_LIST.length;
 </script>
 
 <template>
@@ -28,11 +36,14 @@ const counts = {
       <h1 class="fire-text">Minecraft Guesser</h1>
       <p class="tagline">
         <span class="dot" />
-        Угадай предмет / моба / блок <span class="sep">·</span> {{ MC_MODE_LIST.length }} режимов
-        <span class="sep">·</span> 6 попыток
+        Угадай предмет / моба / блок и проверь знания <span class="sep">·</span> {{ totalModes }} режимов
       </p>
     </div>
 
+    <div class="section-head">
+      <h2>Угадайки</h2>
+      <span class="dim">6 попыток</span>
+    </div>
     <div class="modes">
       <button
         v-for="(mode, i) in MC_MODE_LIST"
@@ -48,7 +59,26 @@ const counts = {
       </button>
     </div>
 
-    <p class="dim note">Режимы с подсказками открывают новую подсказку после каждой ошибки. В режиме версий достаточно указать major.minor (например 1.21).</p>
+    <div class="section-head">
+      <h2>Викторины</h2>
+      <span class="dim">8 вопросов подряд</span>
+    </div>
+    <div class="modes">
+      <button
+        v-for="(mode, i) in TRIVIA_MODE_LIST"
+        :key="mode.id"
+        class="mode panel enter"
+        :style="{ '--i': i + 1 }"
+        @click="router.push(`/minecraft${mode.path}`)"
+      >
+        <span class="mode-flare" aria-hidden="true" />
+        <span class="mode-title">{{ mode.title }}</span>
+        <span class="dim mode-blurb">{{ mode.blurb }}</span>
+        <span class="tag">{{ triviaCounts[mode.id] }} {{ questionWord(triviaCounts[mode.id]) }}</span>
+      </button>
+    </div>
+
+    <p class="dim note">В угадайках новая подсказка открывается после ошибки; в режиме версий достаточно major.minor (например 1.21). В викторинах 8 случайных вопросов и рекорд сохраняется в браузере.</p>
   </div>
 </template>
 
@@ -60,6 +90,8 @@ const counts = {
 .back-link:hover { color: var(--ember); }
 h1 { margin:0; font-size:clamp(2.6rem, 8vw, 4.6rem); font-weight:900; letter-spacing:-.035em; line-height:1; }
 .tagline { margin:1rem auto 0; display:inline-flex; align-items:center; gap:.6rem; font-size:1.05rem; color:var(--text-dim); flex-wrap:wrap; justify-content:center; }
+.section-head { display:flex; align-items:baseline; justify-content:space-between; gap:1rem; margin-top:.25rem; }
+.section-head h2 { margin:0; font-size:1.25rem; }
 .sep { color:var(--accent-hot); opacity:.7; }
 .dot { width:8px; height:8px; border-radius:50%; background:var(--ember); box-shadow:0 0 10px var(--accent-hot); animation:blink 1.9s ease-in-out infinite; }
 @keyframes blink { 0%,100%{ transform:scale(.8); opacity:.55;} 50%{ transform:scale(1.25); opacity:1;} }
