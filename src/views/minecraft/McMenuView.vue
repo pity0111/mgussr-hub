@@ -21,7 +21,7 @@ const counts = {
       <h1 class="fire-text">Minecraft Guesser</h1>
       <p class="tagline">
         <span class="dot" />
-        Угадай предмет / моба / блок <span class="sep">·</span> {{ MC_MODE_LIST.length }} режима
+        Угадай предмет / моба / блок <span class="sep">·</span> {{ MC_MODE_LIST.length }} режимов
         <span class="sep">·</span> 6 попыток
       </p>
     </div>
