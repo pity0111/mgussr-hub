@@ -25,7 +25,7 @@ const WIKI_API = 'https://dota2.fandom.com/api.php';
 const VALVE_FEED = 'https://www.dota2.com/datafeed/herodata';
 /**
  * Image host. The paths in the constants already begin with /apps/dota2/..., so
- * the base must stop at the host — appending /apps/dota2 here produces doubled
+ * the base must stop at the host вЂ” appending /apps/dota2 here produces doubled
  * paths like /apps/dota2/apps/dota2/images/... and every icon 404s.
  */
 const CDN = 'https://cdn.cloudflare.steamstatic.com';
@@ -55,14 +55,14 @@ const RACES_FILE = path.join(ROOT, 'src', 'data', 'hero-races.json');
  * Valve publishes these nowhere; they come from the Dota 2 wiki, which is also
  * where the Referer-free image host is required from (nocookie serves a
  * placeholder to outside referrers). Only heroes with a screen exclusive to
- * them are collected — a screen shared by a group of heroes would be identical
+ * them are collected вЂ” a screen shared by a group of heroes would be identical
  * for every one of them and useless as a clue.
  */
 async function loadLoadingScreens() {
   try {
     const map = JSON.parse(await fs.readFile(LOADING_SCREENS_FILE, 'utf8'));
     const count = Object.keys(map).length;
-    console.log(`· loading screens: ${count} heroes`);
+    console.log(`В· loading screens: ${count} heroes`);
     return map;
   } catch {
     return {};
@@ -73,7 +73,7 @@ async function loadLoadingScreens() {
 async function loadWideArt() {
   try {
     const art = JSON.parse(await fs.readFile(WIDE_ART_FILE, 'utf8'));
-    console.log(`· wide artwork available for ${Object.keys(art).length} heroes`);
+    console.log(`В· wide artwork available for ${Object.keys(art).length} heroes`);
     return art;
   } catch {
     return {};
@@ -90,7 +90,7 @@ async function loadBrokenImages() {
   try {
     const { broken } = JSON.parse(await fs.readFile(BROKEN_IMAGES_FILE, 'utf8'));
     const set = new Set(broken);
-    console.log(`· ${set.size} known-bad icon URLs will be dropped`);
+    console.log(`В· ${set.size} known-bad icon URLs will be dropped`);
     return set;
   } catch {
     return new Set();
@@ -175,14 +175,14 @@ async function syncValveStats(heroesRaw, { refresh }) {
   if (!refresh) {
     try {
       const cached = JSON.parse(await fs.readFile(VALVE_STATS_FILE, 'utf8'));
-      console.log(`· using cached Valve stats for ${Object.keys(cached).length} heroes`);
+      console.log(`В· using cached Valve stats for ${Object.keys(cached).length} heroes`);
       return cached;
     } catch {
-      console.log('· no cached Valve stats, fetching…');
+      console.log('В· no cached Valve stats, fetchingвЂ¦');
     }
   }
 
-  console.log('· fetching Valve hero feed (www.dota2.com)…');
+  console.log('В· fetching Valve hero feed (www.dota2.com)вЂ¦');
   const out = {};
   let done = 0;
 
@@ -219,7 +219,7 @@ async function syncValveStats(heroesRaw, { refresh }) {
            * can be joined onto the constants' ability list.
            *
            * `type` is 1 for ultimates and 0 for everything else, which is the
-           * only reliable ultimate marker available — the constants' `behavior`
+           * only reliable ultimate marker available вЂ” the constants' `behavior`
            * describes targeting, not active/passive/ultimate.
            */
           abilities: Object.fromEntries(
@@ -245,7 +245,7 @@ async function syncValveStats(heroesRaw, { refresh }) {
                  * How long the effect lasts.
                  *
                  * The flat `durations` array is `[0]` for the great majority of
-                 * abilities — Valve only fills it for a handful (Luna's Eclipse,
+                 * abilities вЂ” Valve only fills it for a handful (Luna's Eclipse,
                  * Sand King's Epicenter). The real figure is a named value
                  * carrying the "DURATION:" tooltip heading, so both are read and
                  * the named one is the fallback. Without this the duration column
@@ -259,7 +259,7 @@ async function syncValveStats(heroesRaw, { refresh }) {
                 upgradedByShard: a.ability_has_shard ?? false,
                 /**
                  * Named values carry the real numbers for spells whose damage
-                 * isn't in the flat `damages` array — Mana Void reports 0 there
+                 * isn't in the flat `damages` array вЂ” Mana Void reports 0 there
                  * but has a named `damage` value. Taking the first named
                  * damage-ish value gives every ability a usable figure.
                  */
@@ -280,14 +280,14 @@ async function syncValveStats(heroesRaw, { refresh }) {
       /* keep going; constants act as the fallback */
     }
     done++;
-    if (done % 25 === 0) process.stdout.write(`\r  …${done}`);
+    if (done % 25 === 0) process.stdout.write(`\r  вЂ¦${done}`);
     await sleep(300);
   }
   process.stdout.write('\r');
 
   await fs.mkdir(path.dirname(VALVE_STATS_FILE), { recursive: true });
   await fs.writeFile(VALVE_STATS_FILE, JSON.stringify(out, null, 1));
-  console.log(`  ✓ Valve stats for ${Object.keys(out).length} heroes`);
+  console.log(`  вњ“ Valve stats for ${Object.keys(out).length} heroes`);
   return out;
 }
 
@@ -369,14 +369,14 @@ function buildStats(raw, valve = {}) {
      * Level-1 health pool, i.e. the number a player sees on a fresh hero.
      *
      * Valve publishes it directly as max_health, which is what we prefer. The
-     * fallback is base_health + 22 * base_str: base_health is a flat 120 for
-     * every hero, and strength is worth a fixed 22 HP, so that expression
-     * reproduces Valve's max_health for all 127 heroes in the roster.
+     * fallback is base_health + 20 * base_str: since the 7.40-era health rework
+     * base_health is 200 for every hero and strength is worth a fixed 20 HP, so
+     * that expression reproduces Valve's max_health for the current roster.
      *
      * Strength can legitimately be 0 (Medusa is agility-based), which yields
-     * the flat 120 pool.
+     * the flat base health pool.
      */
-    health: pick(valve.maxHealth, raw.base_health + 22 * baseStr),
+    health: pick(valve.maxHealth, raw.base_health + 20 * baseStr),
     /**
      * Level-1 armor, i.e. the number on a fresh hero's stat sheet.
      *
@@ -436,7 +436,7 @@ function isPassiveBehavior(behavior) {
 }
 
 async function fetchHeroes() {
-  console.log('· fetching constants (heroes.json, abilities.json)…');
+  console.log('В· fetching constants (heroes.json, abilities.json)вЂ¦');
   const [heroesRaw, abilitiesRaw] = await Promise.all([
     getJson(`${CONSTANTS_BASE}/heroes.json`),
     getJson(`${CONSTANTS_BASE}/abilities.json`),
@@ -477,7 +477,7 @@ async function fetchHeroes() {
 
   for (const [id, ability] of Object.entries(abilitiesRaw)) {
     // Innate/ability-granted variants (countershield_ally, antimage_mana_thirst,
-    // …) are noise for a "name this hero's ability" clue.
+    // вЂ¦) are noise for a "name this hero's ability" clue.
     if (/(^|_)(ally|hidden|boss|creep|summon)/.test(id)) continue;
     if (!ability.dname) continue;
 
@@ -530,7 +530,7 @@ async function fetchHeroes() {
            */
           description: v.description ?? null,
           // `behavior` in the constants is the targeting type ("Point Target",
-          // ["Unit Target","AOE"], …), which means nothing to a player. The
+          // ["Unit Target","AOE"], вЂ¦), which means nothing to a player. The
           // three states below are what the game itself labels an ability.
           kind: isUltimate ? 'ultimate' : isPassive ? 'passive' : 'active',
           isPassive,
@@ -577,16 +577,16 @@ async function fetchHeroes() {
     })
     .sort((a, b) => a.id - b.id);
 
-  console.log(`  ✓ ${heroes.length} heroes, ${heroes.reduce((n, h) => n + h.abilities.length, 0)} abilities`);
+  console.log(`  вњ“ ${heroes.length} heroes, ${heroes.reduce((n, h) => n + h.abilities.length, 0)} abilities`);
   const withNone = heroes.filter((h) => h.abilities.length === 0).map((h) => h.name);
   if (withNone.length) console.log(`  ! no abilities matched for: ${withNone.join(', ')}`);
-  if (unattributed.length) console.log(`  · ${unattributed.length} ability ids matched no hero`);
+  if (unattributed.length) console.log(`  В· ${unattributed.length} ability ids matched no hero`);
   const numbered = heroes.reduce(
     (n, h) => n + h.abilities.filter((a) => a.cooldowns || a.damages || a.manaCosts).length,
     0
   );
   const ults = heroes.reduce((n, h) => n + h.abilities.filter((a) => a.isUltimate).length, 0);
-  console.log(`  ✓ ${numbered} abilities with numbers, ${ults} ultimates identified`);
+  console.log(`  вњ“ ${numbered} abilities with numbers, ${ults} ultimates identified`);
   return heroes;
 }
 
@@ -597,12 +597,12 @@ async function fetchHeroes() {
  * lowercased + stripped of punctuation.
  */
 const PAGE_ALIASES = {
-  natureprophet: 'Nature’s Prophet',
+  natureprophet: 'NatureвЂ™s Prophet',
   'queenofpain': 'Queen of Pain',
   'wraithking': 'Wraith King',
   'outworlddestroyer': 'Outworld Destroyer',
   'antimage': 'Anti-Mage',
-  'naturesprophet': 'Nature’s Prophet',
+  'naturesprophet': 'NatureвЂ™s Prophet',
   'magnataur': 'Magnus',
   'outworlddevourer': 'Outworld Destroyer',
   'treantprotector': 'Treant Protector',
@@ -648,7 +648,7 @@ function parseReleaseDate(wikitext) {
 }
 
 async function fetchReleaseDates(heroes, { concurrency = 6 } = {}) {
-  console.log(`· fetching release dates for ${heroes.length} heroes (concurrency ${concurrency})…`);
+  console.log(`В· fetching release dates for ${heroes.length} heroes (concurrency ${concurrency})вЂ¦`);
   let done = 0;
   let withDate = 0;
   const failures = [];
@@ -674,7 +674,7 @@ async function fetchReleaseDates(heroes, { concurrency = 6 } = {}) {
 
       done++;
       if (done % 10 === 0 || done === heroes.length) {
-        process.stdout.write(`\r  …${done}/${heroes.length}`);
+        process.stdout.write(`\r  вЂ¦${done}/${heroes.length}`);
       }
     }
   }
@@ -682,7 +682,7 @@ async function fetchReleaseDates(heroes, { concurrency = 6 } = {}) {
   await Promise.all(Array.from({ length: concurrency }, worker));
   process.stdout.write('\n');
 
-  console.log(`  ✓ release dates: ${withDate}/${heroes.length}`);
+  console.log(`  вњ“ release dates: ${withDate}/${heroes.length}`);
   if (failures.length) {
     console.log(`  ! ${failures.length} failures:`);
     for (const f of failures.slice(0, 12)) console.log(`    - ${f}`);
@@ -697,7 +697,7 @@ async function main() {
 
   try {
     heroes = await fs.readFile(OUT_FILE, 'utf8').then(JSON.parse);
-    console.log(`· reusing cached stats for ${heroes.length} heroes`);
+    console.log(`В· reusing cached stats for ${heroes.length} heroes`);
   } catch {
     heroes = null;
   }
@@ -725,10 +725,10 @@ async function main() {
   await fs.writeFile(OUT_FILE, JSON.stringify(heroes));
 
   const stats = await fs.stat(OUT_FILE);
-  console.log(`\n✓ wrote ${heroes.length} heroes → ${path.relative(ROOT, OUT_FILE)} (${(stats.size / 1024).toFixed(0)} KB)`);
+  console.log(`\nвњ“ wrote ${heroes.length} heroes в†’ ${path.relative(ROOT, OUT_FILE)} (${(stats.size / 1024).toFixed(0)} KB)`);
 }
 
 main().catch((err) => {
-  console.error(`\n✗ ${err.message}`);
+  console.error(`\nвњ— ${err.message}`);
   process.exit(1);
 });

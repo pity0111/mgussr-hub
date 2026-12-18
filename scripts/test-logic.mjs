@@ -265,18 +265,18 @@ test('health is the level-1 pool', () => {
   for (const h of heroes) {
     assert.equal(
       h.stats.health,
-      120 + 22 * h.stats.baseStr,
-      `${h.name}: ${h.stats.health} != 120 + 22*${h.stats.baseStr}`
+      h.stats.baseHealth + 20 * h.stats.baseStr,
+      `${h.name}: ${h.stats.health} != ${h.stats.baseHealth} + 20*${h.stats.baseStr}`
     );
   }
   // Spot values, cross-checked against Valve's max_health.
   const cases = [
-    ['Anti-Mage', 21, 582],
-    ['Tiny', 30, 780],
-    ['Pudge', 25, 670],
-    ['Bane', 23, 626],
-    ['Crystal Maiden', 17, 494],
-    ['Lina', 20, 560],
+    ['Anti-Mage', 21, 620],
+    ['Tiny', 30, 800],
+    ['Pudge', 25, 700],
+    ['Bane', 23, 660],
+    ['Crystal Maiden', 17, 540],
+    ['Lina', 21, 620],
   ];
   for (const [name, str, expected] of cases) {
     const hero = heroes.find((h) => h.name === name);
